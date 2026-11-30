@@ -395,4 +395,10 @@ before using paid or state-changing operations. Contributions are welcome throug
 [CONTRIBUTING.md](CONTRIBUTING.md); include the affected host, manifest or skill, evidence for
 changed API behavior, and the validation command you ran.
 
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
+
 <sub>Platform icons: [Simple Icons](https://simpleicons.org) (CC0). Brand names and logos belong to their owners.</sub>
