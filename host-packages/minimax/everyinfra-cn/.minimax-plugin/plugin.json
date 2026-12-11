@@ -3,7 +3,7 @@
   "name": "everyinfra",
   "displayName": "万有引擎 EveryInfra：小红书、抖音、淘宝、京东数据",
   "version": "1.0.0",
-  "description": "一把 API Key 查小红书、抖音、淘宝、京东的公开数据，另有 1688、B站、微博、公众号等共 90 个平台、414 项能力，加上 17 种全网搜索。按次计费，数据每千次 $0.56 起，失败或空结果不扣费。",
+  "description": "一把 API Key 查小红书、抖音、淘宝、京东的公开数据，另有 1688、B站、微博、公众号等 100 多个平台，加上 17 种全网搜索。按次计费，数据每千次 $0.56 起，失败或空结果不扣费。",
   "author": "EveryInfra",
   "icon": "icon.png",
   "category": "Business",
