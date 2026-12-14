@@ -115,9 +115,9 @@ codex mcp add everyinfra --url https://api.everyinfra.com/mcp \
 
 ## 实时数字与活跃度
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
-徽章每次打开页面都现读线上目录。两张图每天重新生成，分别读同一份目录和 EveryInfra 全部仓库（含未公开的网关仓，只统计数量）的 git 记录，图上写着更新时间。
+徽章每次打开页面都现读线上目录。两张图每周重新生成，分别读同一份目录和 EveryInfra 全部仓库（含未公开的网关仓，只统计数量）的 git 记录，图上写着更新时间。
 
 <p><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.platforms.length&label=%E4%B8%AA%E5%B9%B3%E5%8F%B0&color=0b6e64" alt="个平台"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.capabilities.length&label=%E4%B8%AA%E6%95%B0%E6%8D%AE%E6%8E%A5%E5%8F%A3&color=0b6e64" alt="个数据接口"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsearch%2Ftools&query=%24.tools.length&label=%E4%B8%AA%E6%90%9C%E7%B4%A2%E5%B7%A5%E5%85%B7&color=0b6e64" alt="个搜索工具"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fcaptcha%2Ftypes&query=%24.types.length&label=%E7%A7%8D%E9%AA%8C%E8%AF%81%E7%A0%81&color=0b6e64" alt="种验证码"></p>
 
