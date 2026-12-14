@@ -75,7 +75,7 @@ Each card opens our listing on that directory.
 
 ## Quick start
 
-**1. Get an API key** at [everyinfra.com](https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart). Listing the tools works without a key.
+**1. Get an API key** in the [EveryInfra console](https://everyinfra.com/app?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart_key#keys) (signing up creates your first key; [quickstart guide](https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart)). Listing the tools works without a key.
 
 **2. Add it to your agent.**
 
