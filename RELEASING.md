@@ -40,11 +40,10 @@ versioned marketplace entries and names the archive
 (`Authorization: Bearer <api key>`); there is no package to publish first, because the
 registry hosts metadata only and this server is remote.
 
-The published name is `io.github.xiaoxihexiaoyu/everyinfra`; directory listings and badges already
-point to it. That namespace is reachable **only** by someone authenticated as the
-`xiaoxihexiaoyu` GitHub account, so no DNS TXT record and no custom-domain proof is needed.
-Domain-based auth would be required only if the name moved to a reverse-DNS form such as
-`com.everyinfra/*`.
+The published name is `com.everyinfra/everyinfra`. That namespace is proved by the domain, over HTTP
+(`mcp-publisher login http --domain everyinfra.com`). The earlier name
+`io.github.xiaoxihexiaoyu/everyinfra` is deprecated in the registry since 2026-12-14 and points here;
+do not publish new versions under it.
 
 Validate without publishing at any time:
 
@@ -52,10 +51,10 @@ Validate without publishing at any time:
 mcp-publisher validate
 ```
 
-Publishing is a two-step flow and the first step is interactive, so it is done by a person:
+Publishing is a two-step flow:
 
 ```bash
-mcp-publisher login github     # device-code flow in a browser
+mcp-publisher login http --domain everyinfra.com --private-key <hex key>
 mcp-publisher publish
 curl "https://registry.modelcontextprotocol.io/v0/servers?limit=100" | grep everyinfra
 ```

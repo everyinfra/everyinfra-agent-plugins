@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.xiaoxihexiaoyu/everyinfra",
+  "name": "com.everyinfra/everyinfra",
+  "description": "Structured data from 100+ platforms (RedNote, Douyin, TikTok, Amazon), web search, CAPTCHA solving.",
   "title": "EveryInfra",
-  "description": "Structured data from 106 platforms (RedNote, Douyin, TikTok, Amazon), web search, CAPTCHA solving.",
-  "version": "1.1.2",
-  "websiteUrl": "https://everyinfra.com/en/mcp-server?utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
   "repository": {
     "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
     "source": "github"
   },
+  "version": "1.2.1",
+  "websiteUrl": "https://everyinfra.com/en/mcp-server?utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
   "icons": [
     {
       "src": "https://everyinfra.com/brand/everyinfra-mark.svg",
@@ -24,17 +24,20 @@
       "url": "https://api.everyinfra.com/mcp",
       "headers": [
         {
-          "name": "Authorization",
+          "description": "Your EveryInfra API key as a Bearer token. Create one under API Keys at https://everyinfra.com/app. Listing tools works without it; calling a tool needs it.",
+          "isRequired": true,
           "value": "Bearer {api_key}",
+          "isSecret": true,
           "variables": {
             "api_key": {
-              "description": "Your EveryInfra API key (new keys start with ei_). Create one at https://everyinfra.com/app. Capability discovery works without it; tool calls need it.",
+              "description": "Your EveryInfra API key (new keys start with ei_).",
               "isRequired": true,
-              "isSecret": true,
               "format": "string",
+              "isSecret": true,
               "placeholder": "ei_..."
             }
-          }
+          },
+          "name": "Authorization"
         }
       ]
     }

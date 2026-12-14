@@ -4,6 +4,9 @@ All notable changes to this project are documented here. Versions follow Semanti
 
 ## [Unreleased]
 
+- `server.json` now carries the registry entry `com.everyinfra/everyinfra` 1.2.1. The old
+  `io.github.xiaoxihexiaoyu/everyinfra` entry is deprecated in the official MCP Registry, and the Glama
+  links in the three READMEs point at the `com.everyinfra` connector.
 - Add the `everyinfra-cli` skill for the `everyinfra` command-line tool (PyPI `everyinfra` 0.3.0). The
   README's SDK section now points to the PyPI and npm packages instead of the v0.2.0 release
   attachments. The Claude directory package carries the skill; the Qoder, ClawHub and MiniMax copies
