@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 630" width="1280" height="630" role="img" aria-label="最近 23 周 133 个活跃日里提交 16054 次，发版 168 次。">
-<title>最近 23 周 133 个活跃日里提交 16054 次，发版 168 次。</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 630" width="1280" height="630" role="img" aria-label="最近 23 周 133 个活跃日里提交 16118 次，发版 169 次。">
+<title>最近 23 周 133 个活跃日里提交 16118 次，发版 169 次。</title>
 <rect x="0.5" y="0.5" width="1279" height="629" rx="16" fill="#ffffff" stroke="#d5dce2"/>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
 <text x="55" y="66" font-size="30" font-weight="700" fill="#101214" text-anchor="start">最近 23 周每天的提交</text>
-<text x="1225" y="66" font-size="24" font-weight="400" fill="#4a535c" text-anchor="end">133 个活跃日里提交 16,054 次</text>
+<text x="1225" y="66" font-size="24" font-weight="400" fill="#4a535c" text-anchor="end">133 个活跃日里提交 16,118 次</text>
 <text x="117" y="112" font-size="20" font-weight="400" fill="#4a535c" text-anchor="start">7月</text>
 <rect x="117" y="126" width="40" height="40" rx="7" fill="#6dd5c8"><title>2026-07-13: 27</title></rect>
 <rect x="117" y="174" width="40" height="40" rx="7" fill="#eef1f3"><title>2026-07-14: 0</title></rect>
@@ -164,7 +164,7 @@
 <rect x="1125" y="318" width="40" height="40" rx="7" fill="#0b6e64"><title>2026-12-11: 404</title></rect>
 <rect x="1125" y="366" width="40" height="40" rx="7" fill="#0b6e64"><title>2026-12-12: 428</title></rect>
 <rect x="1125" y="414" width="40" height="40" rx="7" fill="#0b6e64"><title>2026-12-13: 434</title></rect>
-<rect x="1173" y="126" width="40" height="40" rx="7" fill="#0b6e64"><title>2026-12-14: 275</title></rect>
+<rect x="1173" y="126" width="40" height="40" rx="7" fill="#0b6e64"><title>2026-12-14: 339</title></rect>
 <text x="55" y="153" font-size="19" font-weight="400" fill="#4a535c" text-anchor="start">一</text>
 <text x="55" y="249" font-size="19" font-weight="400" fill="#4a535c" text-anchor="start">三</text>
 <text x="55" y="345" font-size="19" font-weight="400" fill="#4a535c" text-anchor="start">五</text>
@@ -183,8 +183,9 @@
 <rect x="1035" y="494.6" width="28" height="11.4" rx="3" fill="#6a4fd6"><title>2026-11-23 v0.48.2, 2026-11-24 archive/1209/fe/home-flow, 2026-11-25 archive/1209/keuury-conn, 2026-11-29 archive/1209/content/daily-2026-11-29, 2026-11-29 archive/1209/dy-attrs, 2026-11-29 archive/1209/jd-price-fill</title></rect>
 <rect x="1083" y="491.8" width="28" height="14.2" rx="3" fill="#6a4fd6"><title>2026-11-30 archive/1209/bgc, 2026-11-30 archive/1209/dyc, 2026-11-30 archive/1209/dyp, 2026-11-30 archive/1209/keu6-a, 2026-11-30 archive/1209/pin-e1, 2026-11-30 archive/1209/pin-new, 2026-11-30 archive/1209/seo/mcp-platform-5, 2026-11-30 archive/1209/seo/positioning-1201, 2026-11-30 archive/1209/tt-reviews-600, 2026-11-30 v0.48.3, 2026-12-01 archive/1209/keu-k10</title></rect>
 <rect x="1131" y="494.0" width="28" height="12.0" rx="3" fill="#6a4fd6"><title>2026-12-07 archive/1209/pgbill-supplement-a, 2026-12-07 archive/1209/pgbill-supplement-be, 2026-12-07 v0.48.4, 2026-12-08 archive/1209/la/cn_short, 2026-12-08 archive/1209/la/np_search, 2026-12-08 archive/1209/la/tiktok, 2026-12-11 0.1.2</title></rect>
+<rect x="1179" y="497.4" width="28" height="8.6" rx="3" fill="#6a4fd6"><title>2026-12-14 v0.1.0</title></rect>
 <line x1="117" y1="507" x2="1213" y2="507" stroke="#d5dce2" stroke-width="1.5"/>
-<text x="55" y="556" font-size="22" font-weight="600" fill="#101214" text-anchor="start">168 次发版 · 最新 0.1.2</text>
+<text x="55" y="556" font-size="22" font-weight="600" fill="#101214" text-anchor="start">169 次发版 · 最新 v0.1.0</text>
 <text x="1009" y="556" font-size="19" font-weight="400" fill="#4a535c" text-anchor="end">少</text>
 <rect x="1019" y="537" width="22" height="22" rx="5" fill="#eef1f3"/>
 <rect x="1047" y="537" width="22" height="22" rx="5" fill="#b9ebe4"/>
@@ -192,6 +193,6 @@
 <rect x="1103" y="537" width="22" height="22" rx="5" fill="#17a898"/>
 <rect x="1131" y="537" width="22" height="22" rx="5" fill="#0b6e64"/>
 <text x="1165" y="556" font-size="19" font-weight="400" fill="#4a535c" text-anchor="start">多</text>
-<text x="55" y="600" font-size="19" font-weight="400" fill="#4a535c" text-anchor="start">EveryInfra 全部仓库（含未公开的网关仓） 的 git 记录 · 更新于 2026-12-14 13:07（新加坡时间）</text>
+<text x="55" y="600" font-size="19" font-weight="400" fill="#4a535c" text-anchor="start">EveryInfra 全部仓库（含未公开的网关仓） 的 git 记录 · 更新于 2026-12-14 19:00（新加坡时间）</text>
 </g>
 </svg>
