@@ -115,7 +115,7 @@ La instalación del plugin en cada host (<img src="../assets/icons/codex.svg" wi
 
 ## Cifras en vivo y actividad
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
 Las insignias leen los catálogos en vivo cada vez que se abre la página. Los dos gráficos se regeneran cada día con esos catálogos y con el historial git de todos los repositorios de EveryInfra, incluido el gateway privado (solo recuentos); cada uno muestra su hora de actualización.
 
