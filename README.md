@@ -25,7 +25,7 @@
 
 # EveryInfra MCP Server & Agent Plugin
 
-One API key and one MCP endpoint for public web data: **816 data APIs across 114 platforms**, 17 web search tools and CAPTCHA solving for 52 types. From $0.56 per 1,000 calls; failed or empty calls are not charged.
+One API key and one MCP endpoint for public web data: **816 data APIs across 114 platforms**, 17 web search tools and CAPTCHA solving for 52 types. From $0.56 per 1,000 calls.
 
 <table>
 <tr><th width="50%">Without EveryInfra</th><th width="50%">With EveryInfra</th></tr>
@@ -39,7 +39,6 @@ One API key and one MCP endpoint for public web data: **816 data APIs across 114
 
 - ✅ Your agent picks the API and checks the inputs itself.
 - ✅ Every platform comes back in the same JSON shape.
-- ✅ Failed or empty calls are not charged.
 
 </td></tr>
 </table>
@@ -220,8 +219,7 @@ The badges read the live catalogs on every page view. The two charts are regener
 flowchart LR
   A["Your agent"] --> B["MCP or REST"] --> C{"Key and balance"}
   C -- "ok" --> D["Platform adapter"] --> E["Fixed JSON fields"]
-  C -- "no key" --> F["401, nothing charged"]
-  D -. "failed or empty" .-> G["Refund by charge_id"]
+  C -- "no key" --> F["401"]
 ```
 
 <picture>

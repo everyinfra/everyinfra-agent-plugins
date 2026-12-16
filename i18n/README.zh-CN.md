@@ -25,7 +25,7 @@
 
 # EveryInfra MCP Server 与 Agent 插件
 
-一个 API Key、一个 MCP 地址，拿到公开网页数据：**114 个平台的 816 个数据接口**，17 个搜索工具，52 种验证码识别。每千次调用 $0.56 起，失败或空结果不收费。
+一个 API Key、一个 MCP 地址，拿到公开网页数据：**114 个平台的 816 个数据接口**，17 个搜索工具，52 种验证码识别。每千次调用 $0.56 起。
 
 <table>
 <tr><th width="50%">没有 EveryInfra</th><th width="50%">用了 EveryInfra</th></tr>
@@ -39,7 +39,6 @@
 
 - ✅ Agent 自己选接口、自己检查参数。
 - ✅ 每个平台都返回同一种 JSON 结构。
-- ✅ 失败或空结果不收费。
 
 </td></tr>
 </table>
@@ -133,8 +132,7 @@ codex mcp add everyinfra --url https://api.everyinfra.com/mcp \
 flowchart LR
   A["你的智能体"] --> B["MCP 或 REST"] --> C{"核对 Key 和余额"}
   C -- "通过" --> D["平台适配"] --> E["固定字段的 JSON"]
-  C -- "没带 Key" --> F["401，不扣费"]
-  D -. "失败或空结果" .-> G["按 charge_id 退款"]
+  C -- "没带 Key" --> F["401"]
 ```
 
 <picture>
