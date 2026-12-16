@@ -25,7 +25,7 @@
 
 # Servidor MCP y plugin para agentes de EveryInfra
 
-Una clave de API y un endpoint MCP para datos públicos de la web: **612 APIs de datos en 106 plataformas**, 17 herramientas de búsqueda web y resolución de CAPTCHA para 52 tipos. Desde $0.56 por 1.000 llamadas; las llamadas fallidas o vacías no se cobran.
+Una clave de API y un endpoint MCP para datos públicos de la web: **612 APIs de datos en 106 plataformas**, 17 herramientas de búsqueda web y resolución de CAPTCHA para 52 tipos. Desde $0.56 por 1.000 llamadas.
 
 <table>
 <tr><th width="50%">Sin EveryInfra</th><th width="50%">Con EveryInfra</th></tr>
@@ -39,7 +39,6 @@ Una clave de API y un endpoint MCP para datos públicos de la web: **612 APIs de
 
 - ✅ Tu agente elige la API y valida los parámetros por sí mismo.
 - ✅ Todas las plataformas responden con la misma estructura JSON.
-- ✅ Las llamadas fallidas o vacías no se cobran.
 
 </td></tr>
 </table>
@@ -133,8 +132,7 @@ Las insignias leen los catálogos en vivo cada vez que se abre la página. Los d
 flowchart LR
   A["Tu agente"] --> B["MCP o REST"] --> C{"Key y saldo"}
   C -- "ok" --> D["Adaptador de plataforma"] --> E["JSON con campos fijos"]
-  C -- "sin key" --> F["401, sin cargo"]
-  D -. "fallido o vacío" .-> G["Reembolso por charge_id"]
+  C -- "sin key" --> F["401"]
 ```
 
 <picture>

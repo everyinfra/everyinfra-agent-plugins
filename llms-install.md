@@ -47,7 +47,7 @@ same server and accepts the same keys.
 2. Call `everyinfra_list_capabilities` with `{"platform": "tiktok"}`. It returns the TikTok actions
    with their parameters and prices.
 3. Before any paid call, tell the user the expected cost from that catalog. Pricing starts at $0.56
-   per 1,000 data calls; failed or empty calls are not charged.
+   per 1,000 data calls.
 
 ## Optional: skills
 
