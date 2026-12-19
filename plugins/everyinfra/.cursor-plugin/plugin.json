@@ -2,7 +2,7 @@
   "name": "everyinfra",
   "displayName": "EveryInfra",
   "version": "0.4.0",
-  "description": "Structured data from TikTok, Instagram, Amazon, YouTube, X, Reddit, LinkedIn, Google SERP, Xiaohongshu (RedNote) and Douyin in Cursor: 414 data APIs across 90 platforms, 17 web search tools and 52 CAPTCHA types over one remote MCP server. Pay per use from $0.56 per 1,000 calls; failed or empty calls are free.",
+  "description": "Structured data from TikTok, Instagram, Amazon, YouTube, X, Reddit, LinkedIn, Google SERP, Xiaohongshu (RedNote) and Douyin in Cursor: 873 data APIs across 121 platforms, platform-native video transcripts across 9 platforms, and 17 web search tools over one remote MCP server. Pay per use from $0.56 per 1,000 calls; failed or empty calls are free.",
   "author": {
     "name": "EveryInfra"
   },
@@ -20,10 +20,9 @@
     "structured-data",
     "bulk-export",
     "data",
-    "captcha",
-    "phone-number",
     "email",
-    "proxy"
+    "proxy",
+    "video-transcript"
   ],
   "skills": "./skills/",
   "mcpServers": "./mcp.cursor.json",

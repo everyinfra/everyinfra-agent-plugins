@@ -10,7 +10,7 @@ Ask the user for an EveryInfra API key. New keys start with `ei_`. A user withou
 in the console after signing up:
 https://everyinfra.com/en/docs?utm_source=cline&utm_medium=directory&utm_campaign=listing_2026q4&utm_content=get_key#quickstart
 
-Listing the tools works without a key. Data, search, AI and CAPTCHA calls need it. Never write the
+Listing the tools works without a key. Data, video transcript, search and AI calls need it. Never write the
 key into a repository, a prompt or a URL.
 
 ## 2. Add the server

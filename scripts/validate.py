@@ -23,8 +23,6 @@ EXPECTED_SKILLS = {
     "everydata",
     "everysearch",
     "everyai",
-    "everysolve",
-    "everynumber",
     "everymail",
     "everyproxy",
 }

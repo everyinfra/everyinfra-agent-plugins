@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.everyinfra/everyinfra",
-  "description": "Structured data from 100+ platforms (RedNote, Douyin, TikTok, Amazon), web search, CAPTCHA solving.",
+  "description": "Structured data from 121 platforms (873 APIs: TikTok, RedNote, Douyin, Amazon), platform-native video transcripts & 17 web search tools.",
   "title": "EveryInfra",
   "repository": {
     "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
     "source": "github"
   },
   "version": "1.2.1",
-  "websiteUrl": "https://everyinfra.com/en/mcp-server?utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
+  "websiteUrl": "https://everyinfra.com/en/mcp-server?ref=d1-mcp-reg-b1&utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
   "icons": [
     {
       "src": "https://everyinfra.com/brand/everyinfra-mark.svg",
