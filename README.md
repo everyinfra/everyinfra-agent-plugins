@@ -98,8 +98,10 @@ codex mcp add everyinfra --url https://api.everyinfra.com/mcp \
 **3. Ask in plain words.** Your agent calls `everyinfra_call_api`:
 
 ```txt
-Find the top 30 Amazon results for "standing desk" and compare price, rating and review count.
+Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via comments_batch, and screen Pugongying creators via pgy_content_square.
 ```
+
+> **Featured — Xiaohongshu (RedNote) 21 Sync APIs** (20 endpoints at `$5.56/1K`, Pugongying `pgy_content_square` at `$16.00/1K`, no cookies/browser): Note search, `comments_batch` export, Pugongying creator screening, brand sentiment, product selection & reviews → [Xiaohongshu API Docs](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)
 
 ## MCP, plugin or REST?
 
