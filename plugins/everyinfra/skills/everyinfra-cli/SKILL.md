@@ -5,8 +5,7 @@ description: Fetch public data from 100+ platforms (TikTok, Amazon, Instagram, X
 
 # EveryInfra CLI
 
-`everyinfra` is a thin command-line client for the EveryInfra API: platform data, web search
-solving and the AI API, all paid from one wallet with one key.
+`everyinfra` is a thin command-line client for the EveryInfra API: platform data, web search and the AI API, all paid from one wallet with one key.
 
 Install: `pipx install everyinfra` (or `uv tool install everyinfra`, or `pip install everyinfra`).
 Check the setup with `everyinfra doctor`.
@@ -21,12 +20,12 @@ Check the setup with `everyinfra doctor`.
 
 The CLI reads `--key`, then `EVERYINFRA_API_KEY`, then the key saved by `everyinfra login`.
 Never print the key, put it in a file you share, or include it in a support ticket.
-The catalog, `describe`, ` types`, `whats-new` and `--dry-run` work without a key.
+The catalog, `describe`, `whats-new` and `--dry-run` work without a key.
 
 ## Standard flow
 
 1. Find the capability (free): `everyinfra catalog --find "tiktok comments"`.
-   Search tools: `everyinfra catalog --line search`. types: `everyinfra types`.
+   Search tools: `everyinfra catalog --line search`.
 2. Read its contract (free): `everyinfra describe tiktok/comments`. It lists the parameters, allowed values,
    returned fields, the price and how paging works.
 3. Preview the call (free): `everyinfra data tiktok comments -p url=... --limit 50 --dry-run`.
