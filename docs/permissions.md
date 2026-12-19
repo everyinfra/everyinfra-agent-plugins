@@ -7,8 +7,8 @@ scope.
 ## Read and discovery operations
 
 Capability catalogs, availability checks, schemas, usage reads, and order-status reads should be
-used before paid operations. A read request must not be converted into a purchase, send, rental,
-solve, or credential-delivery action.
+used before paid operations. A read request must not be converted into a purchase, send,
+or credential-delivery action.
 
 ## Paid operations
 
@@ -21,7 +21,6 @@ useful result within live limits when that avoids unnecessary repeated charges.
 
 The user must authorize the actual scope of:
 
-- solving against an authorized target;
 - email dispatch and recipient list;
 - proxy package purchase and one-time credential delivery;
 - webhook, domain, credential, or account mutations.

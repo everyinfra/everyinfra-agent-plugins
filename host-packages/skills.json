@@ -23,10 +23,10 @@
   "skills": {
     "everyinfra": {
       "runtime": "mcp",
-      "qoder_description": "Routes a task to the right EveryInfra product and uses its MCP or REST contract safely. EveryInfra gives one API key for structured data from 121 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), 17 web search tools, an OpenAI-compatible AI API, platform-native video transcripts, phone numbers, email and proxies. Applicable when the user mentions EveryInfra or asks which product fits a data, search or automation task.",
+      "qoder_description": "Routes a task to the right EveryInfra product and uses its MCP or REST contract safely. EveryInfra gives one API key for structured data from 121 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), 17 web search tools, an OpenAI-compatible AI API, platform-native video transcripts, email and proxies. Applicable when the user mentions EveryInfra or asks which product fits a data, search or automation task.",
       "clawhub": {
         "name": "EveryInfra - Data, Search and AI API Router",
-        "description": "Route a task to the right EveryInfra product and use its MCP or REST contract safely. One API key covers structured data from 121 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), web search, AI, phone numbers, email and proxies. Use when the user mentions EveryInfra or is unsure which product fits.",
+        "description": "Route a task to the right EveryInfra product and use its MCP or REST contract safely. One API key covers structured data from 121 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), web search, AI, email and proxies. Use when the user mentions EveryInfra or is unsure which product fits.",
         "categories": [
           "integrations",
           "research"

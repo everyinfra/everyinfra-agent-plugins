@@ -21,7 +21,7 @@ All notable changes to this project are documented here. Versions follow Semanti
 - Add WorkBuddy connector packages under `workbuddy/`: the main `everyinfra` connector (capability
   discovery, data calls and web search, with four workflow skills and twelve platform skills) and six
   optional single-platform connectors. Users connect with their own API key through WorkBuddy's token
-  form; AI chat and CAPTCHA tools are hidden in this package. Prepared and validated, not submitted.
+  form; AI chat tools are hidden in this package. Prepared and validated, not submitted.
 - Add `scripts/build_workbuddy.py` to render, check and package the WorkBuddy connectors, and run its
   check in CI.
 - Add host manifests so more agent hosts install from this repository: Qoder CLI
@@ -38,7 +38,7 @@ All notable changes to this project are documented here. Versions follow Semanti
   `websiteUrl` uses `utm_source=mcp_registry`, WorkBuddy key links use `utm_source=workbuddy` with
   one `utm_content` per connector. `server.json` is 1.1.1 for the next Registry publish.
 - Update the README to the current catalog: 90 platforms, 414 data capabilities, 17 web search
-  tools, 52 CAPTCHA types, from $0.56 per 1,000 data calls, and the 25 tools the MCP server
+  tools, from $0.56 per 1,000 data calls, and the 25 tools the MCP server
   advertises.
 
 ## [0.3.0] - 2026-10-10
@@ -67,7 +67,7 @@ All notable changes to this project are documented here. Versions follow Semanti
 
 - Add Agent Plugins 1.0 portable manifest and remote MCP configuration.
 - Add Codex, Claude Code, Cursor and GitHub Copilot marketplace metadata.
-- Add shared EveryData, EverySearch, EveryAI, EverySolve, EveryNumber, EveryMail and EveryProxy
+- Add shared EveryData, EverySearch, EveryAI, EveryMail and EveryProxy
   skills.
 - Document authorization, billing, side effects and REST-only product boundaries.
 - Add a dependency-free repository validator and deterministic release builder.
