@@ -1,0 +1,75 @@
+identity:
+  name: extract_video_transcript
+  author: everyinfra
+  label:
+    en_US: Extract Video Transcript (9 Platforms)
+    zh_Hans: 提取视频转写与字幕（9 平台垂直）
+description:
+  human:
+    en_US: "Extract platform-native video transcripts or subtitles across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR)."
+    zh_Hans: "按平台垂直提取 9 大视频平台原生字幕与转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）。"
+  llm: "Extract platform-native video transcript or subtitles for YouTube, TikTok, Douyin, Bilibili, X/Twitter, Reddit, Facebook, LinkedIn, or Youku."
+parameters:
+  - name: platform
+    type: select
+    required: true
+    default: youtube
+    label:
+      en_US: Video Platform
+      zh_Hans: 视频平台
+    human_description:
+      en_US: "Select the target video platform (routes to its dedicated vertical transcript endpoint)."
+      zh_Hans: "选择目标视频平台（自动路由至该平台专用垂直转写接口）。"
+    llm_description: "Video platform name: youtube, tiktok, douyin, bilibili, twitter, reddit, facebook, linkedin, or youku."
+    form: llm
+    options:
+      - value: youtube
+        label:
+          en_US: YouTube (youtube/transcript)
+          zh_Hans: YouTube（youtube/transcript）
+      - value: tiktok
+        label:
+          en_US: TikTok (tiktok/transcript)
+          zh_Hans: TikTok（tiktok/transcript）
+      - value: douyin
+        label:
+          en_US: Douyin (douyin/transcript)
+          zh_Hans: 抖音（douyin/transcript）
+      - value: bilibili
+        label:
+          en_US: Bilibili (bilibili/subtitles)
+          zh_Hans: B 站（bilibili/subtitles）
+      - value: twitter
+        label:
+          en_US: X / Twitter (twitter/video_transcript)
+          zh_Hans: X / Twitter（twitter/video_transcript）
+      - value: reddit
+        label:
+          en_US: Reddit (reddit/post_transcript)
+          zh_Hans: Reddit（reddit/post_transcript）
+      - value: facebook
+        label:
+          en_US: Facebook (facebook/post_transcript)
+          zh_Hans: Facebook（facebook/post_transcript）
+      - value: linkedin
+        label:
+          en_US: LinkedIn (linkedin/transcript)
+          zh_Hans: LinkedIn（linkedin/transcript）
+      - value: youku
+        label:
+          en_US: Youku (youku/transcript)
+          zh_Hans: 优酷（youku/transcript）
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: Video or Post URL
+      zh_Hans: 视频或帖子链接
+    human_description:
+      en_US: "Full public video or post URL on the chosen platform."
+      zh_Hans: "目标平台上的完整公开视频或帖子 URL。"
+    llm_description: "Full public URL of the video or post to transcribe."
+    form: llm
+extra:
+  python:
+    source: tools/extract_video_transcript.py

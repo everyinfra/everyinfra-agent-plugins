@@ -1,0 +1,37 @@
+identity:
+  author: everyinfra
+  name: everyinfra
+  label:
+    en_US: EveryInfra
+    zh_Hans: EveryInfra
+  description:
+    en_US: "Structured public data from 121 platforms (873 APIs), platform-native video transcripts across 9 platforms, and 17 web search tools from $0.56/1K calls."
+    zh_Hans: "121 平台 873 项公开数据接口、9 平台垂直视频转写与 17 项网页搜索工具，每千次 $0.56 起，失败不计费。"
+  icon: icon.svg
+  tags:
+    - search
+    - social
+    - business
+    - productivity
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: EveryInfra API Key
+      zh_Hans: EveryInfra API Key
+    placeholder:
+      en_US: "Enter your EveryInfra API key (ei_...)"
+      zh_Hans: "输入您的 EveryInfra API Key（ei_...）"
+    help:
+      en_US: "Get your API key in the EveryInfra Console."
+      zh_Hans: "前往 EveryInfra 控制台创建 API Key。"
+    url: https://everyinfra.com/app?ref=d1-dify-key-b1
+tools:
+  - tools/call_platform_data.yaml
+  - tools/xiaohongshu_suite.yaml
+  - tools/extract_video_transcript.yaml
+  - tools/run_web_search.yaml
+extra:
+  python:
+    source: provider/everyinfra.py

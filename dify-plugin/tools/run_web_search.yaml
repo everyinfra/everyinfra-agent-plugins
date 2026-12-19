@@ -1,0 +1,87 @@
+identity:
+  name: run_web_search
+  author: everyinfra
+  label:
+    en_US: Run Web Search (17 Tools)
+    zh_Hans: 运行实时网页搜索（17 工具）
+description:
+  human:
+    en_US: "Run any of 17 EveryInfra live search tools: web, deep, news, forum, scholar, shopping, places, semantic, read, map, crawl, or crosscheck."
+    zh_Hans: "调用 EveryInfra 17 项实时搜索与抓页工具：web、deep、news、forum、scholar、shopping、places、semantic、read、map、crawl、crosscheck 等。"
+  llm: "Run live web search, news, forum, academic, shopping, URL reading, site mapping/crawling, or multi-chain crosscheck via EveryInfra."
+parameters:
+  - name: tool
+    type: select
+    required: true
+    default: web
+    label:
+      en_US: Search Tool
+      zh_Hans: 搜索工具
+    human_description:
+      en_US: "Choose one of the 17 EveryInfra search tools."
+      zh_Hans: "选择 17 项 EveryInfra 搜索工具之一。"
+    llm_description: "Search tool name (web, deep, news, forum, scholar, shopping, places, semantic, read, map, crawl, crosscheck)."
+    form: llm
+    options:
+      - value: web
+        label:
+          en_US: Web Search
+          zh_Hans: 通用网页搜索
+      - value: deep
+        label:
+          en_US: Deep Search (With Summaries)
+          zh_Hans: 深度搜索（带摘要）
+      - value: news
+        label:
+          en_US: News Search
+          zh_Hans: 新闻搜索
+      - value: forum
+        label:
+          en_US: Forum Discussions
+          zh_Hans: 社区讨论搜索
+      - value: scholar
+        label:
+          en_US: Academic & Patents
+          zh_Hans: 学术论文与专利
+      - value: shopping
+        label:
+          en_US: Shopping & Prices
+          zh_Hans: 商品比价搜索
+      - value: places
+        label:
+          en_US: Local Places
+          zh_Hans: 地点与商家搜索
+      - value: semantic
+        label:
+          en_US: Semantic Search
+          zh_Hans: 语义搜索
+      - value: read
+        label:
+          en_US: Read URL Main Text
+          zh_Hans: 读取网页正文
+      - value: map
+        label:
+          en_US: Site URL Map
+          zh_Hans: 整站链接地图
+      - value: crawl
+        label:
+          en_US: Crawl Multiple Pages
+          zh_Hans: 整站多页抓取
+      - value: crosscheck
+        label:
+          en_US: Multi-Chain Crosscheck
+          zh_Hans: 多链事实核查
+  - name: query_or_url
+    type: string
+    required: true
+    label:
+      en_US: Query or URL
+      zh_Hans: 搜索词或网址
+    human_description:
+      en_US: "Search query (for web/deep/news/forum/scholar/shopping/places/semantic/crosscheck) or target URL (for read/map/crawl)."
+      zh_Hans: "搜索关键词（web/deep/news/forum 等）或目标网页 URL（read/map/crawl）。"
+    llm_description: "Search query text or target URL depending on the selected tool."
+    form: llm
+extra:
+  python:
+    source: tools/run_web_search.py
