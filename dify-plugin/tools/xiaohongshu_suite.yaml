@@ -1,0 +1,63 @@
+identity:
+  name: xiaohongshu_suite
+  author: everyinfra
+  label:
+    en_US: Xiaohongshu (RedNote) 6-Scenario Suite
+    zh_Hans: 小红书 6 大高频场景套件（21 项同步接口）
+description:
+  human:
+    en_US: "Run Xiaohongshu (RedNote) sync APIs without cookies or login: note search ($5.56/1K), comments_batch export ($5.56/1K), Pugongying pgy_content_square ($16.00/1K), brand/creator discovery, product selection & reviews."
+    zh_Hans: "免 Cookie 免登录调用小红书 21 项同步接口：笔记搜索（$5.56/千次）、comments_batch 批量评论导出、蒲公英 pgy_content_square 达人筛选（$16.00/千次）、品牌达人搜索与商品选品。"
+  llm: "Query Xiaohongshu (RedNote) notes, batch comments (comments_batch), Pugongying creators (pgy_content_square), creators/brands (search_users), marketplace products (product_search), or product reviews."
+parameters:
+  - name: scenario
+    type: select
+    required: true
+    default: search
+    label:
+      en_US: Xiaohongshu Scenario
+      zh_Hans: 小红书场景
+    human_description:
+      en_US: "Choose one of 6 high-demand Xiaohongshu sync workflows (full docs: https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)."
+      zh_Hans: "选择小红书 6 大高频同步场景（文档与定价：https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1）。"
+    llm_description: "Action: search, comments_batch, pgy_content_square, product_search, search_users, or reviews."
+    form: llm
+    options:
+      - value: search
+        label:
+          en_US: Note Search ($5.56/1K)
+          zh_Hans: 笔记搜索（$5.56/千次）
+      - value: comments_batch
+        label:
+          en_US: Batch Comments Export — comments_batch ($5.56/1K)
+          zh_Hans: 评论批量导出 comments_batch（$5.56/千次）
+      - value: pgy_content_square
+        label:
+          en_US: Pugongying Creator Screening ($16.00/1K)
+          zh_Hans: 蒲公英达人筛选 pgy_content_square（$16.00/千次）
+      - value: search_users
+        label:
+          en_US: Creators & Brand Accounts ($5.56/1K)
+          zh_Hans: 达人与品牌账号搜索（$5.56/千次）
+      - value: product_search
+        label:
+          en_US: Product Selection Search ($5.56/1K)
+          zh_Hans: 小红书商品选品搜索（$5.56/千次）
+      - value: reviews
+        label:
+          en_US: Product Buyer Reviews ($5.56/1K)
+          zh_Hans: 商品买家评价（$5.56/千次）
+  - name: query_or_urls
+    type: string
+    required: true
+    label:
+      en_US: Keyword, Note URLs (newline-separated), or Product ID
+      zh_Hans: 关键词、笔记链接（每行一条）或商品 ID
+    human_description:
+      en_US: "Enter a keyword for search/pgy_content_square/product_search/search_users, newline-separated note URLs for comments_batch, or product_id for reviews."
+      zh_Hans: "搜索类填关键词；comments_batch 填每行一条笔记 URL；reviews 填 product_id。"
+    llm_description: "Keyword string, newline-separated Xiaohongshu note URLs (for comments_batch), or product_id (for reviews)."
+    form: llm
+extra:
+  python:
+    source: tools/xiaohongshu_suite.py

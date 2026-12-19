@@ -1,0 +1,42 @@
+version: 0.1.1
+type: plugin
+author: everyinfra
+name: everyinfra
+label:
+  en_US: EveryInfra
+  zh_Hans: EveryInfra 统一数据与搜索
+description:
+  en_US: "Structured public data from 121 platforms (873 APIs), platform-native video transcripts across 9 video platforms, and 17 live web search tools behind one API key."
+  zh_Hans: "一个 API Key 打通 121 个平台（873 项结构化数据接口）、9 大视频平台原生字幕与转写、以及 17 项实时网页搜索工具。"
+icon: icon.svg
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: true
+plugins:
+  tools:
+    - provider/everyinfra.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: "1.0.0"
+created_at: 2026-12-19T14:16:00Z
+privacy: PRIVACY.md
+contact: hello@everyinfra.com
+repo: https://github.com/everyinfra/everyinfra-agent-plugins
+tags:
+  - search
+  - social
+  - videos
+network:
+  domains:
+    - api.everyinfra.com
+    - everyinfra.com
+verified: false
