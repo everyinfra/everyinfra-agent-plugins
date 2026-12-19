@@ -22,7 +22,9 @@ secret reference:
 
 Do not paste a real key into an issue, prompt, screenshot, shell history, or committed file.
 
-## A product skill exists but no MCP tool appears, EveryMail, and EveryProxy are currently REST guidance. Their skill presence does not
+## A product skill exists but no MCP tool appears
+
+EveryMail and EveryProxy are currently REST guidance. Their skill presence does not
 create MCP tools. Use the documented REST path or wait until live MCP discovery exposes a real tool
 and the package publishes a matching parity-tested update.
 
