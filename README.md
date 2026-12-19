@@ -1,11 +1,11 @@
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Public web data, web search and CAPTCHA solving for AI agents, with one API key" src="assets/banner-en.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (121 platforms, 873 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/banner-en.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 816 data APIs across 114 platforms." src="assets/hero-light.svg" width="100%">
+    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 873 data APIs across 121 platforms." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 
 # EveryInfra MCP Server & Agent Plugin
 
-One API key and one MCP endpoint for public web data: **816 data APIs across 114 platforms**, 17 web search tools and CAPTCHA solving for 52 types. From $0.56 per 1,000 calls.
+One API key and one MCP endpoint for public web data: **873 data APIs across 121 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web search tools. From $0.56 per 1,000 calls — failed runs cost $0.
 
 <table>
 <tr><th width="50%">Without EveryInfra</th><th width="50%">With EveryInfra</th></tr>
@@ -60,21 +60,21 @@ Each card opens our listing on that directory.
   <a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-en.jpg" width="32%" alt="EveryInfra on integrations.sh"></a>
 </p>
 
-## 114 platforms, one JSON shape
+## 121 platforms, one JSON shape
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/platform-wall-en-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/platform-wall-en-light.svg">
-    <img alt="Logos of 23 of the 114 platforms with their number of data APIs" src="assets/platform-wall-en-light.svg" width="100%">
+    <img alt="Logos of 23 of the 121 platforms with their number of data APIs" src="assets/platform-wall-en-light.svg" width="100%">
   </picture>
 </p>
 
-<p align="center"><a href="https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 114 platforms and their APIs →</b></a></p>
+<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 121 platforms and 873 APIs →</b></a></p>
 
 ## Quick start
 
-**1. Get an API key** in the [EveryInfra console](https://everyinfra.com/app?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart_key#keys) (signing up creates your first key; [quickstart guide](https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart)). Listing the tools works without a key.
+**1. Get an API key** in the [EveryInfra console](https://everyinfra.com/app?ref=d1-plugin-key-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart_key#keys) (signing up creates your first key; [quickstart guide](https://everyinfra.com/en/docs?ref=d1-plugin-docs-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart)). Listing the tools works without a key.
 
 **2. Add it to your agent.**
 
@@ -106,19 +106,20 @@ Find the top 30 Amazon results for "standing desk" and compare price, rating and
 | You want | Use | You get |
 | --- | --- | --- |
 | Live tools in an agent | Remote MCP | `https://api.everyinfra.com/mcp`, current tool schemas |
-| Reusable workflows | This plugin | 11 skills (router, 7 products, 2 workflows, CLI) plus MCP metadata |
+| Reusable workflows | This plugin | 9 skills (router, 5 products, 2 workflows, CLI) plus MCP metadata |
 | A shell or a coding agent | Command line | `pipx install everyinfra`: dry-run cost previews, a budget cap, results written to files |
-| An app or a CI job | REST / SDK | [API docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=path_rest), Python and Node clients |
+| Visual workflows & AI Agents | Official n8n Node | [`n8n-nodes-everyinfra@0.2.0`](https://github.com/everyinfra/n8n-nodes-everyinfra) (Top 15 presets, 9 video transcript platforms, async polling, SLSA v1) |
+| An app or a CI job | REST / SDK | [API docs](https://everyinfra.com/en/docs?ref=d1-plugin-rest-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=path_rest), Python and Node clients |
 
 Plugin install for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code: see [Plugin install by host](#plugin-install-by-host).
 
 ## Community
 
-[<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram: Everyinfra bot](https://t.me/everyinfra_bot) · [Issues](https://github.com/everyinfra/everyinfra-agent-plugins/issues) · [Pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=community_pricing)
+[<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram: Everyinfra bot](https://t.me/everyinfra_bot) · [Issues](https://github.com/everyinfra/everyinfra-agent-plugins/issues) · [Pricing](https://everyinfra.com/en/pricing?ref=d1-plugin-price-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=community_pricing)
 
 Listed on [<img src="assets/icons/glama.svg" width="16" height="16" alt=""> Glama](https://glama.ai/mcp/connectors/com.everyinfra/everyinfra) · [<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor Directory](https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data) · [<img src="assets/icons/modelscope.svg" width="16" height="16" alt=""> ModelScope MCP](https://www.modelscope.cn/mcp/servers/xiaoyuaimaomao/EveryInfra) · [<img src="assets/icons/clawhub.svg" width="16" height="16" alt=""> ClawHub](https://clawhub.ai/skills/everyinfra) · [<img src="assets/icons/lobehub.svg" width="16" height="16" alt=""> LobeHub](https://lobehub.com/mcp/everyinfra) · [<img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder marketplace](https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da) · [<img src="assets/icons/rapidapi.svg" width="16" height="16" alt=""> RapidAPI](https://rapidapi.com/xiaoxihexiaoyu/api/xiaohongshu-rednote-scraper-api) · [integrations.sh](https://integrations.sh/everyinfra.com) · the official <img src="assets/icons/mcp.svg" width="16" height="16" alt=""> MCP Registry (`io.github.xiaoxihexiaoyu/everyinfra`).
 
-<sub>Numbers come from the live catalog on 2026-10-24. The live catalog and MCP tool schemas are authoritative.</sub>
+<sub>Numbers come from the live catalog on 2026-12-19. The live catalog and MCP tool schemas are authoritative.</sub>
 
 ---
 
@@ -127,7 +128,7 @@ Listed on [<img src="assets/icons/glama.svg" width="16" height="16" alt=""> Glam
 This repository packages the EveryInfra agent plugin and the remote MCP connection metadata. It is
 not a copy of the EveryInfra backend. It contains:
 
-- 11 discoverable skills: one router, seven product skills, two outcome workflows, and the
+- 9 discoverable skills: one router, five product skills, two outcome workflows, and the
   `everyinfra-cli` skill for the command-line tool;
 - remote MCP connection metadata for `https://api.everyinfra.com/mcp`;
 - host-specific plugin manifests for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy, and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi;
@@ -154,14 +155,12 @@ by itself prove that the MCP connection is authenticated. See
 - "Discover the right public-data capability, then export a bounded CSV."
 - "Search public profiles, posts, comments, listings, or reviews as structured data."
 - "Clean and label these collected comments with the AI API, and return JSON."
-- "Solve this captcha for a target I am authorized to automate."
-- "Inspect available phone-number, transactional-email, or proxy options before I approve an
-  order or send."
+- "Extract the YouTube, TikTok, or Douyin video transcript and summarize the key points."
+- "Inspect available transactional-email or proxy options before I approve an order or send."
 
-AI discovery terms include: **EveryInfra, EveryData, EverySearch, EveryAI, EverySolve,
-EveryNumber, EveryMail, EveryProxy, MCP, web search, cited research, structured public data,
-social data, ecommerce data, bulk export, captcha, phone verification, transactional email, and
-proxy API**.
+AI discovery terms include: **EveryInfra, EveryData, EverySearch, EveryAI, EveryMail,
+EveryProxy, MCP, n8n, web search, cited research, structured public data, platform-native video
+transcripts, social data, ecommerce data, bulk export, transactional email, and proxy API**.
 
 For an AI agent:
 
@@ -169,9 +168,9 @@ For an AI agent:
    not chosen a product.
 2. Use a product skill directly when the requested outcome is unambiguous.
 3. Discover live MCP capabilities and schemas before inventing parameters or estimating cost.
-4. Treat purchases, sends, rentals, captcha solves, and credential delivery as explicit external
+4. Treat purchases, sends, and credential delivery as explicit external
    actions. A read or draft request is not authorization to execute them.
-5. Keep EveryNumber, EveryMail, and EveryProxy on their documented REST paths until live MCP
+5. Keep EveryMail and EveryProxy on their documented REST paths until live MCP
    discovery proves otherwise.
 
 ## Capability matrix
@@ -182,13 +181,11 @@ For an AI agent:
 | EveryData | `everydata` | MCP | Discover and retrieve structured public-platform data. |
 | EverySearch | `everysearch` | MCP | Search, read, crawl, and cross-check current public sources. |
 | EveryAI | `everyai` | MCP | Run OpenAI-compatible text generation through EveryInfra. |
-| EverySolve | `everysolve` | MCP | Handle an authorized captcha or anti-bot challenge. |
-| EveryNumber | `everynumber` | REST guidance | Inspect or operate authorized number activation and rental flows. |
 | EveryMail | `everymail` | REST guidance | Inspect, draft, schedule, or send transactional email with authorization. |
 | EveryProxy | `everyproxy` | REST guidance | Inspect packages, order, and retrieve credentials with authorization. |
 | Cross-check research | `everyinfra-crosscheck-research` | MCP workflow | Produce an evidence-backed answer from distinct retrieval paths. |
 | Bulk data export | `everyinfra-bulk-data-export` | MCP workflow | Export bounded, deduplicated CSV or JSON with cost controls. |
-| Command line | `everyinfra-cli` | CLI | Run data, search, CAPTCHA and AI calls from a shell with a dry-run cost preview and a budget cap. |
+| Command line | `everyinfra-cli` | CLI | Run data, video transcript, search and AI calls from a shell with a dry-run cost preview and a budget cap. |
 
 The live capability catalog and tool schemas are authoritative. The package must not invent an MCP
 tool name, current price, availability state, or billing result.
@@ -205,7 +202,7 @@ combined). It is meant for organizing the data you collect with EveryInfra.
 
 The badges read the live catalogs on every page view. The two charts are regenerated every day, from the same catalogs and from the git history of all EveryInfra repositories, including the private gateway (counts only); each chart prints its update time.
 
-<p><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.platforms.length&label=platforms&color=0b6e64" alt="platforms"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.capabilities.length&label=data+APIs&color=0b6e64" alt="data APIs"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsearch%2Ftools&query=%24.tools.length&label=search+tools&color=0b6e64" alt="search tools"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fcaptcha%2Ftypes&query=%24.types.length&label=CAPTCHA+types&color=0b6e64" alt="CAPTCHA types"></p>
+<p><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.platforms.length&label=platforms&color=0b6e64" alt="platforms"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.capabilities.length&label=data+APIs&color=0b6e64" alt="data APIs"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsearch%2Ftools&query=%24.tools.length&label=search+tools&color=0b6e64" alt="search tools"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-stats/coverage-en-dark.svg">
@@ -232,7 +229,7 @@ flowchart LR
 
 | Layer | Repository state | What is not implied |
 | --- | --- | --- |
-| Remote MCP | Production advertises 25 tools at `https://api.everyinfra.com/mcp`: capability list, data call and job status, AI chat, CAPTCHA types and solve, web search, plus account, usage, billing, API key, settings, webhook and ticket tools. | Discovery is not proof that an account is authenticated or has the balance or top-up a call requires. |
+| Remote MCP | Production advertises 25 tools at `https://api.everyinfra.com/mcp`: capability list, data call (121 platforms / 873 APIs incl. platform-native video transcripts) and job status, AI chat, web search, plus account, usage, billing, API key, settings, webhook and ticket tools. | Discovery is not proof that an account is authenticated or has the balance or top-up a call requires. |
 | Plugin package | Portable and host-specific manifests, skills, MCP metadata, and assets are present. | Presence is not a clean-host installation test. |
 | Repository validator | Cross-host JSON, path, skill, MCP, and credential-safety checks are available. | Repository validation is not marketplace approval. |
 | Self-hosted catalogs | Six marketplace manifests (<img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy) and a <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code root manifest are present in this repository. | A catalog file is not an official listing. |
@@ -396,7 +393,7 @@ changed API behavior, and the validation command you ran.
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-plugin-co-b1)
 <!-- /company-info -->
 
 <sub>Platform icons: [Simple Icons](https://simpleicons.org) (CC0). Brand names and logos belong to their owners.</sub>

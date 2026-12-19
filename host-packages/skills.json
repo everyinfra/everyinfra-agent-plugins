@@ -23,10 +23,10 @@
   "skills": {
     "everyinfra": {
       "runtime": "mcp",
-      "qoder_description": "Routes a task to the right EveryInfra product and uses its MCP or REST contract safely. EveryInfra gives one API key for structured data from 106 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), 17 web search tools, an OpenAI-compatible AI API, CAPTCHA solving, phone numbers, email and proxies. Applicable when the user mentions EveryInfra or asks which product fits a data, search or automation task.",
+      "qoder_description": "Routes a task to the right EveryInfra product and uses its MCP or REST contract safely. EveryInfra gives one API key for structured data from 121 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), 17 web search tools, an OpenAI-compatible AI API, platform-native video transcripts, phone numbers, email and proxies. Applicable when the user mentions EveryInfra or asks which product fits a data, search or automation task.",
       "clawhub": {
         "name": "EveryInfra - Data, Search and AI API Router",
-        "description": "Route a task to the right EveryInfra product and use its MCP or REST contract safely. One API key covers structured data from 106 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), web search, AI, CAPTCHA, phone numbers, email and proxies. Use when the user mentions EveryInfra or is unsure which product fits.",
+        "description": "Route a task to the right EveryInfra product and use its MCP or REST contract safely. One API key covers structured data from 121 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, RedNote, Douyin), web search, AI, phone numbers, email and proxies. Use when the user mentions EveryInfra or is unsure which product fits.",
         "categories": [
           "integrations",
           "research"
@@ -43,10 +43,10 @@
     },
     "everydata": {
       "runtime": "mcp",
-      "qoder_description": "Discovers and calls EveryInfra structured-data capabilities (612 across 106 platforms) such as TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, Google results, RedNote (Xiaohongshu) and Douyin. Applicable when the user asks for profiles, posts, comments, search results, listings, reviews, trending lists or other public platform data as structured JSON.",
+      "qoder_description": "Discovers and calls EveryInfra structured-data capabilities (612 across 121 platforms) such as TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, Google results, RedNote (Xiaohongshu) and Douyin. Applicable when the user asks for profiles, posts, comments, search results, listings, reviews, trending lists or other public platform data as structured JSON.",
       "clawhub": {
         "name": "EveryData - TikTok, Instagram, Amazon and 90 Platforms",
-        "description": "Discover and call EveryInfra structured-data capabilities (612 across 106 platforms): TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, Google results, plus RedNote (Xiaohongshu) and Douyin. Use when the user needs profiles, posts, comments, search results, listings or reviews as structured JSON.",
+        "description": "Discover and call EveryInfra structured-data capabilities (612 across 121 platforms): TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon, Google results, plus RedNote (Xiaohongshu) and Douyin. Use when the user needs profiles, posts, comments, search results, listings or reviews as structured JSON.",
         "categories": [
           "integrations",
           "research"
@@ -155,45 +155,6 @@
           "webhook",
           "batch-send",
           "delivery-events"
-        ],
-        "wave": 2
-      }
-    },
-    "everysolve": {
-      "runtime": "mcp",
-      "qoder_description": "Discovers and solves CAPTCHA challenges through EveryInfra for targets the user is authorized to access. Applicable when a legitimate testing, registration or automation flow is blocked by Turnstile, reCAPTCHA, hCaptcha, an image challenge or another listed challenge type (52 types).",
-      "clawhub": {
-        "name": "EverySolve - CAPTCHA Solving for Authorized Testing",
-        "description": null,
-        "categories": [
-          "integrations",
-          "automation"
-        ],
-        "topics": [
-          "captcha",
-          "turnstile",
-          "recaptcha",
-          "hcaptcha",
-          "qa-testing"
-        ],
-        "wave": 2
-      }
-    },
-    "everynumber": {
-      "runtime": "rest",
-      "qoder_description": "Uses the EveryInfra phone-number REST API for activation and rental numbers: reads the catalog, orders an authorized verification number, polls the received code, cancels an unused activation and reads order history. Applicable when the user needs a verification number for an account they are authorized to register.",
-      "clawhub": {
-        "name": "EveryNumber - Verification and Rental Phone Numbers",
-        "description": null,
-        "categories": [
-          "integrations"
-        ],
-        "topics": [
-          "phone-number",
-          "sms-verification",
-          "number-rental",
-          "activation",
-          "api"
         ],
         "wave": 2
       }

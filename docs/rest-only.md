@@ -1,12 +1,12 @@
 # REST-only product boundary
 
-The remote MCP server currently exposes EveryData, EverySearch, EveryAI and EverySolve. The skills
-for EveryNumber, EveryMail and EveryProxy are public operating guidance
+The remote MCP server currently exposes EveryData, EverySearch, EveryAI and. The skills
+for, EveryMail and EveryProxy are public operating guidance
 for their REST APIs; they do not add MCP tools and must not imply that MCP can execute those products.
 
-## EveryNumber
+##
 
-Use the public SMS catalog before activation or rental. Activation billing occurs according to the
+Use the public messaging catalog before activation or rental. Activation billing occurs according to the
 returned order state; rentals are charged at order time and are non-refundable. Treat received
 codes and messages as sensitive credentials.
 

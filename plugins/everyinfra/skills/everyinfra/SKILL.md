@@ -1,6 +1,6 @@
 ---
 name: everyinfra
-description: Route a task to the correct EveryInfra product and use its MCP or REST contract safely. Use when the user mentions EveryInfra generally, wants to combine multiple EveryInfra products, or is unsure whether a task belongs to EveryData, EverySearch, EveryAI, EverySolve, EveryNumber, EveryMail, or EveryProxy.
+description: Route a task to the correct EveryInfra product and use its MCP or REST contract safely. Use when the user mentions EveryInfra generally, wants to combine multiple EveryInfra products, or is unsure whether a task belongs to EveryData, EverySearch, EveryAI, EveryMail, or EveryProxy.
 ---
 
 # EveryInfra router
@@ -15,8 +15,6 @@ prompt, file, command output, log, URL query string, or response; read it from `
 - Current web, semantic, academic, forum, page or site retrieval: EverySearch.
 - Text completion, extraction, classification, translation or summarization, including cleaning and
   labeling data collected with EveryData: EveryAI, the AI API.
-- Captcha or anti-bot challenge solving on a target the user is authorized to access: EverySolve.
-- Activation or rental phone number: EveryNumber.
 - Transactional email: EveryMail.
 - Traffic-billed proxy credentials: EveryProxy.
 

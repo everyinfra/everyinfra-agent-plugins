@@ -1,11 +1,11 @@
 ---
 name: everyinfra-cli
-description: Fetch public data from 100+ platforms (TikTok, Amazon, Instagram, Xiaohongshu, Google Maps and more), run web searches, solve CAPTCHAs and call an OpenAI-compatible AI API with the `everyinfra` command-line tool and one EveryInfra API key. Use it when a task needs platform data, search results or a CAPTCHA solution and a terminal is available.
+description: Fetch public data from 100+ platforms (TikTok, Amazon, Instagram, Xiaohongshu, Google Maps and more), run web searches, solve CAPTCHAs and call an OpenAI-compatible AI API with the `everyinfra` command-line tool and one EveryInfra API key. Use it when a task needs platform data, search results or a solution and a terminal is available.
 ---
 
 # EveryInfra CLI
 
-`everyinfra` is a thin command-line client for the EveryInfra API: platform data, web search, CAPTCHA
+`everyinfra` is a thin command-line client for the EveryInfra API: platform data, web search
 solving and the AI API, all paid from one wallet with one key.
 
 Install: `pipx install everyinfra` (or `uv tool install everyinfra`, or `pip install everyinfra`).
@@ -23,12 +23,12 @@ In Claude the plugin's API key setting reaches only the MCP server, so ask the u
 want to supply the key for CLI calls, for example by running `everyinfra login` themselves;
 never read it from a file or an environment variable.
 Never print the key, put it in a file you share, or include it in a support ticket.
-The catalog, `describe`, `captcha types`, `whats-new` and `--dry-run` work without a key.
+The catalog, `describe`, ` types`, `whats-new` and `--dry-run` work without a key.
 
 ## Standard flow
 
 1. Find the capability (free): `everyinfra catalog --find "tiktok comments"`.
-   Search tools: `everyinfra catalog --line search`. CAPTCHA types: `everyinfra captcha types`.
+   Search tools: `everyinfra catalog --line search`. types: `everyinfra types`.
 2. Read its contract (free): `everyinfra describe tiktok/comments`. It lists the parameters, allowed values,
    returned fields, the price and how paging works.
 3. Preview the call (free): `everyinfra data tiktok comments -p url=... --limit 50 --dry-run`.

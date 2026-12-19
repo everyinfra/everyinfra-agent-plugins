@@ -1,11 +1,11 @@
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到公开网页数据、搜索和验证码识别" src="../assets/banner-zh.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到 121 平台 873 项公开网页数据、9 平台垂直视频转写与 17 项搜索工具" src="../assets/banner-zh.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/hero-zh-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/hero-zh-light.svg">
-    <img alt="一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。114 个平台的 816 个数据接口。" src="../assets/hero-zh-light.svg" width="100%">
+    <img alt="一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。121 个平台的 873 个数据接口。" src="../assets/hero-zh-light.svg" width="100%">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 
 # EveryInfra MCP Server 与 Agent 插件
 
-一个 API Key、一个 MCP 地址，拿到公开网页数据：**114 个平台的 816 个数据接口**，17 个搜索工具，52 种验证码识别。每千次调用 $0.56 起。
+一个 API Key、一个 MCP 地址，拿到公开网页数据：**121 个平台的 873 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 $0.56 起，失败不计费。
 
 <table>
 <tr><th width="50%">没有 EveryInfra</th><th width="50%">用了 EveryInfra</th></tr>
@@ -60,17 +60,17 @@
   <a href="https://integrations.sh/everyinfra.com"><img src="../assets/launch-cards/integrations-sh-zh.jpg" width="32%" alt="EveryInfra 已上架 integrations.sh"></a>
 </p>
 
-## 114 个平台，一种 JSON 结构
+## 121 个平台，一种 JSON 结构
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/platform-wall-zh-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/platform-wall-zh-light.svg">
-    <img alt="114 个平台中 23 个的标志和各自的接口数" src="../assets/platform-wall-zh-light.svg" width="100%">
+    <img alt="121 个平台中 23 个的标志和各自的接口数" src="../assets/platform-wall-zh-light.svg" width="100%">
   </picture>
 </p>
 
-<p align="center"><a href="https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>查看全部 114 个平台和接口 →</b></a></p>
+<p align="center"><a href="https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>查看全部 121 个平台和 873 项接口 →</b></a></p>
 
 ## 三步上手
 
@@ -118,7 +118,7 @@ codex mcp add everyinfra --url https://api.everyinfra.com/mcp \
 
 徽章每次打开页面都现读线上目录。两张图每周重新生成，分别读同一份目录和 EveryInfra 全部仓库（含未公开的网关仓，只统计数量）的 git 记录，图上写着更新时间。
 
-<p><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.platforms.length&label=%E4%B8%AA%E5%B9%B3%E5%8F%B0&color=0b6e64" alt="个平台"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.capabilities.length&label=%E4%B8%AA%E6%95%B0%E6%8D%AE%E6%8E%A5%E5%8F%A3&color=0b6e64" alt="个数据接口"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsearch%2Ftools&query=%24.tools.length&label=%E4%B8%AA%E6%90%9C%E7%B4%A2%E5%B7%A5%E5%85%B7&color=0b6e64" alt="个搜索工具"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fcaptcha%2Ftypes&query=%24.types.length&label=%E7%A7%8D%E9%AA%8C%E8%AF%81%E7%A0%81&color=0b6e64" alt="种验证码"></p>
+<p><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.platforms.length&label=%E4%B8%AA%E5%B9%B3%E5%8F%B0&color=0b6e64" alt="个平台"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.capabilities.length&label=%E4%B8%AA%E6%95%B0%E6%8D%AE%E6%8E%A5%E5%8F%A3&color=0b6e64" alt="个数据接口"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsearch%2Ftools&query=%24.tools.length&label=%E4%B8%AA%E6%90%9C%E7%B4%A2%E5%B7%A5%E5%85%B7&color=0b6e64" alt="个搜索工具"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/readme-stats/coverage-zh-dark.svg">

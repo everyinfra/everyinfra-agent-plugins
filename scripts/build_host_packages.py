@@ -80,7 +80,6 @@ CLAUDE_SKILL_TEXT = {
         "the MCP server receives it from the plugin's\nAPI key setting.",
     ),
     "everymail": CLAUDE_REST_KEY,
-    "everynumber": CLAUDE_REST_KEY,
     "everyproxy": CLAUDE_REST_KEY,
     "everyinfra-cli": (
         "The CLI reads `--key`, then `EVERYINFRA_API_KEY`, then the key saved by `everyinfra login`.",
@@ -188,29 +187,9 @@ QODER_SKILL_TEXT: dict[str, tuple[tuple[str, str], ...]] = {
             "Per-minute rate limits apply per account\n(all keys on the account combined); after a",
         ),
     ),
-    "everysolve": (
-        (
-            "6. Read `billing` and the explicit error status. EverySolve charges on successful delivery and\n"
-            "   refunds unsuccessful solves, but the response is the evidence for a particular call.",
-            "6. Read the explicit status and error fields; the response is the evidence for a particular call.",
-        ),
-        ("instead of spending repeated calls on guesses.", "instead of making repeated calls on guesses."),
-    ),
     "everymail": (
         ("so cancellation and refunds remain unambiguous.", "so cancellation remains unambiguous."),
         ("status, billing and quota without", "status and quota without"),
-    ),
-    "everynumber": (
-        ("1. `GET /api/v1/sms/catalog` is free. Select", "1. Read `GET /api/v1/sms/catalog`. Select"),
-        ("`order_id` and frozen quote. Poll", "`order_id`. Poll"),
-        (
-            "4. Billing occurs when a code is successfully retrieved, not when the number is allocated. Read the\n"
-            "   returned `billing` block.",
-            "4. An activation completes when a code is successfully retrieved, not when the number is\n"
-            "   allocated. Read the returned status fields.",
-        ),
-        ("Rentals are charged at order\ntime", "Rentals take effect at order\ntime"),
-        ("Because this is non-refundable,", "Because this cannot be undone,"),
     ),
     "everyproxy": (
         ("Read the free `GET /api/v1/proxy/catalog`", "Read the `GET /api/v1/proxy/catalog`"),

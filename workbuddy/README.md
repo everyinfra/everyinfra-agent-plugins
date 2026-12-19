@@ -23,7 +23,7 @@
 | `everyinfra-tiktok` | EveryInfra TikTok数据 | 能力目录、数据调用 | TikTok |
 
 主连接器 `everyinfra` 覆盖全部平台；六个单平台连接器是可选的市场入口，与主连接器使用同一个 MCP
-服务和同一种 API Key。AI 对话与验证码工具在本包里通过 `disabledTools` 关闭，WorkBuddy 用户只看到
+服务和同一种 API Key。部分非核心工具在本包里通过 `disabledTools` 关闭，WorkBuddy 用户只看到
 数据与检索能力。
 
 平台技能：小红书、抖音、淘宝、京东、1688、TikTok、快手、哔哩哔哩、微博、知乎、闲鱼、亚马逊。
@@ -76,7 +76,7 @@ only), and calls are billed to their EveryInfra account.
   workflow skills and twelve platform skills.
 - `everyinfra-<platform>` connectors are optional single-platform entries for Xiaohongshu, Douyin,
   Taobao, JD, 1688 and TikTok, using the same MCP server and API key.
-- AI chat and CAPTCHA tools are hidden with `disabledTools` in this package.
+- Selected non-core tools are hidden with `disabledTools` in this package.
 
 Run `python3 scripts/build_workbuddy.py check` before handoff and
 `python3 scripts/build_workbuddy.py package` to build the upload ZIPs under `dist/workbuddy/`.

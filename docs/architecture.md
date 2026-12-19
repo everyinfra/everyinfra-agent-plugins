@@ -111,7 +111,7 @@ specifications.
    works; no ID is fabricated or copied from another plugin.
 4. **Marketplace gate:** submission, review, approval, and public listing are recorded as separate
    states.
-5. **Product gate:** EveryNumber, EveryMail, and EveryProxy remain REST-only until the production MCP
+5. **Product gate:**, EveryMail, and EveryProxy remain REST-only until the production MCP
    server exposes real tools and parity tests pass.
 
 For the compact machine-readable routing map, see [AI discovery and adoption](ai-discovery.md).

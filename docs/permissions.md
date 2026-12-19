@@ -21,8 +21,7 @@ useful result within live limits when that avoids unnecessary repeated charges.
 
 The user must authorize the actual scope of:
 
-- captcha solving against an authorized target;
-- phone-number activation or non-refundable rental;
+- solving against an authorized target;
 - email dispatch and recipient list;
 - proxy package purchase and one-time credential delivery;
 - webhook, domain, credential, or account mutations.

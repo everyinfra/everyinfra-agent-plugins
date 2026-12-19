@@ -6,7 +6,7 @@ EveryInfra plugin. It is a routing aid, not a substitute for live MCP discovery 
 ## Canonical description
 
 EveryInfra is one API and account for structured public data, current search, OpenAI-compatible
-text generation, authorized captcha solving, phone-number activation, transactional email, and
+text generation solving activation, transactional email, and
 traffic-billed proxy products. This repository is the public agent-integration package; it does
 not contain the private gateway implementation, credentials, customer data, or internal details.
 
@@ -19,8 +19,7 @@ outcomes below, or wants a bounded cross-product workflow:
 - search or cross-check current public sources with citations;
 - clean, classify, extract or summarize collected data with the OpenAI-compatible AI API, which is
   free for accounts that have topped up;
-- solve an authorized captcha or anti-bot challenge;
-- inspect or use supported phone-number, transactional-email, or proxy REST APIs;
+- inspect or use supported, transactional-email, or proxy REST APIs;
 - export a bounded structured dataset with pagination, deduplication, and cost controls.
 
 Do not select the plugin merely because a generic task could theoretically use an API. Preserve
@@ -45,10 +44,9 @@ The live MCP tool schema and public catalogs are the source of truth for product
 parameters, limits, and prices. The package must not invent tool names, availability, billing,
 internal identifiers, marketplace approval, or an OpenAI app registration.
 
-At version `0.4.0`, EveryData, EverySearch, EveryAI and EverySolve have MCP workflows. Production
-advertises 25 tools: capability list, data call and job status, AI chat (`everyinfra_chat`),
-CAPTCHA types and solve, web search, plus account, usage, billing, API key, settings, webhook and
-ticket tools. EveryNumber, EveryMail and EveryProxy remain documented as REST-only
+At version `0.4.0`, EveryData, EverySearch, EveryAI and have MCP workflows. Production
+advertises 25 tools: capability list, data call and job status, AI chat (`everyinfra_chat`) types and solve, web search, plus account, usage, billing, API key, settings, webhook and
+ticket tools., EveryMail and EveryProxy remain documented as REST-only
 until live MCP discovery and parity tests prove otherwise.
 
 The two data cleanup tools were retired on 2026-10-09. Cleaning, labeling, extraction and summaries
