@@ -178,6 +178,86 @@
         ],
         "wave": 2
       }
+    },
+    "everyinfra-ecommerce-research": {
+      "runtime": "mcp",
+      "qoder_description": "Runs cross-border product sourcing, catalog benchmarking, and buyer review mining across Amazon, TikTok Shop, 1688, Shopee, and Xiaohongshu via EveryInfra structured data APIs.",
+      "clawhub": {
+        "name": "EveryInfra Cross-Border E-Commerce Research",
+        "description": null,
+        "categories": [
+          "research",
+          "integrations"
+        ],
+        "topics": [
+          "ecommerce",
+          "amazon",
+          "tiktok-shop",
+          "shopee",
+          "product-research"
+        ],
+        "wave": 2
+      }
+    },
+    "everyinfra-social-sentiment": {
+      "runtime": "mcp",
+      "qoder_description": "Monitors brand mentions, creator collaborations, and audience comment sentiment across Xiaohongshu (RedNote), Douyin, TikTok, Instagram, and Reddit via EveryInfra structured APIs.",
+      "clawhub": {
+        "name": "EveryInfra Social Sentiment and Creator Monitoring",
+        "description": null,
+        "categories": [
+          "research",
+          "automation"
+        ],
+        "topics": [
+          "xiaohongshu",
+          "rednote",
+          "sentiment",
+          "social-listening",
+          "creators"
+        ],
+        "wave": 2
+      }
+    },
+    "everyinfra-video-transcripts": {
+      "runtime": "mcp",
+      "qoder_description": "Extracts platform-native video captions and transcripts across 9 video platforms (YouTube, TikTok, Douyin, Bilibili, X/Twitter, Reddit, Facebook, LinkedIn, Youku) via EveryInfra.",
+      "clawhub": {
+        "name": "EveryInfra 9-Platform Video Transcripts",
+        "description": null,
+        "categories": [
+          "research",
+          "automation"
+        ],
+        "topics": [
+          "video-transcript",
+          "youtube",
+          "tiktok",
+          "douyin",
+          "subtitles"
+        ],
+        "wave": 2
+      }
+    },
+    "everyinfra-ai-citation-tracker": {
+      "runtime": "mcp",
+      "qoder_description": "Tracks how ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Google AI Mode answer buyer queries and cite brands via EveryInfra ai_answers/answer.",
+      "clawhub": {
+        "name": "EveryInfra AI Citation and GEO Tracker",
+        "description": null,
+        "categories": [
+          "research",
+          "knowledge"
+        ],
+        "topics": [
+          "geo",
+          "ai-search",
+          "citations",
+          "chatgpt",
+          "perplexity"
+        ],
+        "wave": 2
+      }
     }
   }
 }
