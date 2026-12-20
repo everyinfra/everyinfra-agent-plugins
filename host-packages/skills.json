@@ -181,7 +181,7 @@
     },
     "everyinfra-ecommerce-research": {
       "runtime": "mcp",
-      "qoder_description": "Runs cross-border product sourcing, catalog benchmarking, and buyer review mining across Amazon, TikTok Shop, 1688, Shopee, and Xiaohongshu via EveryInfra structured data APIs.",
+      "qoder_description": "Runs cross-border product sourcing, catalog benchmarking, and buyer review mining across Amazon, TikTok Shop, 1688, Shopee, Pinduoduo, and Xiaohongshu via EveryInfra structured data APIs.",
       "clawhub": {
         "name": "EveryInfra Cross-Border E-Commerce Research",
         "description": null,
