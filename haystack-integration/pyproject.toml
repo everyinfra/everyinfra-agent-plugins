@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "everyinfra-haystack"
+version = "0.1.0"
+description = "Official Haystack 2.0 integration for EveryInfra: structured data ingestion across 126 platforms (954 APIs), 17 web search tools, and per-platform video transcript fetchers behind one API key."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "EveryInfra", email = "hello@everyinfra.com" }]
+keywords = [
+    "haystack",
+    "haystack-ai",
+    "everyinfra",
+    "rag",
+    "data-ingestion",
+    "web-search",
+    "video-transcript",
+    "ai-agents",
+    "tiktok",
+    "youtube",
+    "xiaohongshu",
+    "pinduoduo",
+    "amazon",
+    "reddit",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "haystack-ai>=2.7.0",
+    "httpx>=0.25.0",
+]
+
+[project.urls]
+Documentation = "https://everyinfra.com/en/docs?ref=d1-haystack-b1"
+Homepage = "https://everyinfra.com/en/docs?ref=d1-haystack-b1"
+Pricing = "https://everyinfra.com/en/pricing?ref=d1-haystack-b1"
+Console = "https://everyinfra.com/app?ref=d1-haystack-b1"
+Repository = "https://github.com/everyinfra/everyinfra-agent-plugins"
+"Issue Tracker" = "https://github.com/everyinfra/everyinfra-agent-plugins/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["everyinfra_haystack"]
