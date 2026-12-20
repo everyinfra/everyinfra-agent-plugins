@@ -1,0 +1,34 @@
+data:
+  ab_internal:
+    ql: 100
+    sl: 100
+  connectorBuildOptions:
+    baseImage: docker.io/airbyte/source-declarative-manifest:7.49.0@sha256:349bbed19f7f62315db4f04d87e2b0b52f9fd4b1131d78d6a981db1681d627ad
+  connectorSubtype: api
+  connectorType: source
+  definitionId: 8c6d544f-9f31-4f86-9f6b-1a23f019e7d1
+  dockerImageTag: 0.1.0
+  dockerRepository: airbyte/source-everyinfra
+  documentationUrl: https://everyinfra.com/en/docs?ref=d1-airbyte-b1
+  githubIssueLabel: source-everyinfra
+  license: MIT
+  name: EveryInfra
+  registryOverrides:
+    cloud:
+      enabled: true
+    oss:
+      enabled: true
+  releaseStage: alpha
+  remoteRegistries:
+    pypi:
+      enabled: false
+      packageName: airbyte-source-everyinfra
+  supportLevel: community
+  tags:
+    - cdk:low-code
+    - language:manifest-only
+  externalDocumentationUrls:
+    - title: EveryInfra API Documentation
+      url: https://everyinfra.com/en/docs?ref=d1-airbyte-b1
+      type: api_reference
+metadataSpecVersion: "1.0"

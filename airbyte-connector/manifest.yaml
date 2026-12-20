@@ -1,0 +1,224 @@
+version: 4.3.0
+type: DeclarativeSource
+
+check:
+  type: CheckStream
+  stream_names:
+    - account
+
+definitions:
+  authenticator:
+    type: BearerAuthenticator
+    api_token: "{{ config['api_key'] }}"
+
+  streams:
+    account:
+      type: DeclarativeStream
+      name: account
+      retriever:
+        type: SimpleRetriever
+        requester:
+          type: HttpRequester
+          url_base: https://api.everyinfra.com
+          path: /api/v1/account
+          http_method: GET
+          authenticator:
+            $ref: "#/definitions/authenticator"
+        record_selector:
+          type: RecordSelector
+          extractor:
+            type: DpathExtractor
+            field_path: []
+      schema_loader:
+        type: InlineSchemaLoader
+        schema:
+          $ref: "#/schemas/account"
+
+    catalog:
+      type: DeclarativeStream
+      name: catalog
+      retriever:
+        type: SimpleRetriever
+        requester:
+          type: HttpRequester
+          url_base: https://api.everyinfra.com
+          path: /api/v1/social/catalog
+          http_method: GET
+          authenticator:
+            $ref: "#/definitions/authenticator"
+        record_selector:
+          type: RecordSelector
+          extractor:
+            type: DpathExtractor
+            field_path:
+              - platforms
+      schema_loader:
+        type: InlineSchemaLoader
+        schema:
+          $ref: "#/schemas/catalog"
+
+    platform_data:
+      type: DeclarativeStream
+      name: platform_data
+      retriever:
+        type: SimpleRetriever
+        requester:
+          type: HttpRequester
+          url_base: https://api.everyinfra.com
+          path: "/api/v1/social/{{ config['platform'] }}/{{ config['action'] }}"
+          http_method: POST
+          authenticator:
+            $ref: "#/definitions/authenticator"
+          request_headers:
+            Content-Type: application/json
+          request_body_json:
+            keyword: "{{ config['keyword'] }}"
+        record_selector:
+          type: RecordSelector
+          extractor:
+            type: DpathExtractor
+            field_path:
+              - data
+      schema_loader:
+        type: InlineSchemaLoader
+        schema:
+          $ref: "#/schemas/generic_record"
+
+    web_search:
+      type: DeclarativeStream
+      name: web_search
+      retriever:
+        type: SimpleRetriever
+        requester:
+          type: HttpRequester
+          url_base: https://api.everyinfra.com
+          path: /api/v1/search
+          http_method: POST
+          authenticator:
+            $ref: "#/definitions/authenticator"
+          request_headers:
+            Content-Type: application/json
+          request_body_json:
+            tool: "{{ config.get('search_tool', 'web') }}"
+            query: "{{ config['search_query'] }}"
+        record_selector:
+          type: RecordSelector
+          extractor:
+            type: DpathExtractor
+            field_path:
+              - results
+      schema_loader:
+        type: InlineSchemaLoader
+        schema:
+          $ref: "#/schemas/generic_record"
+
+streams:
+  - $ref: "#/definitions/streams/account"
+  - $ref: "#/definitions/streams/catalog"
+  - $ref: "#/definitions/streams/platform_data"
+  - $ref: "#/definitions/streams/web_search"
+
+spec:
+  type: Spec
+  documentation_url: https://everyinfra.com/en/docs?ref=d1-airbyte-b1
+  connection_specification:
+    type: object
+    $schema: http://json-schema.org/draft-07/schema#
+    required:
+      - api_key
+      - platform
+      - action
+      - keyword
+      - search_query
+    properties:
+      api_key:
+        type: string
+        title: EveryInfra API Key
+        description: >-
+          Bearer API key from https://everyinfra.com/app?ref=d1-airbyte-b1
+          (pay-as-you-go USD from $0.56/1K with per-key spend caps and RPM limits).
+        airbyte_secret: true
+        order: 0
+      platform:
+        type: string
+        title: Platform Slug
+        description: Platform slug from /api/v1/social/catalog (e.g., tiktok, xiaohongshu, youtube, amazon, reddit).
+        default: xiaohongshu
+        order: 1
+      action:
+        type: string
+        title: Platform Action
+        description: Action name for the chosen platform (e.g., search, comments, reviews).
+        default: search
+        order: 2
+      keyword:
+        type: string
+        title: Query Keyword
+        description: Keyword passed to the selected platform action.
+        default: skincare serum
+        order: 3
+      search_tool:
+        type: string
+        title: Web Search Tool
+        description: EveryInfra search tool (web, news, scholar, forum, shopping, places).
+        default: web
+        order: 4
+      search_query:
+        type: string
+        title: Web Search Query
+        description: Search query passed to POST /api/v1/search.
+        default: structured web data API
+        order: 5
+    additionalProperties: true
+
+metadata:
+  autoImportSchema:
+    account: false
+    catalog: false
+    platform_data: false
+    web_search: false
+
+schemas:
+  account:
+    type: object
+    $schema: http://json-schema.org/draft-07/schema#
+    properties:
+      balance_usd:
+        type:
+          - "null"
+          - number
+      tier:
+        type:
+          - "null"
+          - string
+    additionalProperties: true
+  catalog:
+    type: object
+    $schema: http://json-schema.org/draft-07/schema#
+    properties:
+      platform:
+        type:
+          - "null"
+          - string
+      name:
+        type:
+          - "null"
+          - string
+    additionalProperties: true
+  generic_record:
+    type: object
+    $schema: http://json-schema.org/draft-07/schema#
+    properties:
+      id:
+        type:
+          - "null"
+          - string
+      title:
+        type:
+          - "null"
+          - string
+      url:
+        type:
+          - "null"
+          - string
+    additionalProperties: true
