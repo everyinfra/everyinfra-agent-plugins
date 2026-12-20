@@ -21,20 +21,26 @@
       "script": {
         "type": "text/javascript",
         "exec": [
-          "// EveryInfra Auto-Key & Sandbox Helper",
+          "// EveryInfra Zero-Signup Sandbox Auto-Key (30 calls or 5 US cents, 24h, sync social <= $0.006)",
           "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
           "if (!existingKey) {",
-          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL');",
-          "  if (sandboxUrl) {",
-          "    pm.sendRequest({ url: sandboxUrl, method: 'POST', header: { 'Content-Type': 'application/json' }, body: { mode: 'raw', raw: JSON.stringify({ source: 'postman' }) } }, (err, res) => {",
-          "      if (!err && res && res.code === 200) {",
-          "        const body = res.json();",
-          "        if (body && body.api_key) pm.collectionVariables.set('EVERYINFRA_API_KEY', body.api_key);",
+          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL') || 'https://api.everyinfra.com/api/v1/sandbox/token';",
+          "  pm.sendRequest({",
+          "    url: sandboxUrl,",
+          "    method: 'POST',",
+          "    header: { 'Content-Type': 'application/json' },",
+          "    body: { mode: 'raw', raw: JSON.stringify({ ref: 'd1-pm-search-b1', client_name: 'postman' }) }",
+          "  }, (err, res) => {",
+          "    if (!err && res && res.code === 200) {",
+          "      const body = res.json();",
+          "      if (body && body.token) {",
+          "        pm.collectionVariables.set('EVERYINFRA_API_KEY', body.token);",
+          "        console.log('EveryInfra sandbox key acquired (calls_remaining=' + body.calls_remaining + ').');",
           "      }",
-          "    });",
-          "  } else {",
-          "    console.warn('Set EVERYINFRA_API_KEY in Collection Variables (https://everyinfra.com/app?ref=d1-postman-key-b1). Free catalog/MCP tools-list endpoints work without a key.');",
-          "  }",
+          "    } else {",
+          "      console.warn('Sandbox key unavailable or daily limit reached. Create a free key at https://everyinfra.com/app?ref=d1-pm-search-b1');",
+          "    }",
+          "  });",
           "}"
         ]
       }
@@ -51,7 +57,7 @@
     },
     {
       "key": "SANDBOX_TOKEN_URL",
-      "value": ""
+      "value": "https://api.everyinfra.com/api/v1/sandbox/token"
     }
   ],
   "item": [
