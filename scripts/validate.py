@@ -24,6 +24,7 @@ EXPECTED_SKILLS = {
     "everyinfra-social-sentiment",
     "everyinfra-video-transcripts",
     "everyinfra-ai-citation-tracker",
+    "marketing-voc-research",
     "everydata",
     "everysearch",
     "everyai",
