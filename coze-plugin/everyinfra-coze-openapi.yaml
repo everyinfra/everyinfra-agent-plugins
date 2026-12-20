@@ -1,0 +1,149 @@
+openapi: 3.0.1
+info:
+  title: EveryInfra Unified Data & Web Search API
+  description: >-
+    One API key for structured public data across 126 platforms (944 APIs including
+    21 sync Xiaohongshu and 15 sync Pinduoduo endpoints), 9 platform-native video
+    transcript endpoints ($0.56/1K native captions; $2.50/1K min long-video ASR),
+    and 17 live web search tools. Docs: https://everyinfra.com/en/docs?ref=d1-coze-spec-b1
+  version: 0.1.0
+servers:
+  - url: https://api.everyinfra.com
+    description: EveryInfra Global API Gateway
+  - url: https://api-cn.everyinfra.com
+    description: EveryInfra China-Optimized API Gateway
+security:
+  - BearerAuth: []
+paths:
+  /api/v1/social/catalog:
+    get:
+      operationId: listEveryInfraCatalog
+      summary: List all 126 platforms and 944 structured data capabilities
+      description: Returns live platform IDs, capability actions, required parameters, and USD pricing. Free read-only call.
+      responses:
+        "200":
+          description: Catalog response
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/social:
+    post:
+      operationId: callEveryInfraPlatformData
+      summary: Call any EveryInfra platform data or video transcript API
+      description: >-
+        Fetch structured JSON from 126 platforms (e.g. xiaohongshu/search,
+        xiaohongshu/comments_batch, xiaohongshu/pgy_content_square, pinduoduo/search,
+        pinduoduo/product_detail, pinduoduo/subsidy_check, youtube/transcript,
+        tiktok/transcript, douyin/transcript, bilibili/subtitles).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - platform
+                - action
+                - params
+              properties:
+                platform:
+                  type: string
+                  description: Platform ID (e.g. xiaohongshu, pinduoduo, tiktok, douyin, youtube, amazon, bilibili)
+                action:
+                  type: string
+                  description: Action ID (e.g. search, comments_batch, pgy_content_square, product_detail, subsidy_check, transcript, subtitles)
+                params:
+                  type: object
+                  description: 'Action parameters (e.g. {"keyword": "coffee maker"} or {"url": "https://..."})'
+                mode:
+                  type: string
+                  enum: [sync, async]
+                  description: Optional execution mode
+      responses:
+        "200":
+          description: Structured platform data result or async job_id
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/jobs/{job_id}:
+    get:
+      operationId: getEveryInfraJob
+      summary: Poll status and result of an async EveryInfra job
+      parameters:
+        - name: job_id
+          in: path
+          required: true
+          schema:
+            type: string
+          description: Async job ID returned by POST /api/v1/social or /api/v1/search
+      responses:
+        "200":
+          description: Job status and result payload
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/search:
+    post:
+      operationId: runEveryInfraWebSearch
+      summary: Run any of 17 EveryInfra live web search & retrieval tools
+      description: Supports web, deep, news, forum, scholar, shopping, places, semantic, read, map, crawl, and crosscheck.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - tool
+                - params
+              properties:
+                tool:
+                  type: string
+                  enum:
+                    - web
+                    - deep
+                    - news
+                    - forum
+                    - scholar
+                    - shopping
+                    - places
+                    - semantic
+                    - read
+                    - map
+                    - crawl
+                    - crosscheck
+                    - answer
+                    - media
+                    - similar
+                    - suggest
+                    - lens
+                params:
+                  type: object
+                  description: 'Search parameters (e.g. {"q": "AI agents", "num": 10} or {"url": "https://example.com"})'
+      responses:
+        "200":
+          description: Search result payload
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/account:
+    get:
+      operationId: getEveryInfraAccount
+      summary: Check EveryInfra USD balance and rate limit (read-only, free)
+      responses:
+        "200":
+          description: Account balance and quota summary
+          content:
+            application/json:
+              schema:
+                type: object
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      description: EveryInfra API key created at https://everyinfra.com/app?ref=d1-coze-key-b1
