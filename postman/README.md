@@ -1,0 +1,22 @@
+# EveryInfra Postman Collections (10 Vertical Collections — 60 Live-Verified Requests)
+
+Import any collection below directly into Postman (v2.1.0 JSON) to test **126 platforms (954 structured data APIs)**, **9 platform-native video transcript endpoints**, **17 live web search tools**, and **Remote MCP Streamable HTTP JSON-RPC** behind one EveryInfra API key.
+
+- **Get API Key**: <https://everyinfra.com/app?ref=d1-postman-readme-b1>
+- **Documentation**: <https://everyinfra.com/en/docs?ref=d1-postman-readme-b1>
+- **Pricing (USD, failed runs $0)**: <https://everyinfra.com/en/pricing?ref=d1-postman-readme-b1>
+
+## Included Collections
+
+1. [`01-xiaohongshu-api.postman_collection.json`](01-xiaohongshu-api.postman_collection.json) — Xiaohongshu (RedNote) 21 sync APIs (search, comments_batch, Pugongying, products, reviews)
+2. [`02-pinduoduo-api.postman_collection.json`](02-pinduoduo-api.postman_collection.json) — Pinduoduo 15 sync APIs (search, product_detail, reviews, 10B subsidy_check, shop_info, trending)
+3. [`03-youtube-api.postman_collection.json`](03-youtube-api.postman_collection.json) — YouTube native transcripts (`$0.56/1K`), search, video details, comments & channel uploads
+4. [`04-tiktok-api.postman_collection.json`](04-tiktok-api.postman_collection.json) — TikTok & TikTok Shop product search, native transcripts, creator profiles & comments
+5. [`05-instagram-api.postman_collection.json`](05-instagram-api.postman_collection.json) — Instagram profiles, posts, reels, comments & hashtag search
+6. [`06-amazon-ecommerce-api.postman_collection.json`](06-amazon-ecommerce-api.postman_collection.json) — Amazon, Shopee & Alibaba 1688 cross-border product sourcing & reviews
+7. [`07-linkedin-b2b-leads-api.postman_collection.json`](07-linkedin-b2b-leads-api.postman_collection.json) — LinkedIn jobs, companies, profiles & Google Maps business listings
+8. [`08-web-search-17-tools.postman_collection.json`](08-web-search-17-tools.postman_collection.json) — 17 live web search, news, forum, scholar, URL reader & anti-hallucination crosscheck tools
+9. [`09-mcp-server-jsonrpc.postman_collection.json`](09-mcp-server-jsonrpc.postman_collection.json) — Remote MCP Server (`POST https://api.everyinfra.com/mcp`) JSON-RPC handshake & tool calls
+10. [`10-video-transcripts-9-platforms.postman_collection.json`](10-video-transcripts-9-platforms.postman_collection.json) — All 9 platform-native video transcript endpoints (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR)
+
+Also import [`everyinfra-production.postman_environment.json`](everyinfra-production.postman_environment.json) and set `EVERYINFRA_API_KEY`. Free catalog (`/api/v1/social/catalog`) and MCP `initialize`/`tools/list` requests run without a key.

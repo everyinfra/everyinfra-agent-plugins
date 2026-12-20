@@ -1,0 +1,270 @@
+{
+  "info": {
+    "_postman_id": "eec5387d-a929-58b5-bc0f-8faf58e3fde2",
+    "name": "EveryInfra — Remote MCP Server (Streamable HTTP JSON-RPC)",
+    "description": "Connect Claude, Cursor, ChatGPT, and custom agents to EveryInfra's 10-tool Remote MCP Server at POST https://api.everyinfra.com/mcp.\n\n- Docs: https://everyinfra.com/en/mcp-server?ref=d1-pm-mcp-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-mcp-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-mcp-b1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{EVERYINFRA_API_KEY}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// EveryInfra Auto-Key & Sandbox Helper",
+          "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
+          "if (!existingKey) {",
+          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL');",
+          "  if (sandboxUrl) {",
+          "    pm.sendRequest({ url: sandboxUrl, method: 'POST', header: { 'Content-Type': 'application/json' }, body: { mode: 'raw', raw: JSON.stringify({ source: 'postman' }) } }, (err, res) => {",
+          "      if (!err && res && res.code === 200) {",
+          "        const body = res.json();",
+          "        if (body && body.api_key) pm.collectionVariables.set('EVERYINFRA_API_KEY', body.api_key);",
+          "      }",
+          "    });",
+          "  } else {",
+          "    console.warn('Set EVERYINFRA_API_KEY in Collection Variables (https://everyinfra.com/app?ref=d1-postman-key-b1). Free catalog/MCP tools-list endpoints work without a key.');",
+          "  }",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "https://api.everyinfra.com"
+    },
+    {
+      "key": "EVERYINFRA_API_KEY",
+      "value": ""
+    },
+    {
+      "key": "SANDBOX_TOKEN_URL",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "MCP Initialize (Free, No Key)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"initialize\",\n  \"params\": {\n    \"protocolVersion\": \"2025-03-26\",\n    \"capabilities\": {},\n    \"clientInfo\": {\n      \"name\": \"postman\",\n      \"version\": \"1.0\"\n    }\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/mcp",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "mcp"
+          ]
+        },
+        "description": "Handshake with EveryInfra Remote MCP.",
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "MCP List 10 Tools (Free, No Key)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"tools/list\",\n  \"params\": {}\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/mcp",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "mcp"
+          ]
+        },
+        "description": "Inspect all 10 compact tools with full readOnlyHint/openWorldHint/destructiveHint annotations.",
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "MCP Call: List Capabilities",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"everyinfra_list_capabilities\",\n    \"arguments\": {\n      \"platform\": \"xiaohongshu\"\n    }\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/mcp",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "mcp"
+          ]
+        },
+        "description": "Discover live actions and USD prices via MCP."
+      }
+    },
+    {
+      "name": "MCP Call: Get Account Balance (Free)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"everyinfra_get_account\",\n    \"arguments\": {}\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/mcp",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "mcp"
+          ]
+        },
+        "description": "Read-only balance and rate-limit check via MCP."
+      }
+    },
+    {
+      "name": "MCP Call: Web Search",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"everyinfra_search\",\n    \"arguments\": {\n      \"tool\": \"web\",\n      \"params\": {\n        \"q\": \"EveryInfra API\"\n      }\n    }\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/mcp",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "mcp"
+          ]
+        },
+        "description": "Invoke EverySearch through MCP."
+      }
+    }
+  ]
+}
