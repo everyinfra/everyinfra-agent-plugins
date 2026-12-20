@@ -258,6 +258,26 @@
         ],
         "wave": 2
       }
+    },
+    "marketing-voc-research": {
+      "runtime": "mcp",
+      "qoder_description": "Runs cross-platform Voice of Customer (VoC) market research and drafts a cited campaign brief from live Trustpilot, G2, App Store, Reddit, and TikTok reviews via EveryInfra.",
+      "clawhub": {
+        "name": "EveryInfra Marketing VoC Research and Campaign Brief",
+        "description": null,
+        "categories": [
+          "research",
+          "automation"
+        ],
+        "topics": [
+          "marketing",
+          "voc",
+          "trustpilot",
+          "g2",
+          "market-research"
+        ],
+        "wave": 2
+      }
     }
   }
 }
