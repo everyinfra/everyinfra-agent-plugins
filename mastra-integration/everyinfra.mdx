@@ -1,0 +1,190 @@
+---
+title: "EveryInfra | Tools"
+description: "Connect Mastra agents and workflows to EveryInfra's 126-platform structured data API (954 endpoints), 9 platform-native video transcript endpoints, and 17 live web search tools via Remote MCP or TypeScript SDK."
+packages:
+  - "@mastra/core"
+  - "@mastra/mcp"
+---
+
+import Steps from "@site/src/components/Steps";
+import StepItem from "@site/src/components/StepItem";
+
+# EveryInfra
+
+[EveryInfra](https://everyinfra.com/en/docs?ref=d1-mastra-doc-b1) provides structured public data across **126 platforms (954 APIs)** — including Xiaohongshu (21 sync endpoints), Pinduoduo (`search`, `reviews`, `shop_products`, `category_products`), TikTok, YouTube, Douyin, Instagram, Amazon, and LinkedIn — plus **9 platform-native video transcript endpoints** (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR) and **17 live web search tools** behind one API key.
+
+You can connect EveryInfra to Mastra in two ways:
+
+1. **Remote MCP (`@mastra/mcp`)** — zero boilerplate, exposes EveryInfra's compact toolset directly to your Mastra agent.
+2. **Typed Mastra Tools (`createTool` + `everyinfra` SDK)** — full Zod schemas for deterministic workflows.
+
+## Prerequisites
+
+- Node.js `v22.13.0` or later
+- An EveryInfra API key ([create one at everyinfra.com/app](https://everyinfra.com/app?ref=d1-mastra-doc-b1)) — or use the zero-signup sandbox endpoint (`POST https://api.everyinfra.com/api/v1/sandbox/token`, 30 calls or 5 US cents) for quick evaluation
+- An API key from a supported [Model Provider](/models)
+- An existing Mastra project
+
+## Option 1: Connect via Remote MCP (`@mastra/mcp`)
+
+Install `@mastra/mcp`:
+
+```bash npm2yarn
+npm install @mastra/mcp
+```
+
+Add your key to `.env`:
+
+```bash title=".env"
+EVERYINFRA_API_KEY=your-everyinfra-api-key
+```
+
+Create `src/mastra/mcp/everyinfra.ts`:
+
+```ts title="src/mastra/mcp/everyinfra.ts"
+import { MCPClient } from '@mastra/mcp'
+
+export const everyinfraMcp = new MCPClient({
+  servers: {
+    // OAuth-enabled connectors use https://api.everyinfra.com/mcp/all;
+    // Bearer API key connections use https://api.everyinfra.com/mcp.
+    everyinfra: {
+      url: new URL(process.env.EVERYINFRA_MCP_URL ?? 'https://api.everyinfra.com/mcp/all'),
+      requestInit: {
+        headers: {
+          Authorization: `Bearer ${process.env.EVERYINFRA_API_KEY!}`,
+        },
+      },
+    },
+  },
+})
+```
+
+Attach the live MCP tools to any Mastra agent:
+
+```ts title="src/mastra/agents/research-agent.ts"
+import { Agent } from '@mastra/core/agent'
+import { everyinfraMcp } from '../mcp/everyinfra'
+
+export const researchAgent = new Agent({
+  id: 'everyinfra-research-agent',
+  name: 'EveryInfra Research Agent',
+  instructions:
+    'Discover capabilities with everyinfra_list_capabilities, call structured platform data or per-platform video transcripts via everyinfra_call_api, and verify facts with everyinfra_search.',
+  model: 'openai/gpt-4o-mini',
+  tools: await everyinfraMcp.getTools(),
+})
+```
+
+## Option 2: Build Typed Mastra Tools (`createTool`)
+
+<Steps>
+  <StepItem>
+    Install the official `everyinfra` SDK and `zod`:
+
+    ```bash npm2yarn
+    npm install everyinfra zod
+    ```
+  </StepItem>
+  <StepItem>
+    Create `src/mastra/tools/everyinfra.ts`:
+
+    ```ts title="src/mastra/tools/everyinfra.ts"
+    import { createTool } from '@mastra/core/tools'
+    import { z } from 'zod'
+
+    const BASE_URL = 'https://api.everyinfra.com'
+
+    export const TRANSCRIPT_ACTIONS = {
+      youtube: 'transcript',
+      tiktok: 'transcript',
+      douyin: 'transcript',
+      bilibili: 'subtitles',
+      twitter: 'video_transcript',
+      reddit: 'post_transcript',
+      facebook: 'post_transcript',
+      linkedin: 'transcript',
+      youku: 'transcript',
+    } as const
+
+    async function callEveryInfra(path: string, body: Record<string, unknown>, apiKey?: string) {
+      const key = apiKey ?? process.env.EVERYINFRA_API_KEY
+      if (!key) {
+        throw new Error('Missing EVERYINFRA_API_KEY (create one at https://everyinfra.com/app?ref=d1-mastra-doc-b1)')
+      }
+      const res = await fetch(`${BASE_URL}${path}`, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${key}`,
+          'Content-Type': 'application/json',
+          'Idempotency-Key': `mastra-${crypto.randomUUID()}`,
+        },
+        body: JSON.stringify(body),
+      })
+      if (!res.ok) {
+        throw new Error(`EveryInfra HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`)
+      }
+      return res.json()
+    }
+
+    export const everyinfraPlatformDataTool = createTool({
+      id: 'everyinfra-platform-data',
+      description:
+        'Fetch structured public data from 126 platforms (e.g. xiaohongshu/search, xiaohongshu/comments_batch, pinduoduo/search, pinduoduo/reviews, pinduoduo/shop_products, tiktok/shop_search, amazon/reviews).',
+      inputSchema: z.object({
+        platform: z.string().min(1),
+        action: z.string().min(1),
+        params: z.record(z.unknown()).default({}),
+      }),
+      execute: async ({ context }) => {
+        return callEveryInfra('/api/v1/social', {
+          platform: context.platform,
+          action: context.action,
+          params: context.params,
+        })
+      },
+    })
+
+    export const everyinfraVideoTranscriptTool = createTool({
+      id: 'everyinfra-video-transcript',
+      description:
+        'Extract platform-native video transcripts across 9 video platforms (youtube, tiktok, douyin, bilibili, twitter, reddit, facebook, linkedin, youku).',
+      inputSchema: z.object({
+        platform: z.enum(['youtube', 'tiktok', 'douyin', 'bilibili', 'twitter', 'reddit', 'facebook', 'linkedin', 'youku']),
+        url: z.string().url(),
+      }),
+      execute: async ({ context }) => {
+        const action = TRANSCRIPT_ACTIONS[context.platform]
+        return callEveryInfra('/api/v1/social', {
+          platform: context.platform,
+          action,
+          params: { url: context.url },
+        })
+      },
+    })
+
+    export const everyinfraWebSearchTool = createTool({
+      id: 'everyinfra-web-search',
+      description: 'Run any of 17 live EveryInfra web search, news, forum, scholar, URL reader, crawl, or crosscheck tools.',
+      inputSchema: z.object({
+        tool: z.enum(['web', 'deep', 'news', 'forum', 'scholar', 'shopping', 'places', 'semantic', 'read', 'map', 'crawl', 'crosscheck']),
+        params: z.record(z.unknown()),
+      }),
+      execute: async ({ context }) => {
+        return callEveryInfra('/api/v1/search', {
+          tool: context.tool,
+          params: context.params,
+        })
+      },
+    })
+    ```
+  </StepItem>
+</Steps>
+
+## Resources
+
+- [EveryInfra API Documentation](https://everyinfra.com/en/docs?ref=d1-mastra-doc-b1)
+- [EveryInfra Remote MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-mastra-doc-b1)
+- [Xiaohongshu Sync API Guide](https://everyinfra.com/en/xiaohongshu-api?ref=d1-mastra-doc-b1)
+- [Pinduoduo Sync API Guide](https://everyinfra.com/en/pinduoduo-api?ref=d1-mastra-doc-b1)
+- [Pricing (USD, failed calls $0)](https://everyinfra.com/en/pricing?ref=d1-mastra-doc-b1)
