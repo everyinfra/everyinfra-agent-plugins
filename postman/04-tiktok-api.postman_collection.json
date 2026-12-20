@@ -1,0 +1,279 @@
+{
+  "info": {
+    "_postman_id": "8c9b0581-b2e5-58c4-bb3c-66e8fa1d5e60",
+    "name": "EveryInfra — TikTok & TikTok Shop API",
+    "description": "Structured TikTok videos, native transcripts, TikTok Shop product search, creator profiles, and comments.\n\n- Docs: https://everyinfra.com/en/tiktok-api?ref=d1-pm-tt-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-tt-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-tt-b1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{EVERYINFRA_API_KEY}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// EveryInfra Auto-Key & Sandbox Helper",
+          "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
+          "if (!existingKey) {",
+          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL');",
+          "  if (sandboxUrl) {",
+          "    pm.sendRequest({ url: sandboxUrl, method: 'POST', header: { 'Content-Type': 'application/json' }, body: { mode: 'raw', raw: JSON.stringify({ source: 'postman' }) } }, (err, res) => {",
+          "      if (!err && res && res.code === 200) {",
+          "        const body = res.json();",
+          "        if (body && body.api_key) pm.collectionVariables.set('EVERYINFRA_API_KEY', body.api_key);",
+          "      }",
+          "    });",
+          "  } else {",
+          "    console.warn('Set EVERYINFRA_API_KEY in Collection Variables (https://everyinfra.com/app?ref=d1-postman-key-b1). Free catalog/MCP tools-list endpoints work without a key.');",
+          "  }",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "https://api.everyinfra.com"
+    },
+    {
+      "key": "EVERYINFRA_API_KEY",
+      "value": ""
+    },
+    {
+      "key": "SANDBOX_TOKEN_URL",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Extract TikTok Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tiktok\",\n  \"action\": \"transcript\",\n  \"params\": {\n    \"url\": \"https://www.tiktok.com/@tiktok/video/7106594312292453675\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Platform-native TikTok video transcript. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "Search TikTok Videos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tiktok\",\n  \"action\": \"search\",\n  \"params\": {\n    \"keyword\": \"coffee gadget\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Search public TikTok videos. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "TikTok Shop Product Search",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tiktok\",\n  \"action\": \"shop_search\",\n  \"params\": {\n    \"keyword\": \"wireless earbuds\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Search TikTok Shop product listings. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "Creator Profile",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tiktok\",\n  \"action\": \"profile\",\n  \"params\": {\n    \"username\": \"tiktok\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch public creator profile stats. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "Video Comments",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tiktok\",\n  \"action\": \"comments\",\n  \"params\": {\n    \"url\": \"https://www.tiktok.com/@tiktok/video/7106594312292453675\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch public TikTok video comments. | Live price: $0.56/1K (sync)"
+      }
+    }
+  ]
+}

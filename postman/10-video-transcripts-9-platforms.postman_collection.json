@@ -1,0 +1,455 @@
+{
+  "info": {
+    "_postman_id": "148fa91e-73f0-509f-9280-892462d41466",
+    "name": "EveryInfra — 9-Platform Native Video Transcripts API",
+    "description": "Per-platform native caption & transcript endpoints across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR).\n\n- Docs: https://everyinfra.com/en/docs?ref=d1-pm-vid-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-vid-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-vid-b1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{EVERYINFRA_API_KEY}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// EveryInfra Auto-Key & Sandbox Helper",
+          "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
+          "if (!existingKey) {",
+          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL');",
+          "  if (sandboxUrl) {",
+          "    pm.sendRequest({ url: sandboxUrl, method: 'POST', header: { 'Content-Type': 'application/json' }, body: { mode: 'raw', raw: JSON.stringify({ source: 'postman' }) } }, (err, res) => {",
+          "      if (!err && res && res.code === 200) {",
+          "        const body = res.json();",
+          "        if (body && body.api_key) pm.collectionVariables.set('EVERYINFRA_API_KEY', body.api_key);",
+          "      }",
+          "    });",
+          "  } else {",
+          "    console.warn('Set EVERYINFRA_API_KEY in Collection Variables (https://everyinfra.com/app?ref=d1-postman-key-b1). Free catalog/MCP tools-list endpoints work without a key.');",
+          "  }",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "https://api.everyinfra.com"
+    },
+    {
+      "key": "EVERYINFRA_API_KEY",
+      "value": ""
+    },
+    {
+      "key": "SANDBOX_TOKEN_URL",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "YouTube Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"youtube\",\n  \"action\": \"transcript\",\n  \"params\": {\n    \"url\": \"https://www.youtube.com/watch?v=k8MffCphXJY\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "YouTube native captions/transcript. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "TikTok Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tiktok\",\n  \"action\": \"transcript\",\n  \"params\": {\n    \"url\": \"https://www.tiktok.com/@tiktok/video/7106594312292453675\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "TikTok native transcript. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "Douyin Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"douyin\",\n  \"action\": \"transcript\",\n  \"params\": {\n    \"url\": \"https://www.douyin.com/video/7300000000000000000\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Douyin native transcript. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "Bilibili Subtitles",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"bilibili\",\n  \"action\": \"subtitles\",\n  \"params\": {\n    \"url\": \"https://www.bilibili.com/video/BV1GJ411x7h7\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Bilibili native subtitles. | Live price: $0.79/1K (sync)"
+      }
+    },
+    {
+      "name": "X (Twitter) Video Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"twitter\",\n  \"action\": \"video_transcript\",\n  \"params\": {\n    \"url\": \"https://x.com/X/status/1800000000000000000\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "X/Twitter video transcript. | Live price: $0.96/1K (sync)"
+      }
+    },
+    {
+      "name": "Reddit Post Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"reddit\",\n  \"action\": \"post_transcript\",\n  \"params\": {\n    \"url\": \"https://www.reddit.com/r/videos/comments/example/\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Reddit video post transcript. | Live price: $0.79/1K (sync)"
+      }
+    },
+    {
+      "name": "Facebook Post Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"facebook\",\n  \"action\": \"post_transcript\",\n  \"params\": {\n    \"url\": \"https://www.facebook.com/watch/?v=1234567890\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Facebook video transcript. | Live price: $0.96/1K (sync)"
+      }
+    },
+    {
+      "name": "LinkedIn Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"linkedin\",\n  \"action\": \"transcript\",\n  \"params\": {\n    \"url\": \"https://www.linkedin.com/posts/example\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "LinkedIn video transcript. | Live price: $0.56/1K (sync)"
+      }
+    },
+    {
+      "name": "Youku Transcript",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"youku\",\n  \"action\": \"transcript\",\n  \"params\": {\n    \"url\": \"https://v.youku.com/v_show/id_XNjAwMDAwMDAwMA==.html\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Youku video transcript. | Live price: $2.78/1K (async)"
+      }
+    }
+  ]
+}
