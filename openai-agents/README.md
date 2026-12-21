@@ -4,7 +4,7 @@
 
 Official async [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) (`openai-agents`) tools for [EveryInfra](https://everyinfra.com/en/docs?ref=d1-oai-agents-b1):
 
-- **138 structured public-data platforms (1,142 APIs)**: TikTok, TikTok Shop, YouTube, Xiaohongshu (RedNote), Douyin, Instagram, Amazon, Shopee, Pinduoduo, 1688, X (Twitter), Reddit, LinkedIn, Google Maps, and ChatGPT/Perplexity citations.
+- **139 structured public-data platforms (1,151 APIs)**: TikTok, TikTok Shop, YouTube, Xiaohongshu (RedNote), Douyin, Instagram, Amazon, Shopee, Pinduoduo, 1688, X (Twitter), Reddit, LinkedIn, Google Maps, and ChatGPT/Perplexity citations.
 - **17 live web search & Markdown crawl tools (`$0.69/1K`)**: `web`, `deep`, `news`, `forum`, `scholar`, `shopping`, `places`, `semantic`, `crosscheck`, plus Firecrawl v1 HTTP 410 drop-in `read`, `map`, and `crawl`.
 - **9 platform-native video transcript endpoints**: `youtube/transcript`, `tiktok/transcript`, `douyin/transcript`, `bilibili/subtitles`, `twitter/video_transcript`, `reddit/post_transcript`, `facebook/post_transcript`, `linkedin/transcript`, `youku/transcript` (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR).
 - **Production defaults**: async `httpx`, flat top-level tool parameters, automatic `Idempotency-Key`, `429/502/503/504` exponential backoff, and automatic async `job_id` polling. Pay-as-you-go USD from `$0.56/1K` with per-key spend caps and RPM limits.
@@ -44,6 +44,6 @@ asyncio.run(main())
 ## Links
 
 - **Get an API Key**: [everyinfra.com/app](https://everyinfra.com/app?ref=d1-oai-agents-b1)
-- **Full API Documentation (138 Platforms / 1,142 APIs)**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-oai-agents-b1)
+- **Full API Documentation (139 Platforms / 1,151 APIs)**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-oai-agents-b1)
 - **Transparent USD Pricing**: [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=d1-oai-agents-b1)
 - **Remote MCP Server**: [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d1-oai-agents-b1)

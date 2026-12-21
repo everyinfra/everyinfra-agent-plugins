@@ -1,7 +1,7 @@
 """Google Agent Development Kit (`google-adk`) async tools for EveryInfra.
 
 Provides 5 plain async Python callables (auto-wrapped as ADK FunctionTools by
-`google.adk.agents.Agent(tools=...)`) covering 138 platforms (1,142 structured
+`google.adk.agents.Agent(tools=...)`) covering 139 platforms (1,151 structured
 APIs), 17 live web search & Markdown crawl tools ($0.69/1K; Google Custom Search
 JSON API Jan 1 EOL replacement), TwitterAPI.io 410 drop-in X search ($0.79/1K),
 and 9 platform-native video transcript endpoints ($0.56/1K captions; $2.50/1K min ASR).
@@ -197,10 +197,10 @@ def create_everyinfra_adk_tools(
         url: str = "",
         extra_params_json: str = "",
     ) -> Dict[str, Any]:
-        """Use when the agent needs structured public data across 138 platforms (1,142 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).
+        """Use when the agent needs structured public data across 139 platforms (1,151 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).
 
         Args:
-            platform: Platform ID from EveryInfra's 138-platform catalog.
+            platform: Platform ID from EveryInfra's 139-platform catalog.
             action: Endpoint action ID (e.g. search, profile, comments, reviews, shop_products).
             keyword: Optional search keyword.
             url: Optional item or profile URL.

@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "openai-agents-everyinfra"
 version = "0.1.0"
-description = "Official OpenAI Agents SDK tools for EveryInfra: 138 structured public-data platforms (1,142 APIs), 17 live web search & Markdown crawl tools ($0.69/1K), and 9 per-platform video transcript endpoints behind one API key."
+description = "Official OpenAI Agents SDK tools for EveryInfra: 139 structured public-data platforms (1,151 APIs), 17 live web search & Markdown crawl tools ($0.69/1K), and 9 per-platform video transcript endpoints behind one API key."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"

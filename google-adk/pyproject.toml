@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "google-adk-everyinfra"
 version = "0.1.0"
-description = "Official Google Agent Development Kit (ADK) async tools for EveryInfra: 138 platforms (1,142 structured data APIs), 17 live web search & Markdown crawl tools, TwitterAPI.io 410 drop-in X search, and 9 per-platform video transcript endpoints."
+description = "Official Google Agent Development Kit (ADK) async tools for EveryInfra: 139 platforms (1,151 structured data APIs), 17 live web search & Markdown crawl tools, TwitterAPI.io 410 drop-in X search, and 9 per-platform video transcript endpoints."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"

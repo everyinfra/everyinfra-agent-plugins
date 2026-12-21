@@ -1,4 +1,4 @@
-"""Official OpenAI Agents SDK tools for EveryInfra (138 platforms / 1,142 APIs, 17 search & Markdown crawl tools, 9 video transcript platforms)."""
+"""Official OpenAI Agents SDK tools for EveryInfra (139 platforms / 1,151 APIs, 17 search & Markdown crawl tools, 9 video transcript platforms)."""
 
 from __future__ import annotations
 
@@ -260,7 +260,7 @@ def everyinfra_tools(
         sort: Optional[str] = None,
         mode: Optional[Literal["sync", "async"]] = None,
     ) -> str:
-        """Use when you need structured public JSON (posts, profiles, comments, products, reviews, local business listings, or AI citations) from 138 platforms (1,142 APIs) via EveryInfra.
+        """Use when you need structured public JSON (posts, profiles, comments, products, reviews, local business listings, or AI citations) from 139 platforms (1,151 APIs) via EveryInfra.
 
         Pass flat top-level keyword/url/username/product_id/limit. For general web search or URL Markdown reading, use everyinfra_search or everyinfra_web_reader instead.
         """

@@ -1,6 +1,6 @@
 """Microsoft AutoGen (`autogen-core`) async FunctionTools for EveryInfra.
 
-Covers 138 platforms (1,142 structured public data APIs), 17 live web search &
+Covers 139 platforms (1,151 structured public data APIs), 17 live web search &
 Markdown crawl tools ($0.69/1K, drop-in replacement for Google Custom Search
 JSON API), and 9 platform-native video transcript endpoints ($0.56/1K captions,
 $2.50/1K min long-video ASR).
@@ -177,13 +177,13 @@ def create_everyinfra_autogen_tools(
         return json.dumps(out, ensure_ascii=False)
 
     async def everyinfra_social_data(
-        platform: Annotated[str, "Platform ID from EveryInfra's 138 platforms (e.g. tiktok, youtube, instagram, amazon, linkedin, reddit, douyin, xiaohongshu, pinduoduo)."],
+        platform: Annotated[str, "Platform ID from EveryInfra's 139 platforms (e.g. tiktok, youtube, instagram, amazon, linkedin, reddit, douyin, xiaohongshu, pinduoduo)."],
         action: Annotated[str, "Action ID on that platform (e.g. search, profile, comments, reviews, shop_products)."],
         keyword: Annotated[Optional[str], "Optional keyword for search actions."] = None,
         url: Annotated[Optional[str], "Optional item/post/profile URL."] = None,
         extra_params_json: Annotated[Optional[str], "Optional JSON object string for additional endpoint parameters."] = None,
     ) -> str:
-        """Use when an agent needs structured public data from any of 138 platforms (1,142 APIs) without cookies or browser scraping."""
+        """Use when an agent needs structured public data from any of 139 platforms (1,151 APIs) without cookies or browser scraping."""
         params: Dict[str, Any] = {}
         if extra_params_json:
             parsed = json.loads(extra_params_json)
@@ -235,7 +235,7 @@ def create_everyinfra_autogen_tools(
         ),
         FunctionTool(
             everyinfra_social_data,
-            description="Use when you need structured public data across 138 platforms (1,142 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
+            description="Use when you need structured public data across 139 platforms (1,151 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
         ),
         FunctionTool(
             everyinfra_video_transcript,
