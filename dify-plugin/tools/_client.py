@@ -11,7 +11,7 @@ import uuid
 from typing import Any, Dict, Optional
 
 BASE_URL = "https://api.everyinfra.com"
-USER_AGENT = "everyinfra-dify-plugin/0.1.1"
+USER_AGENT = "everyinfra-dify-plugin/0.1.2"
 RETRYABLE_CODES = {429, 502, 503, 504}
 RETRY_DELAYS = (2.0, 5.0, 12.0)
 IN_PROGRESS_STATUSES = {"queued", "pending", "running", "in_progress", "processing"}
