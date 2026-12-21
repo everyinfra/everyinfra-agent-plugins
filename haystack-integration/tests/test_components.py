@@ -13,6 +13,7 @@ from everyinfra_haystack import (
     EveryInfraClient,
     EveryInfraDataFetcher,
     EveryInfraTranscriptFetcher,
+    EveryInfraWebCrawler,
     EveryInfraWebSearch,
 )
 
@@ -84,11 +85,35 @@ class TestEveryInfraHaystack(unittest.TestCase):
                 {"title": "Haystack Docs", "snippet": "Build RAG", "url": "https://docs.haystack.deepset.ai"},
             ]
         }
-        with patch.object(EveryInfraClient, "search", return_value=fake_payload):
+        with patch.object(EveryInfraClient, "search", return_value=fake_payload) as mock_search:
             with patch.dict("os.environ", {"EVERYINFRA_API_KEY": "ei_test_key"}):
                 out = pipe.run({"search": {"query": "haystack"}})
+        mock_search.assert_called_once_with("web", {"q": "haystack"})
         self.assertEqual(out["search"]["links"], ["https://docs.haystack.deepset.ai"])
         self.assertIn("Haystack Docs", out["search"]["documents"][0].content)
+
+    def test_web_crawler_firecrawl_410_replacement(self) -> None:
+        comp = EveryInfraWebCrawler(mode="scrape")
+        restored = EveryInfraWebCrawler.from_dict(comp.to_dict())
+        self.assertEqual(restored.mode, "read")
+
+        fake_crawl = {
+            "data": {
+                "pages": [
+                    {"title": "Docs", "markdown": "# EveryInfra Docs", "url": "https://everyinfra.com/en/docs"},
+                    {"title": "Pricing", "text": "USD 0.69/1K", "url": "https://everyinfra.com/en/pricing"},
+                ]
+            }
+        }
+        with patch.object(EveryInfraClient, "search", return_value=fake_crawl) as mock_search:
+            with patch.dict("os.environ", {"EVERYINFRA_API_KEY": "ei_test_key"}):
+                out = restored.run(url="https://everyinfra.com/en/docs", mode="crawl", num=2, instructions="pricing")
+        mock_search.assert_called_once_with(
+            "crawl",
+            {"url": "https://everyinfra.com/en/docs", "num": 2, "instructions": "pricing"},
+        )
+        self.assertEqual(len(out["documents"]), 2)
+        self.assertEqual(out["links"], ["https://everyinfra.com/en/docs", "https://everyinfra.com/en/pricing"])
 
     def test_transcript_fetcher_vertical_routing(self) -> None:
         self.assertEqual(len(TRANSCRIPT_PLATFORM_ACTIONS), 9)
