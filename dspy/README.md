@@ -1,0 +1,25 @@
+# dspy-everyinfra
+
+Official **Stanford DSPy (`dspy.Tool` + `dspy.Retrieve`)** integration for [EveryInfra](https://everyinfra.com/en/docs?ref=d1-dspy-b1) — one Bearer API key for **138 platforms (1,142 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`, Google Custom Search JSON API replacement), **31 live X/Twitter endpoints** (`$0.56–$0.79/1K`, TwitterAPI.io HTTP 410 replacement), and **9 per-platform video transcript endpoints** (`$0.56/1K` captions; `$2.50/1K min` ASR).
+
+Billed pay-as-you-go in USD from `$0.56/1K` calls with per-key USD spend caps and RPM limits.
+
+## Quickstart
+
+```python
+import dspy
+from dspy_everyinfra import EveryInfraRM, create_everyinfra_dspy_tools
+
+# 1. ReAct agent with 5 live EveryInfra tools
+react = dspy.ReAct("question -> answer", tools=create_everyinfra_dspy_tools())
+
+# 2. Or live web RAG retriever
+rm = EveryInfraRM(tool="web", k=5)
+passages = rm("best structured web data API for AI agents").passages
+```
+
+## Links
+
+- API Docs: https://everyinfra.com/en/docs?ref=d1-dspy-b1
+- Console & API Keys: https://everyinfra.com/app?ref=d1-dspy-b1
+- Pricing: https://everyinfra.com/en/pricing?ref=d1-dspy-b1
