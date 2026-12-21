@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pydantic-ai-everyinfra"
+version = "0.1.0"
+description = "Official PydanticAI tools for EveryInfra: 138 structured public-data platforms (1,142 APIs), 17 live web search & Markdown crawl tools ($0.69/1K), and 9 per-platform video transcript endpoints behind one API key."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "EveryInfra", email = "hello@everyinfra.com" }]
+keywords = [
+    "pydantic-ai",
+    "pydantic",
+    "everyinfra",
+    "ai-agents",
+    "web-search",
+    "web-scraping",
+    "markdown-crawler",
+    "video-transcript",
+    "xiaohongshu",
+    "tiktok",
+    "youtube",
+    "pinduoduo",
+    "amazon",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "pydantic-ai-slim>=0.1.0",
+    "httpx>=0.25.0",
+]
+
+[project.urls]
+Documentation = "https://everyinfra.com/en/docs?ref=d1-pydantic-ai-b1"
+Homepage = "https://everyinfra.com/en/docs?ref=d1-pydantic-ai-b1"
+Pricing = "https://everyinfra.com/en/pricing?ref=d1-pydantic-ai-b1"
+Console = "https://everyinfra.com/app?ref=d1-pydantic-ai-b1"
+Repository = "https://github.com/everyinfra/everyinfra-agent-plugins"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pydantic_ai_everyinfra"]
