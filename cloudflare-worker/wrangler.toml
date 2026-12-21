@@ -1,0 +1,10 @@
+name = "everyinfra-edge-gateway"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+EVERYINFRA_BASE_URL = "https://api.everyinfra.com"
+
+# Set secrets via:
+#   wrangler secret put EVERYINFRA_API_KEY
+#   wrangler secret put EDGE_CLIENT_TOKEN   # optional bearer guard for your callers
