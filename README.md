@@ -1,11 +1,11 @@
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (138 platforms, 1,142 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/banner-en.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (139 platforms, 1,151 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/banner-en.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,142 data APIs across 138 platforms." src="assets/hero-light.svg" width="100%">
+    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,151 data APIs across 139 platforms." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -14,7 +14,8 @@
   <a href="https://vscode.dev/redirect/mcp/install?name=everyinfra&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.everyinfra.com%2Fmcp%22%2C%22headers%22%3A%7B%22Authorization%22%3A%22Bearer%20%3CAPI%20Key%3E%22%7D%7D"><img src="https://img.shields.io/badge/Install_in_VS_Code-0065A9?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Install in VS Code"></a>
   <a href="#claude-code"><img src="https://img.shields.io/badge/Claude_Code-one_command-B4532A?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code: one command"></a>
   <a href="#codex"><img src="https://img.shields.io/badge/Codex-one_command-2F363D?style=for-the-badge" alt="Codex: one command"></a>
-  <a href="https://glama.ai/mcp/connectors/com.everyinfra/everyinfra"><img src="https://glama.ai/mcp/connectors/com.everyinfra/everyinfra/badges/score.svg" alt="EveryInfra MCP connector rated on Glama" height="28"></a>
+  <a href="https://glama.ai/mcp/servers/everyinfra/everyinfra-agent-plugins/schema"><img src="https://img.shields.io/badge/Glama_TDQS-A_(4.4%2F5.0)-16A34A?style=for-the-badge" alt="Glama TDQS A 4.4/5.0"></a>
+  <a href="https://sealkeeper.run/agents/everyinfra.com/api-everyinfra-com"><img src="https://img.shields.io/badge/SealKeeper-SEAL_Silver-475569?style=for-the-badge" alt="SealKeeper SEAL Silver Active"></a>
   <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
   <a href="https://gitmcp.io/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/GitMCP-Agent_Docs-111827?style=for-the-badge" alt="Connect EveryInfra docs via GitMCP"></a>
   <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Marketplace Plugin"></a>
@@ -28,7 +29,7 @@
 
 # EveryInfra MCP Server & Agent Plugin
 
-One API key and one MCP endpoint for public web data: **1,142 data APIs across 138 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits.
+One API key and one MCP endpoint for public web data: **1,151 data APIs across 139 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits.
 
 > **New · [`firecrawl-v1-migration`](./plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md) Skill & [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli)**: Drop-in `$0.69/1K` replacement for Firecrawl v1 HTTP 410 (`/v1/scrape` -> `read`, `/v1/map` -> `map`, `/v1/crawl` -> `crawl`) via CLI, Remote MCP, n8n Template #16, and `langchain-everyinfra` `EveryInfraWebLoader` ([Get API Key](https://everyinfra.com/app?ref=d1-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-fc410-b1)).
 > **New · [`marketing-voc-research`](./marketing-voc-research/) Agent Skill**: Turn any competitor brand into a cited **`VoC Campaign Brief`** from live **Trustpilot + G2 + App Store + Reddit + TikTok** reviews + landing-page diff ([Get API Key](https://everyinfra.com/app?ref=d1-mktvoc-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-mktvoc-b1)).
@@ -66,17 +67,17 @@ Each card opens our listing on that directory.
   <a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-en.jpg" width="32%" alt="EveryInfra on integrations.sh"></a>
 </p>
 
-## 138 platforms, one JSON shape
+## 139 platforms, one JSON shape
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/platform-wall-en-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/platform-wall-en-light.svg">
-    <img alt="Logos of 23 of the 138 platforms with their number of data APIs" src="assets/platform-wall-en-light.svg" width="100%">
+    <img alt="Logos of 23 of the 139 platforms with their number of data APIs" src="assets/platform-wall-en-light.svg" width="100%">
   </picture>
 </p>
 
-<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 138 platforms and 1,142 APIs →</b></a></p>
+<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 139 platforms and 1,151 APIs →</b></a></p>
 
 ## Quick start
 
@@ -113,11 +114,21 @@ Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via
 
 | You want | Use | You get |
 | --- | --- | --- |
-| Live tools in an agent | Remote MCP | `https://api.everyinfra.com/mcp`, current tool schemas |
-| Reusable workflows | This plugin | 9 skills (router, 5 products, 2 workflows, CLI) plus MCP metadata |
-| A shell or a coding agent | Command line | `pipx install everyinfra`: dry-run cost previews, a budget cap, results written to files |
-| Visual workflows & AI Agents | Official n8n Node | [`n8n-nodes-everyinfra@0.2.0`](https://github.com/everyinfra/n8n-nodes-everyinfra) (Top 15 presets, 9 video transcript platforms, async polling, SLSA v1) |
-| An app or a CI job | REST / SDK | [API docs](https://everyinfra.com/en/docs?ref=d1-plugin-rest-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=path_rest), Python and Node clients |
+| Live tools in an agent | Remote MCP | `https://api.everyinfra.com/mcp`, 10 live tools (`Glama TDQS A · 4.4/5.0`, `SealKeeper Silver`) |
+| Reusable workflows | This plugin | **16 skills** (router, product, migration, VoC & open `SKILL.md`) plus MCP metadata |
+| A shell or a coding agent | Command line | [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli) (`npx -y @everyinfra/cli` / `uvx everyinfra-cli`): dry-run previews, `--jsonl`, sandbox |
+| Visual workflows & AI Agents | Official n8n / Dify / Coze | [`n8n-nodes-everyinfra@0.2.3`](https://github.com/everyinfra/n8n-nodes-everyinfra) (Verified, 19 templates), [Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra), [`coze-plugin/`](./coze-plugin/) |
+| An app, framework or Edge worker | Official SDKs & Starters | [API docs](https://everyinfra.com/en/docs?ref=d1-plugin-rest-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=path_rest) + 25+ official AI framework, language & edge kits below |
+
+### Official AI Framework, Language SDK & Edge Starter Matrix
+
+| Category | Official Kits in This Repository |
+| --- | --- |
+| **TypeScript / JS Agent Frameworks** | [`vercel-ai-sdk/`](./vercel-ai-sdk/) · [`anthropic-claude-ts/`](./anthropic-claude-ts/) · [`openai-agents-ts/`](./openai-agents-ts/) · [`langgraph-js/`](./langgraph-js/) · [`mastra-integration/`](./mastra-integration/) |
+| **Python AI Agent Frameworks** | [`pydantic-ai/`](./pydantic-ai/) · [`openai-agents/`](./openai-agents/) · [`autogen/`](./autogen/) · [`semantic-kernel/`](./semantic-kernel/) · [`google-adk/`](./google-adk/) · [`smolagents/`](./smolagents/) · [`dspy/`](./dspy/) · [`strands-agents/`](./strands-agents/) · [`agno-toolkit/`](./agno-toolkit/) · [`haystack-integration/`](./haystack-integration/) |
+| **Zero-Dep Language SDKs** | [`go-sdk/`](./go-sdk/) (`Go`) · [`ruby-sdk/`](./ruby-sdk/) (`Ruby`) · [`swift-sdk/`](./swift-sdk/) (`Swift 6`) |
+| **Edge, MCP Bridge & Connectors** | [`cloudflare-worker/`](./cloudflare-worker/) · [`nextjs-edge-starter/`](./nextjs-edge-starter/) · [`glama-mcp-proxy/`](./glama-mcp-proxy/) · [`dify-plugin/`](./dify-plugin/) · [`coze-plugin/`](./coze-plugin/) · [`airbyte-connector/`](./airbyte-connector/) · [`postman/`](./postman/) |
+| **Migration Cookbooks & Open Skills** | [`cookbooks/migration-410-cse/`](./cookbooks/migration-410-cse/) (`TwitterAPI.io 410` & `Google CSE 2027`) · [`hermes-skill/`](./hermes-skill/) · [`marketing-voc-research/`](./marketing-voc-research/) |
 
 Plugin install for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code: see [Plugin install by host](#plugin-install-by-host).
 
@@ -127,7 +138,7 @@ Plugin install for <img src="assets/icons/codex.svg" width="16" height="16" alt=
 
 Listed on [<img src="assets/icons/glama.svg" width="16" height="16" alt=""> Glama](https://glama.ai/mcp/connectors/com.everyinfra/everyinfra) · [<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor Directory](https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data) · [<img src="assets/icons/modelscope.svg" width="16" height="16" alt=""> ModelScope MCP](https://www.modelscope.cn/mcp/servers/xiaoyuaimaomao/EveryInfra) · [<img src="assets/icons/clawhub.svg" width="16" height="16" alt=""> ClawHub](https://clawhub.ai/skills/everyinfra) · [<img src="assets/icons/lobehub.svg" width="16" height="16" alt=""> LobeHub](https://lobehub.com/mcp/everyinfra) · [<img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder marketplace](https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da) · [<img src="assets/icons/rapidapi.svg" width="16" height="16" alt=""> RapidAPI](https://rapidapi.com/xiaoxihexiaoyu/api/xiaohongshu-rednote-scraper-api) · [integrations.sh](https://integrations.sh/everyinfra.com) · the official <img src="assets/icons/mcp.svg" width="16" height="16" alt=""> MCP Registry (`io.github.xiaoxihexiaoyu/everyinfra`).
 
-<sub>Numbers come from the live catalog on 2026-12-19. The live catalog and MCP tool schemas are authoritative.</sub>
+<sub>Numbers come from the live catalog on 2026-12-22 (`139` platforms / `1,151` capabilities). The live catalog and MCP tool schemas are authoritative.</sub>
 
 ---
 
