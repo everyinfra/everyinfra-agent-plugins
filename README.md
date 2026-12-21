@@ -25,8 +25,9 @@
 
 # EveryInfra MCP Server & Agent Plugin
 
-One API key and one MCP endpoint for public web data: **873 data APIs across 121 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web search tools. From $0.56 per 1,000 calls — failed runs cost $0.
+One API key and one MCP endpoint for public web data: **1,080 data APIs across 127 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits.
 
+> **New · [`firecrawl-v1-migration`](./plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md) Skill & [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli)**: Drop-in `$0.69/1K` replacement for Firecrawl v1 HTTP 410 (`/v1/scrape` -> `read`, `/v1/map` -> `map`, `/v1/crawl` -> `crawl`) via CLI, Remote MCP, n8n Template #16, and `langchain-everyinfra` `EveryInfraWebLoader` ([Get API Key](https://everyinfra.com/app?ref=d1-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-fc410-b1)).
 > **New · [`marketing-voc-research`](./marketing-voc-research/) Agent Skill**: Turn any competitor brand into a cited **`VoC Campaign Brief`** from live **Trustpilot + G2 + App Store + Reddit + TikTok** reviews + landing-page diff ([Get API Key](https://everyinfra.com/app?ref=d1-mktvoc-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-mktvoc-b1)).
 
 <table>
@@ -35,7 +36,7 @@ One API key and one MCP endpoint for public web data: **873 data APIs across 121
 
 - ❌ Your agent can't read <img src="assets/icons/tiktok.svg" width="16" height="16" alt=""> TikTok, <img src="assets/icons/instagram.svg" width="16" height="16" alt=""> Instagram or <img src="assets/icons/xiaohongshu.svg" width="16" height="16" alt=""> Xiaohongshu: logins and blocked requests stop it.
 - ❌ One scraper per platform, rewritten every time the page changes.
-- ❌ You pay for runs that return nothing.
+- ❌ Unpredictable monthly subscriptions and brittle browser pools.
 
 </td><td valign="top">
 
