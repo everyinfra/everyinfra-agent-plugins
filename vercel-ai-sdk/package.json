@@ -1,0 +1,60 @@
+{
+  "name": "@everyinfra/ai-sdk",
+  "version": "0.1.0",
+  "description": "Official Vercel AI SDK tools for EveryInfra: 138 structured public-data platforms (1,142 APIs), 17 live web search & Markdown crawl tools ($0.69/1K), and 9 per-platform video transcript endpoints behind one API key.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "ai-sdk",
+    "vercel-ai",
+    "everyinfra",
+    "web-search",
+    "web-scraping",
+    "markdown-crawler",
+    "video-transcript",
+    "xiaohongshu",
+    "tiktok",
+    "youtube",
+    "ai-agents",
+    "mcp"
+  ],
+  "homepage": "https://everyinfra.com/en/docs?ref=d1-vercel-ai-b1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/everyinfra/everyinfra-agent-plugins.git",
+    "directory": "vercel-ai-sdk"
+  },
+  "author": "EveryInfra <hello@everyinfra.com>",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/index.test.mjs"
+  },
+  "peerDependencies": {
+    "ai": "^5.0.0 || ^6.0.0 || ^7.0.0",
+    "zod": "^3.25.76 || ^4.0.0"
+  },
+  "devDependencies": {
+    "ai": "^7.1.16",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.6"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
