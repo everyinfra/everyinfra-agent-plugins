@@ -1,0 +1,25 @@
+{
+  "name": "@everyinfra/langgraph-tools",
+  "version": "0.1.0",
+  "description": "Zero-dependency LangChain.js & LangGraph.js TypeScript/Node toolkit for EveryInfra (138 platforms / 1,142 APIs, 17 live search tools, TwitterAPI.io 410 X drop-in, 9-platform video transcripts).",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.ts"
+  },
+  "keywords": [
+    "langgraph",
+    "langchain",
+    "langchainjs",
+    "langgraphjs",
+    "everyinfra",
+    "web-search",
+    "scraper-api",
+    "twitter-api"
+  ],
+  "homepage": "https://everyinfra.com/en/docs?ref=d1-lgjs-b1",
+  "license": "MIT"
+}
