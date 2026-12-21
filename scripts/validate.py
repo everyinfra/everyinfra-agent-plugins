@@ -25,6 +25,7 @@ EXPECTED_SKILLS = {
     "everyinfra-video-transcripts",
     "everyinfra-ai-citation-tracker",
     "marketing-voc-research",
+    "firecrawl-v1-migration",
     "everydata",
     "everysearch",
     "everyai",
