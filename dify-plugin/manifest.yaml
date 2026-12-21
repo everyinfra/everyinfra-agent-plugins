@@ -1,4 +1,4 @@
-version: 0.1.1
+version: 0.1.2
 type: plugin
 author: everyinfra
 name: everyinfra
@@ -6,8 +6,8 @@ label:
   en_US: EveryInfra
   zh_Hans: EveryInfra 统一数据与搜索
 description:
-  en_US: "Structured public data from 121 platforms (873 APIs), platform-native video transcripts across 9 video platforms, and 17 live web search tools behind one API key."
-  zh_Hans: "一个 API Key 打通 121 个平台（873 项结构化数据接口）、9 大视频平台原生字幕与转写、以及 17 项实时网页搜索工具。"
+  en_US: "Structured public data from 138 platforms (1,142 APIs), Firecrawl v1 410 drop-in Markdown crawler ($0.69/1K), 9-platform video transcripts, and 17 live web search tools behind one API key."
+  zh_Hans: "一个 API Key 打通 138 个平台（1,142 项结构化数据接口）、网页 Markdown 抓取/整站爬取、9 大视频平台原生字幕与转写、以及 17 项实时搜索工具。"
 icon: icon.svg
 resource:
   memory: 268435456

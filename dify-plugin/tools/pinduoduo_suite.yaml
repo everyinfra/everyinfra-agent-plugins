@@ -1,0 +1,63 @@
+identity:
+  name: pinduoduo_suite
+  author: everyinfra
+  label:
+    en_US: Pinduoduo Sync Suite
+    zh_Hans: 拼多多实时数据套件
+description:
+  human:
+    en_US: "Run Pinduoduo sync APIs without cookies: product search ($5.56/1K), buyer reviews ($16.67/1K), 10B subsidy check ($6.00/1K), shop info/products ($6.00/1K), and trending searches ($3.00/1K)."
+    zh_Hans: "免 Cookie 调用拼多多实时同步接口：商品搜索（$5.56/1K）、买家评价（$16.67/1K）、百亿补贴核验（$6.00/1K）、店铺与在售商品（$6.00/1K）及热搜词（$3.00/1K）。"
+  llm: "Use when you need structured Pinduoduo (拼多多) e-commerce data without cookies: search, reviews, subsidy_check, shop_info, shop_products, or trending_searches."
+parameters:
+  - name: scenario
+    type: select
+    required: true
+    default: search
+    label:
+      en_US: Scenario
+      zh_Hans: 场景
+    human_description:
+      en_US: "Select one of the 6 Pinduoduo sync workflows."
+      zh_Hans: "选择 6 大拼多多同步场景之一。"
+    llm_description: "Pinduoduo sync action: search, reviews, subsidy_check, shop_info, shop_products, or trending_searches."
+    form: llm
+    options:
+      - value: search
+        label:
+          en_US: Product Search ($5.56/1K)
+          zh_Hans: 商品搜索 ($5.56/1K)
+      - value: reviews
+        label:
+          en_US: Buyer Reviews ($16.67/1K)
+          zh_Hans: 商品评价 ($16.67/1K)
+      - value: subsidy_check
+        label:
+          en_US: 10B Subsidy Check ($6.00/1K)
+          zh_Hans: 百亿补贴检测 ($6.00/1K)
+      - value: shop_info
+        label:
+          en_US: Shop Profile ($6.00/1K)
+          zh_Hans: 店铺信息 ($6.00/1K)
+      - value: shop_products
+        label:
+          en_US: Shop Products ($6.00/1K)
+          zh_Hans: 店铺商品列表 ($6.00/1K)
+      - value: trending_searches
+        label:
+          en_US: Trending Searches ($3.00/1K)
+          zh_Hans: 平台热搜词 ($3.00/1K)
+  - name: input_value
+    type: string
+    required: false
+    label:
+      en_US: Keyword / Product ID(s) / Shop ID
+      zh_Hans: 关键词 / 商品 ID / 店铺 ID
+    human_description:
+      en_US: "Keyword for search; product_id for reviews; newline/comma-separated product IDs for subsidy_check; shop_id for shop_info or shop_products; leave empty for trending_searches."
+      zh_Hans: "search 填关键词；reviews 填商品 ID；subsidy_check 填多个商品 ID（逗号或换行分隔）；shop_info/shop_products 填店铺 ID；trending_searches 可留空。"
+    llm_description: "Primary input matching the selected Pinduoduo scenario."
+    form: llm
+extra:
+  python:
+    source: tools/pinduoduo_suite.py

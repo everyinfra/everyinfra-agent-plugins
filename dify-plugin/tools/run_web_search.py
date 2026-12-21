@@ -17,7 +17,7 @@ class RunWebSearchTool(Tool):
         api_key = str(self.runtime.credentials.get("api_key", "")).strip()
         tool_name = str(tool_parameters.get("tool", "web")).strip()
         val = str(tool_parameters.get("query_or_url", "")).strip()
-        params = {"url": val} if tool_name in URL_TOOLS else {"q": val}
+        params = {"url": val} if tool_name in URL_TOOLS else ({"target": val} if tool_name == "harvest" else {"q": val})
         result = request_everyinfra(
             api_key=api_key,
             method="POST",
