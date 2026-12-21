@@ -19,7 +19,7 @@ class DSPyEveryInfraTests(unittest.TestCase):
         def handler(request: httpx.Request) -> httpx.Response:
             body = json.loads(request.content.decode())
             self.assertEqual(body, {"tool": "web", "params": {"q": "dspy rag", "num": 3}})
-            return httpx.Response(200, json={"data": {"results": [{"title": "EveryInfra", "url": "https://everyinfra.com/en/docs", "snippet": "138 platforms"}]}})
+            return httpx.Response(200, json={"data": {"results": [{"title": "EveryInfra", "url": "https://everyinfra.com/en/docs", "snippet": "139 platforms"}]}})
 
         client = EveryInfraDSPyClient(api_key="ei_test", transport=httpx.MockTransport(handler))
         rm = EveryInfraRM(tool="web", k=3, client=client)
