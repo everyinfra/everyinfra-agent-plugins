@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "strands-everyinfra"
+version = "0.1.0"
+description = "Official AWS Strands Agents SDK tools for EveryInfra: 138 platforms (1,142 structured data APIs), 17 live web search & Markdown crawl tools, TwitterAPI.io 410 drop-in X search, and 9 per-platform video transcript endpoints."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "EveryInfra", email = "partners@everyinfra.com" }]
+keywords = ["strands-agents", "aws-strands", "bedrock", "everyinfra", "ai-agents", "web-search", "scraper-api", "video-transcript"]
+dependencies = [
+    "strands-agents>=0.1.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Documentation = "https://everyinfra.com/en/docs?ref=d1-strands-b1"
+Console = "https://everyinfra.com/app?ref=d1-strands-b1"
+Pricing = "https://everyinfra.com/en/pricing?ref=d1-strands-b1"
+Repository = "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/strands-agents"
+
+[tool.hatch.build.targets.wheel]
+packages = ["strands_everyinfra"]
