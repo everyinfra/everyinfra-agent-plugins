@@ -26,6 +26,7 @@ EXPECTED_SKILLS = {
     "everyinfra-ai-citation-tracker",
     "marketing-voc-research",
     "firecrawl-v1-migration",
+    "open-skill-hermes-migration",
     "everydata",
     "everysearch",
     "everyai",

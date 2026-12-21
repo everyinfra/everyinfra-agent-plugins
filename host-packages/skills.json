@@ -298,6 +298,26 @@
         ],
         "wave": 2
       }
+    },
+    "open-skill-hermes-migration": {
+      "runtime": "mcp",
+      "qoder_description": "Open SKILL.md playbook for Hermes, Claude Code, Cursor, and Codex to query 138 structured public data platforms (1,142 APIs), 17 live web search tools, and 9 per-platform video transcript endpoints through EveryInfra, including zero-downtime migrations off TwitterAPI.io HTTP 410, Google Custom Search JSON API, and Firecrawl v1 HTTP 410.",
+      "clawhub": {
+        "name": "EveryInfra Open Skill for Hermes, Claude Code and Cursor",
+        "description": null,
+        "categories": [
+          "research",
+          "automation"
+        ],
+        "topics": [
+          "hermes",
+          "claude-code",
+          "cursor",
+          "twitterapi-migration",
+          "google-cse-migration"
+        ],
+        "wave": 2
+      }
     }
   }
 }
