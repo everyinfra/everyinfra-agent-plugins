@@ -1,0 +1,24 @@
+{
+  "name": "@everyinfra/nextjs-starter",
+  "version": "0.1.0",
+  "description": "Zero-dependency Next.js App Router & Vercel Edge Route Handlers starter for EveryInfra (139 platforms / 1,151 APIs, Google CSE Jan 1 2027 EOL drop-in, TwitterAPI.io 410 drop-in, Firecrawl v1 410 reader, 9-platform video transcripts).",
+  "type": "module",
+  "main": "./src/handlers.ts",
+  "exports": {
+    ".": "./src/handlers.ts"
+  },
+  "scripts": {
+    "test": "node --test test/handlers.test.ts"
+  },
+  "keywords": [
+    "nextjs",
+    "vercel-edge",
+    "app-router",
+    "route-handlers",
+    "everyinfra",
+    "google-custom-search",
+    "twitter-api"
+  ],
+  "homepage": "https://everyinfra.com/en/docs?ref=d1-next-edge-b1",
+  "license": "MIT"
+}
