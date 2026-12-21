@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "autogen-everyinfra"
+version = "0.1.0"
+description = "Official Microsoft AutoGen async tools for EveryInfra: 138 platforms (1,142 structured data APIs), 17 live web search & Markdown crawl tools, and 9 per-platform video transcript endpoints."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "EveryInfra", email = "partners@everyinfra.com" }]
+keywords = ["autogen", "microsoft-autogen", "everyinfra", "ai-agents", "web-search", "scraper-api", "video-transcript", "xiaohongshu"]
+dependencies = [
+    "autogen-core>=0.4.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Documentation = "https://everyinfra.com/en/docs?ref=d1-autogen-b1"
+Console = "https://everyinfra.com/app?ref=d1-autogen-b1"
+Pricing = "https://everyinfra.com/en/pricing?ref=d1-autogen-b1"
+Repository = "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/autogen"
+
+[tool.hatch.build.targets.wheel]
+packages = ["autogen_everyinfra"]
