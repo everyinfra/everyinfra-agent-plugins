@@ -1,0 +1,20 @@
+{
+  "name": "@everyinfra/cloudflare-worker",
+  "version": "0.1.0",
+  "description": "Zero-dependency Cloudflare Workers & Web Standard Edge starter for EveryInfra (138 platforms / 1,142 APIs, Google CSE Jan 1 2027 EOL drop-in, TwitterAPI.io 410 drop-in, Firecrawl v1 410 reader, 9-platform video transcripts).",
+  "type": "module",
+  "main": "./src/worker.ts",
+  "scripts": {
+    "test": "node --test test/worker.test.ts"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "edge",
+    "everyinfra",
+    "google-custom-search",
+    "twitter-api",
+    "scraper-api"
+  ],
+  "homepage": "https://everyinfra.com/en/docs?ref=d1-cf-worker-b1",
+  "license": "MIT"
+}

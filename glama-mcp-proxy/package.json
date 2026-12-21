@@ -1,0 +1,16 @@
+{
+  "name": "@everyinfra/mcp-stdio-bridge",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP stdio-to-Streamable-HTTP bridge for EveryInfra Remote MCP (https://api.everyinfra.com/mcp) — supports Glama container inspection, TDQS, and local stdio MCP clients.",
+  "type": "module",
+  "main": "./server.mjs",
+  "bin": {
+    "everyinfra-mcp-bridge": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node ./server.mjs",
+    "test": "node --test test/bridge.test.mjs"
+  },
+  "homepage": "https://everyinfra.com/en/mcp-server?ref=d1-glama-mcp-b1",
+  "license": "MIT"
+}
