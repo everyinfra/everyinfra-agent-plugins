@@ -17,6 +17,7 @@
   <a href="https://glama.ai/mcp/connectors/com.everyinfra/everyinfra"><img src="https://glama.ai/mcp/connectors/com.everyinfra/everyinfra/badges/score.svg" alt="EveryInfra MCP connector rated on Glama" height="28"></a>
   <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
   <a href="https://gitmcp.io/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/GitMCP-Agent_Docs-111827?style=for-the-badge" alt="Connect EveryInfra docs via GitMCP"></a>
+  <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Marketplace Plugin"></a>
 </p>
 
 <p align="center">
