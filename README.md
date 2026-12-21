@@ -1,11 +1,11 @@
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (121 platforms, 873 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/banner-en.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (127 platforms, 1,080 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/banner-en.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 873 data APIs across 121 platforms." src="assets/hero-light.svg" width="100%">
+    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,080 data APIs across 127 platforms." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -15,6 +15,7 @@
   <a href="#claude-code"><img src="https://img.shields.io/badge/Claude_Code-one_command-B4532A?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code: one command"></a>
   <a href="#codex"><img src="https://img.shields.io/badge/Codex-one_command-2F363D?style=for-the-badge" alt="Codex: one command"></a>
   <a href="https://glama.ai/mcp/connectors/com.everyinfra/everyinfra"><img src="https://glama.ai/mcp/connectors/com.everyinfra/everyinfra/badges/score.svg" alt="EveryInfra MCP connector rated on Glama" height="28"></a>
+  <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
 </p>
 
 <p align="center">
