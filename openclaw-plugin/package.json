@@ -1,0 +1,39 @@
+{
+  "name": "@everyinfra/openclaw-plugin",
+  "version": "0.1.0",
+  "description": "Official OpenClaw plugin for EveryInfra — 139 platforms (1,151 structured data APIs), 17 live web search tools, X search, and 9-platform video transcripts.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "openclaw.plugin.json",
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "everyinfra",
+    "web-search",
+    "structured-data",
+    "video-transcript",
+    "mcp",
+    "ai-agents"
+  ],
+  "homepage": "https://everyinfra.com/en/docs?utm_source=openclaw&utm_medium=plugin&utm_campaign=d1-openclaw&arm=b1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/everyinfra/everyinfra-agent-plugins.git",
+    "directory": "openclaw-plugin"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs"
+  },
+  "dependencies": {}
+}
