@@ -128,7 +128,7 @@ Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via
 | --- | --- |
 | **TypeScript / JS Agent Frameworks** | [`vercel-ai-sdk/`](./vercel-ai-sdk/) · [`anthropic-claude-ts/`](./anthropic-claude-ts/) · [`openai-agents-ts/`](./openai-agents-ts/) · [`langgraph-js/`](./langgraph-js/) · [`mastra-integration/`](./mastra-integration/) |
 | **Python AI Agent Frameworks** | [`pydantic-ai/`](./pydantic-ai/) · [`openai-agents/`](./openai-agents/) · [`autogen/`](./autogen/) · [`semantic-kernel/`](./semantic-kernel/) · [`google-adk/`](./google-adk/) · [`smolagents/`](./smolagents/) · [`dspy/`](./dspy/) · [`strands-agents/`](./strands-agents/) · [`agno-toolkit/`](./agno-toolkit/) · [`haystack-integration/`](./haystack-integration/) |
-| **Zero-Dep Language SDKs** | [`go-sdk/`](./go-sdk/) (`Go`) · [`ruby-sdk/`](./ruby-sdk/) (`Ruby`) · [`swift-sdk/`](./swift-sdk/) (`Swift 6`) |
+| **Multi-Language & Zero-Dep SDKs** | [`sdks/`](./sdks/) (**Go · C#/.NET · Java · PHP · Ruby · Rust** OpenAPI SDK Factory + 6-lang CI) · [`go-sdk/`](./go-sdk/) · [`ruby-sdk/`](./ruby-sdk/) · [`swift-sdk/`](./swift-sdk/) |
 | **Edge, MCP Bridge & Connectors** | [`cloudflare-worker/`](./cloudflare-worker/) · [`nextjs-edge-starter/`](./nextjs-edge-starter/) · [`glama-mcp-proxy/`](./glama-mcp-proxy/) · [`speakeasy/`](./speakeasy/) · [`dify-plugin/`](./dify-plugin/) · [`coze-plugin/`](./coze-plugin/) · [`airbyte-connector/`](./airbyte-connector/) · [`postman/`](./postman/) |
 | **Migration Cookbooks & Open Skills** | [`cookbooks/migration-410-cse/`](./cookbooks/migration-410-cse/) (`TwitterAPI.io 410` & `Google CSE 2027`) · [`hermes-skill/`](./hermes-skill/) · [`marketing-voc-research/`](./marketing-voc-research/) |
 

@@ -1,0 +1,30 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.everyinfra</groupId>
+  <artifactId>everyinfra-sdk</artifactId>
+  <version>0.1.0</version>
+  <name>EveryInfra Java SDK</name>
+  <description>Official Java SDK for EveryInfra (139 platforms / 1,151 structured data APIs, 17 live search tools, 9-platform video transcripts).</description>
+  <url>https://everyinfra.com/en/docs?utm_source=maven&amp;utm_medium=sdk&amp;utm_campaign=d1-java-sdk&amp;arm=b1</url>
+
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.microsoft.kiota</groupId>
+      <artifactId>microsoft-kiota-bundle</artifactId>
+      <version>1.9.2</version>
+    </dependency>
+    <dependency>
+      <groupId>jakarta.annotation</groupId>
+      <artifactId>jakarta.annotation-api</artifactId>
+      <version>2.1.1</version>
+    </dependency>
+  </dependencies>
+</project>

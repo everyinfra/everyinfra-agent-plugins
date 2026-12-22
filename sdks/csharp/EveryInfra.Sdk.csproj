@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>EveryInfra.Sdk</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>EveryInfra LLC</Authors>
+    <Description>Official C# / .NET SDK for EveryInfra (139 platforms / 1,151 structured data APIs, 17 live search tools, 9-platform video transcripts).</Description>
+    <PackageProjectUrl>https://everyinfra.com/en/docs?utm_source=nuget&amp;utm_medium=sdk&amp;utm_campaign=d1-csharp-sdk&amp;arm=b1</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/everyinfra/everyinfra-agent-plugins</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Kiota.Bundle" Version="2.0.0" />
+  </ItemGroup>
+</Project>
