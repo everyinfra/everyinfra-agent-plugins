@@ -4,6 +4,12 @@
   "type": "library",
   "license": "MIT",
   "homepage": "https://everyinfra.com/en/docs?utm_source=packagist&utm_medium=sdk&utm_campaign=d1-php-sdk&arm=b1",
+  "keywords": ["everyinfra", "scraper-api", "web-search", "social-data", "mcp", "video-transcript"],
+  "support": {
+    "docs": "https://everyinfra.com/en/docs?utm_source=packagist&utm_medium=sdk&utm_campaign=d1-php-sdk&arm=b1",
+    "issues": "https://github.com/everyinfra/everyinfra-agent-plugins/issues",
+    "source": "https://github.com/everyinfra/everyinfra-agent-plugins"
+  },
   "require": {
     "php": ">=8.1",
     "microsoft/kiota-bundle": "^2.0.2"

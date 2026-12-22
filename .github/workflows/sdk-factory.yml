@@ -33,9 +33,11 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "8.0.x"
-      - name: Build C# SDK
+      - name: Build & pack C# SDK
         working-directory: sdks/csharp
-        run: dotnet build EveryInfra.Sdk.csproj -f net8.0 --configuration Release
+        run: |
+          dotnet build EveryInfra.Sdk.csproj -p:TargetFrameworks=net8.0 --configuration Release
+          dotnet pack EveryInfra.Sdk.csproj --no-build -p:TargetFrameworks=net8.0 --configuration Release -o ./nupkg
 
   java-sdk:
     runs-on: ubuntu-latest
@@ -81,6 +83,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
-      - name: Test Rust SDK
+      - name: Test & dry-run publish Rust SDK
         working-directory: sdks/rust
-        run: cargo test
+        run: |
+          cargo test
+          cargo publish --dry-run --allow-dirty
