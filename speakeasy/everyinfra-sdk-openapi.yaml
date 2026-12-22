@@ -1,0 +1,914 @@
+openapi: 3.0.3
+info:
+  title: EveryInfra API
+  version: 2.0.0
+  summary: Structured public web data across 139 platforms (1,151 APIs), 17 live search tools, and 9-platform video transcripts behind one Bearer API key.
+  description: |
+    Curated official OpenAPI specification for EveryInfra multi-language SDK generation (Go, Java, Rust, PHP, Ruby, C#, TypeScript, Python).
+    Covers 139 platforms (1,151 structured data endpoints), 17 live web search & Markdown crawl tools, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and OpenAI-compatible AI cleanup.
+    Pay-as-you-go USD from $0.56 / 1K calls with per-key USD spend caps and RPM limits. Failed synchronous calls are not charged.
+  contact:
+    name: EveryInfra Support
+    email: hello@everyinfra.com
+    url: https://everyinfra.com/en/docs?utm_source=sdk&utm_medium=openapi&utm_campaign=d1-speakeasy&arm=b1
+  license:
+    name: MIT
+    url: https://opensource.org/licenses/MIT
+
+servers:
+  - url: https://api.everyinfra.com
+    description: EveryInfra Production Gateway
+
+security:
+  - bearerAuth: []
+
+x-speakeasy-retries:
+  strategy: backoff
+  backoff:
+    initialInterval: 1000
+    maxInterval: 15000
+    maxElapsedTime: 60000
+    exponent: 2
+  statusCodes:
+    - "429"
+    - "502"
+    - "503"
+    - "504"
+  retryConnectionErrors: true
+
+tags:
+  - name: social
+    description: Universal structured public data gateway across 139 platforms (1,151 capabilities)
+  - name: search
+    description: 17 live web, news, forum, scholar, shopping search and Markdown read/map/crawl tools
+  - name: twitter
+    description: Live X (Twitter) search and account timelines (TwitterAPI.io HTTP 410 drop-in)
+  - name: video
+    description: Platform-native video transcripts across 9 video platforms ($0.56/1K captions; $2.50/1K min ASR)
+  - name: xiaohongshu
+    description: Xiaohongshu (RedNote) 21 sync APIs without cookies or browser pools
+  - name: ecommerce
+    description: Structured e-commerce product, shop, and review APIs (Amazon, Pinduoduo, TikTok Shop)
+  - name: jobs
+    description: Asynchronous job status polling
+  - name: catalog
+    description: Live platform catalog, capability discovery, availability, and pricing quotes
+  - name: ai
+    description: OpenAI-compatible AI models and chat completions
+  - name: account
+    description: Account balance, email, proxy catalog, and support tickets
+
+paths:
+  /api/v1/social:
+    post:
+      operationId: callSocialData
+      x-speakeasy-group: social
+      tags: [social]
+      summary: Call any of 139 platforms (1,151 structured data endpoints)
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SocialCallRequest"
+      responses:
+        "200":
+          description: Structured JSON response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+        "202":
+          description: Async job accepted
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AsyncJobEnvelope"
+
+  /api/v1/social/catalog:
+    get:
+      operationId: listSocialCatalog
+      x-speakeasy-group: catalog
+      tags: [catalog]
+      summary: List all 139 live platforms and 1,151 capabilities
+      security: []
+      responses:
+        "200":
+          description: Live social data catalog
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CatalogResponse"
+
+  /api/v1/social/availability:
+    get:
+      operationId: getSocialAvailability
+      x-speakeasy-group: catalog
+      tags: [catalog]
+      summary: Check real-time availability across social data endpoints
+      responses:
+        "200":
+          description: Availability matrix
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/fields:
+    get:
+      operationId: listSocialFields
+      x-speakeasy-group: catalog
+      tags: [catalog]
+      summary: Inspect normalized output field definitions
+      responses:
+        "200":
+          description: Field definitions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/jobs/{job_id}:
+    get:
+      operationId: getJobStatus
+      x-speakeasy-group: jobs
+      tags: [jobs]
+      summary: Poll asynchronous job status and result payload
+      parameters:
+        - name: job_id
+          in: path
+          required: true
+          schema:
+            type: string
+          description: Job ID returned by an async API call
+      responses:
+        "200":
+          description: Current job status and output when completed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AsyncJobEnvelope"
+
+  /api/v1/search:
+    post:
+      operationId: runSearchTool
+      x-speakeasy-group: search
+      tags: [search]
+      summary: Execute any of 17 live search or web read/map/crawl tools ($0.69/1K)
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SearchRequest"
+      responses:
+        "200":
+          description: Search results or clean Markdown output
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/search/tools:
+    get:
+      operationId: listSearchTools
+      x-speakeasy-group: search
+      tags: [search]
+      summary: List all 17 search, extraction, and crawl tools
+      security: []
+      responses:
+        "200":
+          description: Search tools list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/twitter/search:
+    post:
+      operationId: searchTwitterPosts
+      x-speakeasy-group: twitter
+      tags: [twitter]
+      summary: Search public X (Twitter) posts by keyword ($0.79/1K; TwitterAPI.io 410 drop-in)
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KeywordRequest"
+      responses:
+        "200":
+          description: Structured X search results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/twitter/user_posts:
+    post:
+      operationId: getTwitterUserPosts
+      x-speakeasy-group: twitter
+      tags: [twitter]
+      summary: Fetch public timeline posts for an X (Twitter) username ($0.56/1K)
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UsernameRequest"
+      responses:
+        "200":
+          description: User timeline posts
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/twitter/profile:
+    post:
+      operationId: getTwitterProfile
+      x-speakeasy-group: twitter
+      tags: [twitter]
+      summary: Fetch public X (Twitter) profile metadata ($0.56/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UsernameRequest"
+      responses:
+        "200":
+          description: Profile metadata
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/twitter/comments:
+    post:
+      operationId: getTwitterComments
+      x-speakeasy-group: twitter
+      tags: [twitter]
+      summary: Fetch replies on a public X (Twitter) post by post ID ($0.56/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/IdRequest"
+      responses:
+        "200":
+          description: Post replies
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/youtube/transcript:
+    post:
+      operationId: getYouTubeTranscript
+      x-speakeasy-group: video
+      tags: [video]
+      summary: Extract YouTube video captions ($0.56/1K) or long-video ASR ($2.50/1K min)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UrlRequest"
+      responses:
+        "200":
+          description: Timestamped transcript
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/tiktok/transcript:
+    post:
+      operationId: getTikTokTranscript
+      x-speakeasy-group: video
+      tags: [video]
+      summary: Extract TikTok video transcript ($0.56/1K native captions)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UrlRequest"
+      responses:
+        "200":
+          description: Video transcript
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/douyin/transcript:
+    post:
+      operationId: getDouyinTranscript
+      x-speakeasy-group: video
+      tags: [video]
+      summary: Extract Douyin video transcript ($0.56/1K native captions)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UrlRequest"
+      responses:
+        "200":
+          description: Video transcript
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/bilibili/subtitles:
+    post:
+      operationId: getBilibiliSubtitles
+      x-speakeasy-group: video
+      tags: [video]
+      summary: Extract Bilibili video subtitles
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UrlRequest"
+      responses:
+        "200":
+          description: Video subtitles
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/twitter/video_transcript:
+    post:
+      operationId: getTwitterVideoTranscript
+      x-speakeasy-group: video
+      tags: [video]
+      summary: Extract X (Twitter) video transcript ($0.96/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UrlRequest"
+      responses:
+        "200":
+          description: Video transcript
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/xiaohongshu/search:
+    post:
+      operationId: searchXiaohongshuNotes
+      x-speakeasy-group: xiaohongshu
+      tags: [xiaohongshu]
+      summary: Search Xiaohongshu (RedNote) notes without cookies ($5.56/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KeywordRequest"
+      responses:
+        "200":
+          description: Structured Xiaohongshu notes
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/xiaohongshu/comments_batch:
+    post:
+      operationId: batchXiaohongshuComments
+      x-speakeasy-group: xiaohongshu
+      tags: [xiaohongshu]
+      summary: Batch-export Xiaohongshu note comments ($5.56/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: Note comments batch
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/xiaohongshu/pgy_content_square:
+    post:
+      operationId: searchPugongyingCreators
+      x-speakeasy-group: xiaohongshu
+      tags: [xiaohongshu]
+      summary: Screen Xiaohongshu Pugongying creator square ($16.00/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: Pugongying creator results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/pinduoduo/search:
+    post:
+      operationId: searchPinduoduoProducts
+      x-speakeasy-group: ecommerce
+      tags: [ecommerce]
+      summary: Search Pinduoduo products without cookies ($5.56/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KeywordRequest"
+      responses:
+        "200":
+          description: Pinduoduo product listings
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/pinduoduo/shop_products:
+    post:
+      operationId: listPinduoduoShopProducts
+      x-speakeasy-group: ecommerce
+      tags: [ecommerce]
+      summary: List products in a Pinduoduo store ($5.56/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: Store products
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/pinduoduo/reviews:
+    post:
+      operationId: getPinduoduoReviews
+      x-speakeasy-group: ecommerce
+      tags: [ecommerce]
+      summary: Fetch Pinduoduo product reviews ($16.67/1K)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: Product reviews
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/amazon/search:
+    post:
+      operationId: searchAmazonProducts
+      x-speakeasy-group: ecommerce
+      tags: [ecommerce]
+      summary: Search Amazon product listings
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KeywordRequest"
+      responses:
+        "200":
+          description: Amazon product listings
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/amazon/product_detail:
+    post:
+      operationId: getAmazonProductDetail
+      x-speakeasy-group: ecommerce
+      tags: [ecommerce]
+      summary: Fetch Amazon product detail by ASIN or URL
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: Amazon product detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/tiktok/search:
+    post:
+      operationId: searchTikTokVideos
+      x-speakeasy-group: social
+      tags: [social]
+      summary: Search TikTok videos by keyword
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KeywordRequest"
+      responses:
+        "200":
+          description: TikTok video results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/social/google_maps_reviews/search:
+    post:
+      operationId: searchGoogleMapsReviews
+      x-speakeasy-group: social
+      tags: [social]
+      summary: Fetch structured Google Maps business reviews
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: Google Maps reviews
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/market:
+    get:
+      operationId: listMarketProducts
+      x-speakeasy-group: catalog
+      tags: [catalog]
+      summary: List public EveryInfra API marketplace families and pricing
+      security: []
+      responses:
+        "200":
+          description: Marketplace overview
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/market/quote:
+    post:
+      operationId: getMarketQuote
+      x-speakeasy-group: catalog
+      tags: [catalog]
+      summary: Calculate USD cost quote for a planned batch call
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: USD cost quote
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/chat/completions:
+    post:
+      operationId: createChatCompletion
+      x-speakeasy-group: ai
+      tags: [ai]
+      summary: OpenAI-compatible chat completion for data cleaning and summarization
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChatCompletionRequest"
+      responses:
+        "200":
+          description: Chat completion response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/models:
+    get:
+      operationId: listAiModels
+      x-speakeasy-group: ai
+      tags: [ai]
+      summary: List available OpenAI-compatible AI models
+      responses:
+        "200":
+          description: Available models
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/account:
+    get:
+      operationId: getAccount
+      x-speakeasy-group: account
+      tags: [account]
+      summary: Retrieve current USD balance, rate limits, and spend caps
+      responses:
+        "200":
+          description: Account summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/email/send:
+    post:
+      operationId: sendTransactionalEmail
+      x-speakeasy-group: account
+      tags: [account]
+      summary: Send a transactional email via EveryMail
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GenericParamsRequest"
+      responses:
+        "200":
+          description: Email send response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/proxy/catalog:
+    get:
+      operationId: listProxyCatalog
+      x-speakeasy-group: account
+      tags: [account]
+      summary: List available proxy plans and pricing
+      responses:
+        "200":
+          description: Proxy catalog
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/support/tickets:
+    post:
+      operationId: createSupportTicket
+      x-speakeasy-group: account
+      tags: [account]
+      summary: Open a technical support ticket
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SupportTicketRequest"
+      responses:
+        "200":
+          description: Created support ticket
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+  /api/v1/support/tickets/{ticket_id}:
+    get:
+      operationId: getSupportTicket
+      x-speakeasy-group: account
+      tags: [account]
+      summary: Retrieve support ticket status and replies
+      parameters:
+        - name: ticket_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Ticket details
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiEnvelope"
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      description: EveryInfra API key (`ei_...`) created at https://everyinfra.com/app?utm_source=sdk&utm_medium=openapi&utm_campaign=d1-speakeasy&arm=b1
+
+  parameters:
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: false
+      schema:
+        type: string
+      description: Optional caller-supplied idempotency key to prevent duplicate charges on retries.
+
+  schemas:
+    SocialCallRequest:
+      type: object
+      required: [platform, action]
+      properties:
+        platform:
+          type: string
+          description: Platform ID from the 139-platform catalog (e.g. tiktok, youtube, twitter, xiaohongshu, amazon, pinduoduo).
+        action:
+          type: string
+          description: Action ID (e.g. search, profile, comments, transcript, reviews, shop_products).
+        params:
+          type: object
+          additionalProperties: true
+          description: Endpoint-specific parameters.
+
+    SearchRequest:
+      type: object
+      required: [tool, params]
+      properties:
+        tool:
+          type: string
+          enum:
+            - web
+            - news
+            - forum
+            - scholar
+            - shopping
+            - semantic
+            - similar
+            - deep
+            - answer
+            - crosscheck
+            - suggest
+            - media
+            - lens
+            - places
+            - read
+            - map
+            - crawl
+          description: Search, extraction, or crawl tool ID.
+        params:
+          type: object
+          additionalProperties: true
+          description: "Tool parameters (e.g. q and num for web search, url for read/map, target for crawl)."
+
+    KeywordRequest:
+      type: object
+      required: [keyword]
+      properties:
+        keyword:
+          type: string
+          description: Search keyword or phrase.
+        limit:
+          type: integer
+          description: Optional result count limit.
+      additionalProperties: true
+
+    UsernameRequest:
+      type: object
+      required: [username]
+      properties:
+        username:
+          type: string
+          description: Public account handle (without leading @).
+      additionalProperties: true
+
+    IdRequest:
+      type: object
+      required: [id]
+      properties:
+        id:
+          type: string
+          description: Target post or item ID.
+      additionalProperties: true
+
+    UrlRequest:
+      type: object
+      required: [url]
+      properties:
+        url:
+          type: string
+          format: uri
+          description: Full public video, post, or webpage URL.
+      additionalProperties: true
+
+    GenericParamsRequest:
+      type: object
+      additionalProperties: true
+      description: Endpoint-specific JSON parameters.
+
+    ChatCompletionRequest:
+      type: object
+      required: [model, messages]
+      properties:
+        model:
+          type: string
+          description: Model ID returned by GET /api/v1/models.
+        messages:
+          type: array
+          items:
+            type: object
+            required: [role, content]
+            properties:
+              role:
+                type: string
+                enum: [system, user, assistant]
+              content:
+                type: string
+        temperature:
+          type: number
+        max_tokens:
+          type: integer
+      additionalProperties: true
+
+    SupportTicketRequest:
+      type: object
+      required: [subject, message]
+      properties:
+        subject:
+          type: string
+        message:
+          type: string
+        category:
+          type: string
+
+    CatalogResponse:
+      type: object
+      properties:
+        platforms:
+          type: array
+          items:
+            type: string
+        capabilities:
+          type: object
+          additionalProperties: true
+      additionalProperties: true
+
+    AsyncJobEnvelope:
+      type: object
+      properties:
+        job_id:
+          type: string
+        status:
+          type: string
+        data:
+          type: object
+          additionalProperties: true
+      additionalProperties: true
+
+    ApiEnvelope:
+      type: object
+      properties:
+        ok:
+          type: boolean
+        status:
+          type: string
+        data:
+          type: object
+          additionalProperties: true
+        cost_usd:
+          type: number
+        request_id:
+          type: string
+      additionalProperties: true
