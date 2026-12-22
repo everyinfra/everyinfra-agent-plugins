@@ -2,7 +2,6 @@ openapi: 3.0.3
 info:
   title: EveryInfra API
   version: 2.0.0
-  summary: Structured public web data across 139 platforms (1,151 APIs), 17 live search tools, and 9-platform video transcripts behind one Bearer API key.
   description: |
     Curated official OpenAPI specification for EveryInfra multi-language SDK generation (Go, Java, Rust, PHP, Ruby, C#, TypeScript, Python).
     Covers 139 platforms (1,151 structured data endpoints), 17 live web search & Markdown crawl tools, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and OpenAI-compatible AI cleanup.
@@ -829,7 +828,6 @@ components:
       properties:
         url:
           type: string
-          format: uri
           description: Full public video, post, or webpage URL.
       additionalProperties: true
 

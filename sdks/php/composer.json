@@ -1,0 +1,16 @@
+{
+  "name": "everyinfra/sdk",
+  "description": "Official PHP SDK for EveryInfra (139 platforms / 1,151 structured data APIs, 17 live search tools, 9-platform video transcripts).",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://everyinfra.com/en/docs?utm_source=packagist&utm_medium=sdk&utm_campaign=d1-php-sdk&arm=b1",
+  "require": {
+    "php": ">=8.1",
+    "microsoft/kiota-bundle": "^2.0.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "EveryInfra\\Sdk\\": "src/"
+    }
+  }
+}
