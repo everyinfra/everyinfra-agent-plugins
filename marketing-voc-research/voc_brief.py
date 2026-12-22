@@ -236,7 +236,7 @@ def render_voc_brief(report: VocReport) -> str:
         "",
         f"- **Target Brand / Domain**: `{report.brand}` (`{report.domain}`)",
         f"- **Landing Page Audited**: {report.landing_url or 'Not provided'}",
-        "- **Data Source**: EveryInfra live structured APIs (`https://everyinfra.com/app?ref=d1-mktvoc-b1`)",
+        "- **Data Source**: EveryInfra live structured APIs (https://everyinfra.com/app?ref=d1-mktvoc-b1)",
         "",
         "## 1. Verbatim Customer Signals by Channel",
         "",
