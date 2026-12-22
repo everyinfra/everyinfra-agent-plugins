@@ -17,9 +17,9 @@ dependencies = [
 ]
 
 [project.urls]
-Documentation = "https://everyinfra.com/en/docs?ref=d1-sk-b1"
-Console = "https://everyinfra.com/app?ref=d1-sk-b1"
-Pricing = "https://everyinfra.com/en/pricing?ref=d1-sk-b1"
+Documentation = "https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1"
+Console = "https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1"
+Pricing = "https://everyinfra.com/en/pricing?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1"
 Repository = "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/semantic-kernel"
 
 [tool.hatch.build.targets.wheel]

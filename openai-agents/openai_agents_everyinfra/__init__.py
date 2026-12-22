@@ -70,7 +70,7 @@ class AsyncEveryInfraClient:
         if not key:
             raise EveryInfraError(
                 "Missing EVERYINFRA_API_KEY. Pass api_key or set EVERYINFRA_API_KEY "
-                "(create one at https://everyinfra.com/app?ref=d1-oai-agents-b1)."
+                "(create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-oai-agents&arm=b1)."
             )
         return key
 

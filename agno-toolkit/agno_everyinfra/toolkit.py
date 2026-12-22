@@ -70,7 +70,7 @@ class EveryInfraTools(Toolkit):
     def _headers(self, idem: Optional[str] = None) -> Dict[str, str]:
         key = self.api_key or os.environ.get("EVERYINFRA_API_KEY", "")
         if not key:
-            raise ValueError("Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?ref=d1-agno-b1")
+            raise ValueError("Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-agno&arm=b1")
         headers = {
             "Authorization": f"Bearer {key}",
             "Content-Type": "application/json",

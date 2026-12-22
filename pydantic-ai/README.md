@@ -2,7 +2,7 @@
 
 [![Official Chrome Extension](https://img.shields.io/badge/Chrome_Extension-Page_Data_to_JSON_%26_MCP-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)
 
-Official async [PydanticAI](https://ai.pydantic.dev) tools for [EveryInfra](https://everyinfra.com/en/docs?ref=d1-pydantic-ai-b1):
+Official async [PydanticAI](https://ai.pydantic.dev) tools for [EveryInfra](https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1):
 
 - **139 structured public-data platforms (1,151 APIs)**: TikTok, TikTok Shop, YouTube, Xiaohongshu (RedNote), Douyin, Instagram, Amazon, Shopee, Pinduoduo, 1688, X (Twitter), Reddit, LinkedIn, Google Maps, and ChatGPT/Perplexity citations.
 - **17 live web search & Markdown crawl tools (`$0.69/1K`)**: `web`, `deep`, `news`, `forum`, `scholar`, `shopping`, `places`, `semantic`, `crosscheck`, plus Firecrawl v1 HTTP 410 drop-in `read`, `map`, and `crawl`.
@@ -15,7 +15,7 @@ Official async [PydanticAI](https://ai.pydantic.dev) tools for [EveryInfra](http
 pip install pydantic-ai-everyinfra
 ```
 
-Set your API key (create one at [everyinfra.com/app](https://everyinfra.com/app?ref=d1-pydantic-ai-b1)):
+Set your API key (create one at [everyinfra.com/app](https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1)):
 
 ```bash
 export EVERYINFRA_API_KEY="ei_..."
@@ -64,7 +64,7 @@ agent = Agent(
 
 ## Links
 
-- **Get an API Key**: [everyinfra.com/app](https://everyinfra.com/app?ref=d1-pydantic-ai-b1)
-- **Full API Documentation (139 Platforms / 1,151 APIs)**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-pydantic-ai-b1)
-- **Transparent USD Pricing**: [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=d1-pydantic-ai-b1)
-- **Remote MCP Server**: [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d1-pydantic-ai-b1)
+- **Get an API Key**: [everyinfra.com/app](https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1)
+- **Full API Documentation (139 Platforms / 1,151 APIs)**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1)
+- **Transparent USD Pricing**: [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1)
+- **Remote MCP Server**: [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1)

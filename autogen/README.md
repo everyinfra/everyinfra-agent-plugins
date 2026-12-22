@@ -1,6 +1,6 @@
 # autogen-everyinfra
 
-Official **Microsoft AutoGen (`autogen-core` / `autogen-agentchat`)** async tools for [EveryInfra](https://everyinfra.com/en/docs?ref=d1-autogen-b1) — one Bearer API key for **139 platforms (1,151 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`, drop-in replacement for Google Custom Search JSON API), and **9 per-platform video transcript endpoints** (`$0.56/1K` native captions, `$2.50/1K min` long-video ASR).
+Official **Microsoft AutoGen (`autogen-core` / `autogen-agentchat`)** async tools for [EveryInfra](https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-autogen&arm=b1) — one Bearer API key for **139 platforms (1,151 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`, drop-in replacement for Google Custom Search JSON API), and **9 per-platform video transcript endpoints** (`$0.56/1K` native captions, `$2.50/1K min` long-video ASR).
 
 Billed pay-as-you-go in USD from `$0.56/1K` calls with per-key USD spend caps and RPM limits — no monthly commitment, no local browser or cookies required.
 
@@ -12,7 +12,7 @@ pip install autogen-core httpx
 pip install ./autogen
 ```
 
-Set your API key ([create one in the console](https://everyinfra.com/app?ref=d1-autogen-b1)):
+Set your API key ([create one in the console](https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-autogen&arm=b1)):
 
 ```bash
 export EVERYINFRA_API_KEY="ei_live_..."
@@ -46,7 +46,7 @@ agent = AssistantAgent(
 
 ## Links
 
-- API Docs: https://everyinfra.com/en/docs?ref=d1-autogen-b1
-- Pricing: https://everyinfra.com/en/pricing?ref=d1-autogen-b1
-- Console & API Keys: https://everyinfra.com/app?ref=d1-autogen-b1
-- Official MCP Server: https://everyinfra.com/en/mcp-server?ref=d1-autogen-b1
+- API Docs: https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-autogen&arm=b1
+- Pricing: https://everyinfra.com/en/pricing?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-autogen&arm=b1
+- Console & API Keys: https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-autogen&arm=b1
+- Official MCP Server: https://everyinfra.com/en/mcp-server?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-autogen&arm=b1
