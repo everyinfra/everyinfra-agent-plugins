@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "semantic-kernel-everyinfra"
 version = "0.1.0"
-description = "Official Microsoft Semantic Kernel plugin for EveryInfra: 139 platforms (1,151 structured data APIs), 17 live web search & Markdown crawl tools, and 9 per-platform video transcript endpoints."
+description = "Official Microsoft Semantic Kernel plugin for EveryInfra: 145 platforms (1,274 structured data APIs), 17 live web search & Markdown crawl tools, and 9 per-platform video transcript endpoints."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
@@ -18,7 +18,7 @@ dependencies = [
 
 [project.urls]
 Documentation = "https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1"
-Console = "https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1"
+Console = "https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1&ui_locales=en"
 Pricing = "https://everyinfra.com/en/pricing?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1"
 Repository = "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/semantic-kernel"
 

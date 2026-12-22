@@ -1,6 +1,6 @@
 """HuggingFace `smolagents.Tool` implementations for EveryInfra.
 
-Covers 139 platforms (1,151 structured public data APIs), 17 live web search &
+Covers 145 platforms (1,274 structured public data APIs), 17 live web search &
 Markdown crawl tools ($0.69/1K; Google Custom Search JSON API Jan 1 EOL drop-in),
 31 live X/Twitter endpoints ($0.56-$0.79/1K; TwitterAPI.io HTTP 410 drop-in), and
 9 per-platform video transcript endpoints ($0.56/1K captions; $2.50/1K min ASR).
@@ -59,7 +59,7 @@ class EveryInfraClient:
         key = self.api_key or os.environ.get("EVERYINFRA_API_KEY", "")
         if not key:
             raise ValueError(
-                "Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-smol&arm=b1"
+                "Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-smol&arm=b1&ui_locales=en"
             )
         headers = {
             "Authorization": f"Bearer {key}",
@@ -222,7 +222,7 @@ class EveryInfraXSearchTool(Tool):
 class EveryInfraSocialDataTool(Tool):
     name = "everyinfra_social_data"
     description = (
-        "Use when you need structured public data across 139 platforms (1,151 APIs incl. TikTok, YouTube, "
+        "Use when you need structured public data across 145 platforms (1,274 APIs incl. TikTok, YouTube, "
         "Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo) without cookies."
     )
     inputs = {

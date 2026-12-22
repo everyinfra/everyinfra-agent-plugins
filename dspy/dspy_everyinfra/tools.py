@@ -1,6 +1,6 @@
 """Stanford DSPy (`dspy.Tool` + `dspy.Retrieve`) integration for EveryInfra.
 
-Covers 139 platforms (1,151 structured public data APIs), 17 live web search &
+Covers 145 platforms (1,274 structured public data APIs), 17 live web search &
 Markdown crawl tools ($0.69/1K; Google Custom Search JSON API Jan 1 EOL drop-in),
 31 live X/Twitter endpoints ($0.56-$0.79/1K; TwitterAPI.io HTTP 410 drop-in), and
 9 per-platform video transcript endpoints ($0.56/1K captions; $2.50/1K min ASR).
@@ -59,7 +59,7 @@ class EveryInfraDSPyClient:
         key = self.api_key or os.environ.get("EVERYINFRA_API_KEY", "")
         if not key:
             raise ValueError(
-                "Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-dspy&arm=b1"
+                "Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-dspy&arm=b1&ui_locales=en"
             )
         headers = {
             "Authorization": f"Bearer {key}",
@@ -176,7 +176,7 @@ def create_everyinfra_dspy_tools(
         return json.dumps(out, ensure_ascii=False)
 
     def everyinfra_social_data(platform: str, action: str, keyword: str = "", url: str = "", extra_params_json: str = "") -> str:
-        """Use when you need structured public data across 139 platforms (1,151 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo)."""
+        """Use when you need structured public data across 145 platforms (1,274 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo)."""
         params: Dict[str, Any] = {}
         if extra_params_json:
             parsed = json.loads(extra_params_json)
