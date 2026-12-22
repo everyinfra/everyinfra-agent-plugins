@@ -2,7 +2,7 @@
 
 - **Target Brand / Domain**: `AcmeCRM` (`acmecrm.com`)
 - **Landing Page Audited**: `https://acmecrm.com`
-- **Data Source**: EveryInfra live structured APIs (`https://everyinfra.com/app?ref=d1-mktvoc-b1`)
+- **Data Source**: EveryInfra live structured APIs (https://everyinfra.com/app?ref=d1-mktvoc-b1)
 
 ## 1. Verbatim Customer Signals by Channel
 
