@@ -16,6 +16,7 @@
   <a href="#codex"><img src="https://img.shields.io/badge/Codex-one_command-2F363D?style=for-the-badge" alt="Codex: one command"></a>
   <a href="https://glama.ai/mcp/servers/everyinfra/everyinfra-agent-plugins/schema"><img src="https://img.shields.io/badge/Glama_TDQS-A_(4.4%2F5.0)-16A34A?style=for-the-badge" alt="Glama TDQS A 4.4/5.0"></a>
   <a href="https://sealkeeper.run/agents/everyinfra.com/api-everyinfra-com"><img src="https://img.shields.io/badge/SealKeeper-SEAL_Silver-475569?style=for-the-badge" alt="SealKeeper SEAL Silver Active"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Context_Footprint-~500_tok_SKILL_%C2%B7_10_MCP_tools-0F766E?style=for-the-badge" alt="Measured Context Footprint: ~500 tokens router SKILL.md, 10 unified MCP tools (~3.5K tokens) covering 1,151 APIs"></a>
   <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
   <a href="https://gitmcp.io/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/GitMCP-Agent_Docs-111827?style=for-the-badge" alt="Connect EveryInfra docs via GitMCP"></a>
   <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Marketplace Plugin"></a>
@@ -29,7 +30,7 @@
 
 # EveryInfra MCP Server & Agent Plugin
 
-One API key and one MCP endpoint for public web data: **1,151 data APIs across 139 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits.
+One API key and one MCP endpoint for public web data: **1,151 data APIs across 139 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits. **Low context cost:** router `SKILL.md` is `2.4 KB` (~`484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of loading 1,151 endpoint schemas into context.
 
 > **New · [`firecrawl-v1-migration`](./plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md) Skill & [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli)**: Drop-in `$0.69/1K` replacement for Firecrawl v1 HTTP 410 (`/v1/scrape` -> `read`, `/v1/map` -> `map`, `/v1/crawl` -> `crawl`) via CLI, Remote MCP, n8n Template #16, and `langchain-everyinfra` `EveryInfraWebLoader` ([Get API Key](https://everyinfra.com/app?ref=d1-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-fc410-b1)).
 > **New · [`marketing-voc-research`](./marketing-voc-research/) Agent Skill**: Turn any competitor brand into a cited **`VoC Campaign Brief`** from live **Trustpilot + G2 + App Store + Reddit + TikTok** reviews + landing-page diff ([Get API Key](https://everyinfra.com/app?ref=d1-mktvoc-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-mktvoc-b1)).
@@ -147,8 +148,7 @@ Listed on [<img src="assets/icons/glama.svg" width="16" height="16" alt=""> Glam
 This repository packages the EveryInfra agent plugin and the remote MCP connection metadata. It is
 not a copy of the EveryInfra backend. It contains:
 
-- 9 discoverable skills: one router, five product skills, two outcome workflows, and the
-  `everyinfra-cli` skill for the command-line tool;
+- 16 discoverable skills: one router (`~500` est. tokens), five product skills, four vertical workflow skills, migration/VoC/open-skill workflows, and the `everyinfra-cli` skill for the command-line tool;
 - remote MCP connection metadata for `https://api.everyinfra.com/mcp`;
 - host-specific plugin manifests for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy, and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi;
 - self-hosted marketplace manifests for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, and
