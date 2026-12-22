@@ -60,7 +60,7 @@ class EveryInfraADKClient:
         key = self.api_key or os.environ.get("EVERYINFRA_API_KEY", "")
         if not key:
             raise ValueError(
-                "Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?ref=d1-gadk-b1"
+                "Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-gadk&arm=b1"
             )
         headers = {
             "Authorization": f"Bearer {key}",

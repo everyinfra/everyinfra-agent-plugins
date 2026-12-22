@@ -41,10 +41,10 @@ dependencies = [
 ]
 
 [project.urls]
-Documentation = "https://everyinfra.com/en/docs?ref=d1-pydantic-ai-b1"
-Homepage = "https://everyinfra.com/en/docs?ref=d1-pydantic-ai-b1"
-Pricing = "https://everyinfra.com/en/pricing?ref=d1-pydantic-ai-b1"
-Console = "https://everyinfra.com/app?ref=d1-pydantic-ai-b1"
+Documentation = "https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1"
+Homepage = "https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1"
+Pricing = "https://everyinfra.com/en/pricing?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1"
+Console = "https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-pydantic-ai&arm=b1"
 Repository = "https://github.com/everyinfra/everyinfra-agent-plugins"
 
 [tool.hatch.build.targets.wheel]

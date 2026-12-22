@@ -1,6 +1,6 @@
 # smolagents-everyinfra
 
-Official **HuggingFace `smolagents`** (`Tool`) integration for [EveryInfra](https://everyinfra.com/en/docs?ref=d1-smol-b1) — one Bearer API key for **139 platforms (1,151 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`, Google Custom Search JSON API replacement), **31 live X/Twitter endpoints** (`$0.56–$0.79/1K`, TwitterAPI.io HTTP 410 replacement), and **9 per-platform video transcript endpoints** (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR).
+Official **HuggingFace `smolagents`** (`Tool`) integration for [EveryInfra](https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-smol&arm=b1) — one Bearer API key for **139 platforms (1,151 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`, Google Custom Search JSON API replacement), **31 live X/Twitter endpoints** (`$0.56–$0.79/1K`, TwitterAPI.io HTTP 410 replacement), and **9 per-platform video transcript endpoints** (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR).
 
 Billed pay-as-you-go in USD from `$0.56/1K` calls with per-key USD spend caps and RPM limits.
 
@@ -19,6 +19,6 @@ agent.run("Find recent X discussions and web benchmarks comparing structured web
 
 ## Links
 
-- API Docs: https://everyinfra.com/en/docs?ref=d1-smol-b1
-- Console & API Keys: https://everyinfra.com/app?ref=d1-smol-b1
-- Pricing: https://everyinfra.com/en/pricing?ref=d1-smol-b1
+- API Docs: https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-smol&arm=b1
+- Console & API Keys: https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-smol&arm=b1
+- Pricing: https://everyinfra.com/en/pricing?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-smol&arm=b1
