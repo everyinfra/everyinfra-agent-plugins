@@ -10,7 +10,12 @@
     <PackageProjectUrl>https://everyinfra.com/en/docs?utm_source=nuget&amp;utm_medium=sdk&amp;utm_campaign=d1-csharp-sdk&amp;arm=b1</PackageProjectUrl>
     <RepositoryUrl>https://github.com/everyinfra/everyinfra-agent-plugins</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>everyinfra;scraper;search;mcp;social-data;video-transcript</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Kiota.Bundle" Version="2.0.0" />
   </ItemGroup>
