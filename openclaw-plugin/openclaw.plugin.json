@@ -1,0 +1,36 @@
+{
+  "id": "everyinfra-openclaw-plugin",
+  "name": "EveryInfra",
+  "version": "0.1.0",
+  "description": "Official OpenClaw plugin for EveryInfra: 139 platforms (1,151 structured data APIs), 17 live search tools, X/Twitter data, and 9-platform vertical video transcripts.",
+  "entry": "./index.mjs",
+  "contracts": {
+    "tools": [
+      "everyinfra_social_data",
+      "everyinfra_web_search",
+      "everyinfra_web_reader",
+      "everyinfra_video_transcript",
+      "everyinfra_x_search"
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": "string",
+        "description": "EveryInfra API key (optional if EVERYINFRA_API_KEY env var is set)."
+      },
+      "baseUrl": {
+        "type": "string",
+        "default": "https://api.everyinfra.com",
+        "description": "EveryInfra API base URL."
+      },
+      "timeoutMs": {
+        "type": "number",
+        "default": 90000,
+        "description": "Request timeout in milliseconds."
+      }
+    }
+  }
+}
