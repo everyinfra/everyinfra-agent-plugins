@@ -1,6 +1,6 @@
 """Microsoft Semantic Kernel (`@kernel_function`) plugin for EveryInfra.
 
-Provides 5 async kernel functions covering 139 platforms (1,151 structured
+Provides 5 async kernel functions covering 145 platforms (1,274 structured
 public data APIs), 17 live web search & Markdown crawl tools ($0.69/1K; drop-in
 replacement for Google Custom Search JSON API), and 9 platform-native video
 transcript endpoints ($0.56/1K captions, $2.50/1K min long-video ASR).
@@ -60,7 +60,7 @@ class EveryInfraPlugin:
         key = self.api_key or os.environ.get("EVERYINFRA_API_KEY", "")
         if not key:
             raise ValueError(
-                "Missing EVERYINFRA_API_KEY. Create an API key at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1"
+                "Missing EVERYINFRA_API_KEY. Create an API key at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1&ui_locales=en"
             )
         headers = {
             "Authorization": f"Bearer {key}",
@@ -162,7 +162,7 @@ class EveryInfraPlugin:
 
     @kernel_function(
         name="social_data",
-        description="Use when you need structured public data across 139 platforms (1,151 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
+        description="Use when you need structured public data across 145 platforms (1,274 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
     )
     async def social_data(
         self,
