@@ -1,6 +1,6 @@
 # EveryInfra Postman Collections (10 Vertical Collections — 60 Live-Verified Requests)
 
-Import any collection below directly into Postman (v2.1.0 JSON) to test **126 platforms (954 structured data APIs)**, **9 platform-native video transcript endpoints**, **17 live web search tools**, and **Remote MCP Streamable HTTP JSON-RPC** behind one EveryInfra API key.
+Import any collection below directly into Postman (v2.1.0 JSON) to test **156 platforms (1,595 structured data APIs)**, **9 platform-native video transcript endpoints**, **17 live web search tools**, and **Remote MCP Streamable HTTP JSON-RPC** behind one EveryInfra API key.
 
 - **Get API Key**: <https://everyinfra.com/app?ref=d1-postman-readme-b1>
 - **Documentation**: <https://everyinfra.com/en/docs?ref=d1-postman-readme-b1>

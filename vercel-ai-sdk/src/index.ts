@@ -341,11 +341,11 @@ export function everyinfraWebReader(options: EveryInfraOptions = {}) {
 export function everyinfraData(options: EveryInfraOptions = {}) {
   return tool({
     description:
-      'Use when you need structured public JSON (posts, profiles, comments, products, reviews, local business listings, or AI citations) from 138 platforms (1,142 APIs) including TikTok, TikTok Shop, YouTube, Xiaohongshu, Douyin, Instagram, Amazon, Shopee, Pinduoduo, 1688, X, Reddit, LinkedIn, Google Maps, and ChatGPT/Perplexity. Pass flat top-level keyword/url/username/product_id/limit. For general web search or URL Markdown reading, use everyinfraSearch or everyinfraWebReader instead.',
+      'Use when you need structured public JSON (posts, profiles, comments, products, reviews, local business listings, or AI citations) from 156 platforms (1,595 APIs) including TikTok, TikTok Shop, YouTube, Xiaohongshu, Douyin, Instagram, Amazon, Shopee, Pinduoduo, 1688, X, Reddit, LinkedIn, Google Maps, and ChatGPT/Perplexity. Pass flat top-level keyword/url/username/product_id/limit. For general web search or URL Markdown reading, use everyinfraSearch or everyinfraWebReader instead.',
     inputSchema: z.object({
       platform: z
         .string()
-        .describe('Platform ID from EveryInfra 138-platform catalog (e.g. xiaohongshu, tiktok, youtube, amazon, reddit, google_maps_reviews).'),
+        .describe('Platform ID from EveryInfra 156-platform catalog (e.g. xiaohongshu, tiktok, youtube, amazon, reddit, google_maps_reviews).'),
       action: z
         .string()
         .describe('Action ID on that platform (e.g. search, profile, comments, reviews, shop_search, business_listings).'),
@@ -435,7 +435,7 @@ export function everyinfraCatalog(options: EveryInfraOptions = {}) {
       platform: z
         .string()
         .optional()
-        .describe('Optional platform ID to inspect its actions and schemas; omit to list all 138 platforms.'),
+        .describe('Optional platform ID to inspect its actions and schemas; omit to list all 156 platforms.'),
     }),
     execute: async ({ platform }) => {
       const client = new EveryInfraClient(options);

@@ -1,6 +1,6 @@
 # semantic-kernel-everyinfra
 
-Official **Microsoft Semantic Kernel** (`@kernel_function`) plugin for [EveryInfra](https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1) — one Bearer API key for **145 platforms (1,274 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`, drop-in replacement for Google Custom Search JSON API), and **9 per-platform video transcript endpoints** (`$0.56/1K` native captions, `$2.50/1K min` long-video ASR).
+Official **Microsoft Semantic Kernel** (`@kernel_function`) plugin for [EveryInfra](https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-sk&arm=b1) — one Bearer API key for **156 platforms (1,595 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`, drop-in replacement for Google Custom Search JSON API), and **9 per-platform video transcript endpoints** (`$0.56/1K` native captions, `$2.50/1K min` long-video ASR).
 
 Billed pay-as-you-go in USD from `$0.56/1K` calls with per-key USD spend caps and RPM limits — no monthly commitment, no local browser or cookies required.
 
@@ -45,7 +45,7 @@ asyncio.run(main())
 |---|---|
 | `everyinfra.web_search` | Live `web`, `news`, `forum`, `scholar`, `shopping`, `semantic`, `deep`, `crosscheck` search (`$0.69/1K`) |
 | `everyinfra.web_reader` | Clean Markdown `read`, sitemap `map`, or multi-page `crawl` |
-| `everyinfra.social_data` | Structured public data across 145 platforms / 1,274 APIs |
+| `everyinfra.social_data` | Structured public data across 156 platforms / 1,595 APIs |
 | `everyinfra.video_transcript` | Per-platform transcripts for `youtube`, `tiktok`, `douyin`, `bilibili`, `twitter`, `reddit`, `facebook`, `linkedin`, `youku` |
 | `everyinfra.xiaohongshu_search` | Cookie-free Xiaohongshu (RedNote) public note search |
 

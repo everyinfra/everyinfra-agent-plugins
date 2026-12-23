@@ -1,6 +1,6 @@
 # EveryInfra Plugin for Dify
 
-Official [EveryInfra](https://everyinfra.com/en/docs?ref=d1-dify-readme-b1) tool plugin for Dify workflows, chatflows, and AI agents. Connect one API key to fetch structured public data across **138 platforms (1,142 APIs)**, run **21 sync Xiaohongshu (RedNote) endpoints**, extract **platform-native video transcripts across 9 video platforms**, and invoke **17 live web search tools**.
+Official [EveryInfra](https://everyinfra.com/en/docs?ref=d1-dify-readme-b1) tool plugin for Dify workflows, chatflows, and AI agents. Connect one API key to fetch structured public data across **156 platforms (1,595 APIs)**, run **21 sync Xiaohongshu (RedNote) endpoints**, extract **platform-native video transcripts across 9 video platforms**, and invoke **17 live web search tools**.
 
 - **Source repository**: <https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/dify-plugin>
 - **Documentation**: <https://everyinfra.com/en/docs?ref=d1-dify-readme-b1>
@@ -23,7 +23,7 @@ Official [EveryInfra](https://everyinfra.com/en/docs?ref=d1-dify-readme-b1) tool
 
 | Tool | Description |
 |---|---|
-| `call_platform_data` | Call any of 873 structured public data endpoints across 138 platforms (`tiktok`, `youtube`, `instagram`, `amazon`, `tiktok_shop`, `douyin`, `xiaohongshu`, `bilibili`, `shopee`, `google_maps_reviews`, `chatgpt`, `perplexity`, etc.). |
+| `call_platform_data` | Call any of 873 structured public data endpoints across 156 platforms (`tiktok`, `youtube`, `instagram`, `amazon`, `tiktok_shop`, `douyin`, `xiaohongshu`, `bilibili`, `shopee`, `google_maps_reviews`, `chatgpt`, `perplexity`, etc.). |
 | `xiaohongshu_suite` | Dedicated Xiaohongshu (RedNote) suite covering 6 high-demand sync workflows without cookies: note search (`$5.56/1K`), batch comment export (`comments_batch`, `$5.56/1K`), Pugongying creator square (`pgy_content_square`, `$16.00/1K`), user search (`search_users`), product search (`product_search`), and product reviews (`reviews`). See <https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1>. |
 | `extract_video_transcript` | Platform-native video transcripts across 9 video platforms (`youtube`, `tiktok`, `douyin`, `bilibili`, `twitter`, `reddit`, `facebook`, `linkedin`, `youku`). `$0.56/1K` native captions; `$2.50/1K min` long-video ASR. |
 | `run_web_search` | Run any of 17 live web search & research tools (`web`, `deep`, `news`, `forum`, `scholar`, `shopping`, `places`, `semantic`, `read`, `map`, `crawl`, `crosscheck`, etc.). |

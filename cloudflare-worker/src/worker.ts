@@ -204,7 +204,7 @@ export async function handleRequest(
       );
     }
 
-    // 5. Generic 138-platform structured API proxy: POST /social/:platform/:action
+    // 5. Generic 156-platform structured API proxy: POST /social/:platform/:action
     const match = url.pathname.match(/^\/social\/([a-z0-9_-]+)\/([a-z0-9_-]+)$/i);
     if (match && request.method === "POST") {
       const [, platform, action] = match;

@@ -1,6 +1,6 @@
 # EveryInfra Plugin for Coze (扣子 / Coze Global)
 
-Connect **126 platforms (944 structured data APIs)**, **21 sync Xiaohongshu & 15 sync Pinduoduo endpoints**, **9 platform-native video transcript endpoints**, and **17 live web search tools** inside Coze Bots and Workflows behind one EveryInfra API key.
+Connect **156 platforms (1,595 structured data APIs)**, **21 sync Xiaohongshu & 15 sync Pinduoduo endpoints**, **9 platform-native video transcript endpoints**, and **17 live web search tools** inside Coze Bots and Workflows behind one EveryInfra API key.
 
 - **Documentation**: <https://everyinfra.com/en/docs?ref=d1-coze-readme-b1>
 - **Xiaohongshu API**: <https://everyinfra.com/en/xiaohongshu-api?ref=d1-coze-readme-b1>

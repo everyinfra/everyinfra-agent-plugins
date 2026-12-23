@@ -1,6 +1,6 @@
 # Open Skill.md Kit for Hermes, Claude Code, Cursor & Codex (`everyinfra`)
 
-Drop-in Open `SKILL.md` + zero-dependency Python migration CLI for **Hermes Agent**, **Claude Code**, **Cursor**, and **OpenAI Codex** connecting coding agents to **138 platforms (1,142 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`), **31 live X/Twitter endpoints** (`$0.56–$0.79/1K`), and **9 per-platform video transcript endpoints** (`$0.56/1K` captions; `$2.50/1K min` long-video ASR).
+Drop-in Open `SKILL.md` + zero-dependency Python migration CLI for **Hermes Agent**, **Claude Code**, **Cursor**, and **OpenAI Codex** connecting coding agents to **156 platforms (1,595 structured public data APIs)**, **17 live web search & Markdown crawl tools** (`$0.69/1K`), **31 live X/Twitter endpoints** (`$0.56–$0.79/1K`), and **9 per-platform video transcript endpoints** (`$0.56/1K` captions; `$2.50/1K min` long-video ASR).
 
 Billed pay-as-you-go in USD from `$0.56/1K` with per-key USD spend caps and RPM limits — zero monthly fees, zero local Chrome/cookies.
 

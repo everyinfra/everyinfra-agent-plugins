@@ -1,6 +1,6 @@
 # EveryInfra Plugin for OpenClaw (`@everyinfra/openclaw-plugin`)
 
-Official zero-dependency OpenClaw plugin connecting OpenClaw agents to **139 platforms (1,151 structured data APIs)**, **17 live web search & page reader tools**, **X (Twitter) data**, and **9-platform vertical video transcripts** behind one USD API key.
+Official zero-dependency OpenClaw plugin connecting OpenClaw agents to **156 platforms (1,595 structured data APIs)**, **17 live web search & page reader tools**, **X (Twitter) data**, and **9-platform vertical video transcripts** behind one USD API key.
 
 Compatible with **OpenClaw 2026.5.x+** (explicit `contracts.tools` manifest enumeration + `name`/`label` tool registration).
 
@@ -10,7 +10,7 @@ Compatible with **OpenClaw 2026.5.x+** (explicit `contracts.tools` manifest enum
 
 | Tool | Purpose |
 |---|---|
-| `everyinfra_social_data` | Structured JSON across 139 platforms / 1,151 APIs (`xiaohongshu`, `tiktok`, `amazon`, `linkedin`, `instagram`, `youtube`, `reddit`, etc.) with automatic `Idempotency-Key`, 503 retry, and `202` async job polling |
+| `everyinfra_social_data` | Structured JSON across 156 platforms / 1,595 APIs (`xiaohongshu`, `tiktok`, `amazon`, `linkedin`, `instagram`, `youtube`, `reddit`, etc.) with automatic `Idempotency-Key`, 503 retry, and `202` async job polling |
 | `everyinfra_web_search` | 17 live search tools (`web`, `news`, `scholar`, `places`, `shopping`, `forum`, `media`, `answer`) |
 | `everyinfra_web_reader` | Clean webpage-to-Markdown extraction without raw HTML bloat |
 | `everyinfra_video_transcript` | Per-platform captions & ASR across 9 video platforms (`$0.56/1K` captions, `$2.50/1K min` long-video ASR) |

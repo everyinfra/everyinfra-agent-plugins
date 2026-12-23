@@ -1,6 +1,6 @@
 """Microsoft Semantic Kernel (`@kernel_function`) plugin for EveryInfra.
 
-Provides 5 async kernel functions covering 145 platforms (1,274 structured
+Provides 5 async kernel functions covering 156 platforms (1,595 structured
 public data APIs), 17 live web search & Markdown crawl tools ($0.69/1K; drop-in
 replacement for Google Custom Search JSON API), and 9 platform-native video
 transcript endpoints ($0.56/1K captions, $2.50/1K min long-video ASR).
@@ -162,7 +162,7 @@ class EveryInfraPlugin:
 
     @kernel_function(
         name="social_data",
-        description="Use when you need structured public data across 145 platforms (1,274 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
+        description="Use when you need structured public data across 156 platforms (1,595 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
     )
     async def social_data(
         self,

@@ -2,13 +2,13 @@ identity:
   name: call_platform_data
   author: everyinfra
   label:
-    en_US: Call Platform Data (121 Platforms)
-    zh_Hans: 调用 138 平台结构化数据
+    en_US: Call Platform Data (156 Platforms)
+    zh_Hans: 调用 156 平台结构化数据
 description:
   human:
-    en_US: "Fetch structured public data from any of 1,142 APIs across 138 platforms (TikTok, Xiaohongshu, Douyin, Amazon, YouTube, Instagram, Google Maps, LinkedIn, ChatGPT citations, etc.)."
-    zh_Hans: "调用 138 个平台 1,142 项结构化公开数据接口（小红书、抖音、TikTok、Amazon、YouTube、Instagram、Google Maps、LinkedIn、ChatGPT 品牌引用等）。"
-  llm: "Fetch structured public data from 138 platforms (1,142 APIs) via EveryInfra. Automatically polls async jobs and retries transient errors."
+    en_US: "Fetch structured public data from any of 1,595 APIs across 156 platforms (TikTok, Xiaohongshu, Douyin, Amazon, YouTube, Instagram, Google Maps, LinkedIn, ChatGPT citations, etc.)."
+    zh_Hans: "调用 156 个平台 1,595 项结构化公开数据接口（小红书、抖音、TikTok、Amazon、YouTube、Instagram、Google Maps、LinkedIn、ChatGPT 品牌引用等）。"
+  llm: "Fetch structured public data from 156 platforms (1,595 APIs) via EveryInfra. Automatically polls async jobs and retries transient errors."
 parameters:
   - name: platform
     type: string
@@ -17,8 +17,8 @@ parameters:
       en_US: Platform ID
       zh_Hans: 平台 ID
     human_description:
-      en_US: "Platform ID from EveryInfra's 121-platform catalog (e.g. xiaohongshu, douyin, tiktok, youtube, amazon, shopee, alibaba1688, twitter, reddit, linkedin, google_maps_reviews, chatgpt)."
-      zh_Hans: "EveryInfra 138 平台目录中的平台 ID（如 xiaohongshu、douyin、tiktok、youtube、amazon、shopee、alibaba1688、google_maps_reviews、chatgpt）。"
+      en_US: "Platform ID from EveryInfra's 156-platform catalog (e.g. xiaohongshu, douyin, tiktok, youtube, amazon, shopee, alibaba1688, twitter, reddit, linkedin, google_maps_reviews, chatgpt)."
+      zh_Hans: "EveryInfra 156 平台目录中的平台 ID（如 xiaohongshu、douyin、tiktok、youtube、amazon、shopee、alibaba1688、google_maps_reviews、chatgpt）。"
     llm_description: "Exact platform ID such as xiaohongshu, douyin, tiktok, amazon, youtube, google_maps_reviews, or chatgpt."
     form: llm
   - name: action

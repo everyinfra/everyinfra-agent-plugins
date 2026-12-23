@@ -158,7 +158,7 @@ export function createTools(client) {
       name: "everyinfra_social_data",
       label: "EveryInfra Social & Platform Data",
       description:
-        "Use when you need structured public JSON from any of 139 platforms (1,151 APIs) such as Xiaohongshu, TikTok, Amazon, LinkedIn, Instagram, YouTube, Reddit, or Google Maps.",
+        "Use when you need structured public JSON from any of 156 platforms (1,595 APIs) such as Xiaohongshu, TikTok, Amazon, LinkedIn, Instagram, YouTube, Reddit, or Google Maps.",
       parameters: {
         type: "object",
         required: ["platform", "action"],

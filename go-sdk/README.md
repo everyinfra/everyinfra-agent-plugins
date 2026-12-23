@@ -4,7 +4,7 @@
 
 Zero-dependency official Go client (`net/http` stdlib only) for [EveryInfra](https://everyinfra.com/en/docs?ref=d1-go-sdk-b1):
 
-- **138 structured public-data platforms (1,142 APIs)**: TikTok, TikTok Shop, YouTube, Xiaohongshu (RedNote), Douyin, Instagram, Amazon, Shopee, Pinduoduo, 1688, X (Twitter), Reddit, LinkedIn, Google Maps, and ChatGPT/Perplexity citations.
+- **138 structured public-data platforms (1,595 APIs)**: TikTok, TikTok Shop, YouTube, Xiaohongshu (RedNote), Douyin, Instagram, Amazon, Shopee, Pinduoduo, 1688, X (Twitter), Reddit, LinkedIn, Google Maps, and ChatGPT/Perplexity citations.
 - **17 live web search & Markdown crawl tools (`$0.69/1K`)**: `web`, `deep`, `news`, `forum`, `scholar`, `shopping`, `places`, `semantic`, `crosscheck`, plus Firecrawl v1 HTTP 410 drop-in `read`, `map`, and `crawl`.
 - **9 platform-native video transcript endpoints**: `youtube/transcript`, `tiktok/transcript`, `douyin/transcript`, `bilibili/subtitles`, `twitter/video_transcript`, `reddit/post_transcript`, `facebook/post_transcript`, `linkedin/transcript`, `youku/transcript` (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR).
 - **Production defaults**: automatic `Idempotency-Key`, exponential backoff on `429/502/503/504`, and automatic async `job_id` polling. Pay-as-you-go USD from `$0.56/1K` with per-key spend caps and RPM limits.
@@ -56,7 +56,7 @@ func main() {
 	}
 	fmt.Println("Page:", pageRes)
 
-	// 3. Structured platform data (138 platforms / 1,142 APIs)
+	// 3. Structured platform data (156 platforms / 1,595 APIs)
 	dataRes, err := client.CallData(ctx, "xiaohongshu", "search", map[string]any{"keyword": "camping", "limit": 10}, "")
 	if err != nil {
 		log.Fatal(err)
@@ -75,6 +75,6 @@ func main() {
 ## Links
 
 - **Get an API Key**: [everyinfra.com/app](https://everyinfra.com/app?ref=d1-go-sdk-b1)
-- **Full API Documentation (138 Platforms / 1,142 APIs)**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-go-sdk-b1)
+- **Full API Documentation (156 Platforms / 1,595 APIs)**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-go-sdk-b1)
 - **Transparent USD Pricing**: [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=d1-go-sdk-b1)
 - **Remote MCP Server**: [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d1-go-sdk-b1)
