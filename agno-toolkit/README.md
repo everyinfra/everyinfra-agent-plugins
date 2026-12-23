@@ -25,4 +25,5 @@ agent.print_response("Search X and live web results for MCP server benchmarks.")
 - Platform data (156 platforms, 1,595 APIs; 1688 slug is `alibaba1688`): `POST https://api.everyinfra.com/api/v1/social`
 - Web search, read, map & crawl (17 tools): `POST https://api.everyinfra.com/api/v1/search`
 - Free compact catalog (no key): https://api.everyinfra.com/api/v1/social/catalog?compact=1
+- No-signup instant Bearer API key (from `$10 USD`): https://everyinfra.com/en/prepaid?ref=d1-payfirst-agno-b1 (or `POST /api/v1/prepaid-keys` via https://everyinfra.com/auth.md)
 - Autonomous agent API key guide: https://everyinfra.com/auth.md
