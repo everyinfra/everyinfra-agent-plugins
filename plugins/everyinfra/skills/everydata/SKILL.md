@@ -5,7 +5,7 @@ description: Discover and call EveryData structured-data capabilities across soc
 
 # EveryData
 
-Use the MCP tools `everyinfra_list_capabilities` and `everyinfra_call_api`.
+Use the MCP tools `everyinfra_list_capabilities` and `everyinfra_call_api` (or direct REST `POST https://api.everyinfra.com/api/v1/social`, compact catalog `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`, 1688 platform slug `alibaba1688`; if an API key is missing, see `https://everyinfra.com/auth.md`).
 
 1. Call `everyinfra_list_capabilities` first. Pass `platform` when the platform is already known.
 2. Select the exact `platform` and `action` from the returned catalog. Read required parameters,

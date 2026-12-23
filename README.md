@@ -30,7 +30,12 @@
 
 # EveryInfra MCP Server & Agent Plugin
 
-One API key and one MCP endpoint for public web data: **1,151 data APIs across 139 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits. **Low context cost:** router `SKILL.md` is `2.4 KB` (~`484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of loading 1,151 endpoint schemas into context.
+One API key and one MCP endpoint for public web data: **1,274 data APIs across 145 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits. **Low context cost:** router `SKILL.md` is `2.4 KB` (~`484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of loading 1,274 endpoint schemas into context.
+
+> **Direct REST / `curl` for AI Agents (always include the `/api` prefix)**:
+> - Platform data (145 platforms; 1688 slug is `alibaba1688`): `POST https://api.everyinfra.com/api/v1/social`
+> - Web search, read, map & crawl (17 tools): `POST https://api.everyinfra.com/api/v1/search`
+> - Free compact catalog (no key): [https://api.everyinfra.com/api/v1/social/catalog?compact=1](https://api.everyinfra.com/api/v1/social/catalog?compact=1) · Agent API key guide: [https://everyinfra.com/auth.md](https://everyinfra.com/auth.md)
 
 > **New · Running Claude Opus 5.6 (`1M` context · `$4/$20` per M tokens) without burning context**: EveryInfra's router `SKILL.md` (`2.4 KB` / ~`500` est. tokens) + `10` unified Remote MCP tools (`~3.5K` est. tokens total) replaces dumping 1,151 per-endpoint schemas (`~100K+` est. tokens) into your agent prompt — cutting tool-definition overhead by **~90%+** while keeping full access to all 139 platforms ([Get API Key](https://everyinfra.com/app?utm_source=github&utm_medium=readme&utm_campaign=d1-opus56-ctx&arm=b1) · [Docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=d1-opus56-ctx&arm=b1)).
 > **New · [`firecrawl-v1-migration`](./plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md) Skill & [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli)**: Drop-in `$0.69/1K` replacement for Firecrawl v1 HTTP 410 (`/v1/scrape` -> `read`, `/v1/map` -> `map`, `/v1/crawl` -> `crawl`) via CLI, Remote MCP, n8n Template #16, and `langchain-everyinfra` `EveryInfraWebLoader` ([Get API Key](https://everyinfra.com/app?ref=d1-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-fc410-b1)).
@@ -69,21 +74,21 @@ Each card opens our listing on that directory.
   <a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-en.jpg" width="32%" alt="EveryInfra on integrations.sh"></a>
 </p>
 
-## 139 platforms, one JSON shape
+## 145 platforms, one JSON shape
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/platform-wall-en-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/platform-wall-en-light.svg">
-    <img alt="Logos of 23 of the 139 platforms with their number of data APIs" src="assets/platform-wall-en-light.svg" width="100%">
+    <img alt="Logos of 23 of the 145 platforms with their number of data APIs" src="assets/platform-wall-en-light.svg" width="100%">
   </picture>
 </p>
 
-<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 139 platforms and 1,151 APIs →</b></a></p>
+<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 145 platforms and 1,274 APIs →</b></a></p>
 
 ## Quick start
 
-**1. Get an API key** in the [EveryInfra console](https://everyinfra.com/app?ref=d1-plugin-key-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart_key#keys) (signing up creates your first key; [quickstart guide](https://everyinfra.com/en/docs?ref=d1-plugin-docs-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart)). Listing the tools works without a key.
+**1. Get an API key** in the [EveryInfra console](https://everyinfra.com/app?ref=d1-plugin-key-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart_key&ui_locales=en#keys) (for autonomous agents, read [https://everyinfra.com/auth.md](https://everyinfra.com/auth.md); [quickstart guide](https://everyinfra.com/en/docs?ref=d1-plugin-docs-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart)). Listing the tools and reading [the compact catalog](https://api.everyinfra.com/api/v1/social/catalog?compact=1) work without a key.
 
 **2. Add it to your agent.**
 

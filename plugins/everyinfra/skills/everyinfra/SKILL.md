@@ -6,7 +6,7 @@ description: Route a task to the correct EveryInfra product and use its MCP or R
 # EveryInfra router
 
 Use the remote `everyinfra` MCP server for capability discovery and the four MCP-enabled product
-lines. Use `https://api.everyinfra.com` only for a REST-only product. Never copy the API key into a
+lines. For direct REST (`curl`), always include the `/api` prefix: `POST https://api.everyinfra.com/api/v1/social` (1688 platform slug is `alibaba1688`) and `POST https://api.everyinfra.com/api/v1/search` (17 tools). Compact catalog endpoint: `https://api.everyinfra.com/api/v1/social/catalog?compact=1`. If an API key is missing, read `https://everyinfra.com/auth.md`. Never copy the API key into a
 prompt, file, command output, log, URL query string, or response; read it from `EVERYINFRA_API_KEY`.
 
 ## Route by outcome
