@@ -1,9 +1,9 @@
 ---
 name: open-skill-hermes-migration
-description: Open SKILL.md playbook for Hermes, Claude Code, Cursor, and Codex to query 138 structured public data platforms (1,142 APIs), 17 live web search tools, and 9 per-platform video transcript endpoints through EveryInfra, including zero-downtime drop-in migrations off TwitterAPI.io (HTTP 410), Google Custom Search JSON API (Jan 1, 2027 EOL), and Firecrawl v1 (HTTP 410). Use when migrating retired scraping or search APIs or connecting any coding agent to live social, e-commerce, and web data.
+description: Open SKILL.md playbook for Hermes, Claude Code, Cursor, and Codex to query 138 structured public data platforms (1,595 APIs), 17 live web search tools, and 9 per-platform video transcript endpoints through EveryInfra, including zero-downtime drop-in migrations off TwitterAPI.io (HTTP 410), Google Custom Search JSON API (Jan 1, 2027 EOL), and Firecrawl v1 (HTTP 410). Use when migrating retired scraping or search APIs or connecting any coding agent to live social, e-commerce, and web data.
 ---
 
-# Open Skill: EveryInfra 138-Platform Data & Retired API Migration (Hermes · Claude Code · Cursor · Codex)
+# Open Skill: EveryInfra 156-Platform Data & Retired API Migration (Hermes · Claude Code · Cursor · Codex)
 
 Use a single EveryInfra Bearer API key against `https://api.everyinfra.com` — via Remote MCP (`https://api.everyinfra.com/mcp`), Cloud CLI (`npx @everyinfra/cli` or `uvx --from everyinfra-cli everyinfra`), or direct REST — without local browsers or cookies.
 
@@ -19,7 +19,7 @@ Use a single EveryInfra Bearer API key against `https://api.everyinfra.com` — 
 
 ## 2. Live Catalog Discovery & Video Transcripts (9 Platforms)
 
-- Always query `GET https://api.everyinfra.com/api/v1/social/catalog` (no auth required) before guessing an action ID or parameter name across the 138 platforms (1,142 endpoints).
+- Always query `GET https://api.everyinfra.com/api/v1/social/catalog` (no auth required) before guessing an action ID or parameter name across the 156 platforms (1,595 endpoints).
 - Video transcripts are strictly per-platform vertical endpoints: `youtube/transcript`, `tiktok/transcript`, `douyin/transcript`, `bilibili/subtitles`, `twitter/video_transcript`, `reddit/post_transcript`, `facebook/post_transcript`, `linkedin/transcript`, `youku/transcript`.
 - Include an `Idempotency-Key` header on `POST` calls, apply exponential backoff on `429/502/503/504`, and poll `GET /api/v1/jobs/{job_id}` whenever a response returns an async `job_id`.
 

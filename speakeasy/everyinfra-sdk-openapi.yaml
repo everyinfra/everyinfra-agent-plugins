@@ -4,7 +4,7 @@ info:
   version: 2.0.0
   description: |
     Curated official OpenAPI specification for EveryInfra multi-language SDK generation (Go, Java, Rust, PHP, Ruby, C#, TypeScript, Python).
-    Covers 139 platforms (1,151 structured data endpoints), 17 live web search & Markdown crawl tools, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and OpenAI-compatible AI cleanup.
+    Covers 156 platforms (1,595 structured data endpoints), 17 live web search & Markdown crawl tools, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and OpenAI-compatible AI cleanup.
     Pay-as-you-go USD from $0.56 / 1K calls with per-key USD spend caps and RPM limits. Failed synchronous calls are not charged.
   contact:
     name: EveryInfra Support
@@ -37,7 +37,7 @@ x-speakeasy-retries:
 
 tags:
   - name: social
-    description: Universal structured public data gateway across 139 platforms (1,151 capabilities)
+    description: Universal structured public data gateway across 156 platforms (1,595 capabilities)
   - name: search
     description: 17 live web, news, forum, scholar, shopping search and Markdown read/map/crawl tools
   - name: twitter
@@ -63,7 +63,7 @@ paths:
       operationId: callSocialData
       x-speakeasy-group: social
       tags: [social]
-      summary: Call any of 139 platforms (1,151 structured data endpoints)
+      summary: Call any of 156 platforms (1,595 structured data endpoints)
       parameters:
         - $ref: "#/components/parameters/IdempotencyKey"
       requestBody:
@@ -91,7 +91,7 @@ paths:
       operationId: listSocialCatalog
       x-speakeasy-group: catalog
       tags: [catalog]
-      summary: List all 139 live platforms and 1,151 capabilities
+      summary: List all 156 live platforms and 1,595 capabilities
       security: []
       responses:
         "200":
@@ -753,7 +753,7 @@ components:
       properties:
         platform:
           type: string
-          description: Platform ID from the 139-platform catalog (e.g. tiktok, youtube, twitter, xiaohongshu, amazon, pinduoduo).
+          description: Platform ID from the 156-platform catalog (e.g. tiktok, youtube, twitter, xiaohongshu, amazon, pinduoduo).
         action:
           type: string
           description: Action ID (e.g. search, profile, comments, transcript, reviews, shop_products).

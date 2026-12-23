@@ -2,7 +2,7 @@ openapi: 3.0.1
 info:
   title: EveryInfra Unified Data & Web Search API
   description: >-
-    One API key for structured public data across 126 platforms (944 APIs including
+    One API key for structured public data across 156 platforms (1,595 APIs including
     21 sync Xiaohongshu and 15 sync Pinduoduo endpoints), 9 platform-native video
     transcript endpoints ($0.56/1K native captions; $2.50/1K min long-video ASR),
     and 17 live web search tools. Docs: https://everyinfra.com/en/docs?ref=d1-coze-spec-b1
@@ -18,7 +18,7 @@ paths:
   /api/v1/social/catalog:
     get:
       operationId: listEveryInfraCatalog
-      summary: List all 126 platforms and 944 structured data capabilities
+      summary: List all 156 platforms and 1,595 structured data capabilities
       description: Returns live platform IDs, capability actions, required parameters, and USD pricing. Free read-only call.
       responses:
         "200":
@@ -32,7 +32,7 @@ paths:
       operationId: callEveryInfraPlatformData
       summary: Call any EveryInfra platform data or video transcript API
       description: >-
-        Fetch structured JSON from 126 platforms (e.g. xiaohongshu/search,
+        Fetch structured JSON from 156 platforms (e.g. xiaohongshu/search,
         xiaohongshu/comments_batch, xiaohongshu/pgy_content_square, pinduoduo/search,
         pinduoduo/product_detail, pinduoduo/subsidy_check, youtube/transcript,
         tiktok/transcript, douyin/transcript, bilibili/subtitles).

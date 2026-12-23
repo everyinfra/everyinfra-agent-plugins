@@ -68,7 +68,7 @@ def _extract_url(item: Any) -> Optional[str]:
 class EveryInfraDataFetcher:
     """
     Haystack 2.0 data ingestion component for EveryInfra's 127+ structured platform APIs
-    (1,080 capabilities across social, e-commerce, reviews, maps, and B2B platforms).
+    (1,595 capabilities across social, e-commerce, reviews, maps, and B2B platforms).
     """
 
     def __init__(

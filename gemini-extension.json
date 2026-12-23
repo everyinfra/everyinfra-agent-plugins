@@ -1,7 +1,7 @@
 {
   "name": "everyinfra",
   "version": "1.2.5",
-  "description": "EveryInfra official Gemini CLI extension: 139 platforms (1,151 structured data APIs), 17 live web search tools, and 9-platform video transcripts via Remote MCP.",
+  "description": "EveryInfra official Gemini CLI extension: 156 platforms (1,595 structured data APIs), 17 live web search tools, and 9-platform video transcripts via Remote MCP.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "everyinfra": {

@@ -9,7 +9,7 @@ EveryInfra is a remote MCP server. Nothing needs to be cloned, built or run loca
 Ask the user for an EveryInfra API key. New keys start with `ei_`.
 - Autonomous agent key acquisition guide: https://everyinfra.com/auth.md
 - Console sign-up: https://everyinfra.com/app?utm_source=cline&utm_medium=directory&utm_campaign=listing_2026q4&utm_content=get_key&ui_locales=en
-- Free compact catalog (145 platforms / 1,274 APIs, no key required): https://api.everyinfra.com/api/v1/social/catalog?compact=1
+- Free compact catalog (156 platforms / 1,595 APIs, no key required): https://api.everyinfra.com/api/v1/social/catalog?compact=1
 - Direct REST endpoints (always include `/api` prefix): `POST https://api.everyinfra.com/api/v1/social` (1688 slug: `alibaba1688`) and `POST https://api.everyinfra.com/api/v1/search` (17 tools).
 
 Listing the tools works without a key. Data, video transcript, search and AI calls need it. Never write the

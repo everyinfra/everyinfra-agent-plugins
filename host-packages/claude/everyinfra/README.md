@@ -1,7 +1,7 @@
 # EveryInfra plugin package
 
 EveryInfra gives your agent one API key for structured data from TikTok, Instagram, X, YouTube,
-LinkedIn, Reddit, Amazon and Google search results, plus RedNote (Xiaohongshu) and Douyin: 121 platforms and 612 data capabilities, 17 web search tools. Pay per use from $0.56 per 1,000 data
+LinkedIn, Reddit, Amazon and Google search results, plus RedNote (Xiaohongshu) and Douyin: 156 platforms and 612 data capabilities, 17 web search tools. Pay per use from $0.56 per 1,000 data
 calls.
 
 Get an API key: https://everyinfra.com/en/docs?utm_source=claude_plugins&utm_medium=directory&utm_campaign=listing_2026q4&utm_content=get_key#quickstart

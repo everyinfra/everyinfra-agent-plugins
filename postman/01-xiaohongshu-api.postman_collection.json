@@ -139,7 +139,7 @@
             "catalog"
           ]
         },
-        "description": "Free public catalog endpoint returning all 126 platforms.",
+        "description": "Free public catalog endpoint returning all 156 platforms.",
         "auth": {
           "type": "noauth"
         }

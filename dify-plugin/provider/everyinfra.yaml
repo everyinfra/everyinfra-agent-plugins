@@ -5,8 +5,8 @@ identity:
     en_US: EveryInfra
     zh_Hans: EveryInfra
   description:
-    en_US: "138 platforms (1,142 APIs), Firecrawl v1 410 drop-in Markdown crawler ($0.69/1K), 9-platform video transcripts, and 17 search tools from $0.56/1K with per-key USD caps and RPM limits."
-    zh_Hans: "138 平台 1,142 项公开数据接口、网页 Markdown 抓取与整站爬取、9 平台垂直视频转写与 17 项搜索工具，按量美元每千次 $0.56 起，支持单 Key 消费上限与 RPM 限流。"
+    en_US: "156 platforms (1,595 APIs), Firecrawl v1 410 drop-in Markdown crawler ($0.69/1K), 9-platform video transcripts, and 17 search tools from $0.56/1K with per-key USD caps and RPM limits."
+    zh_Hans: "156 平台 1,595 项公开数据接口、网页 Markdown 抓取与整站爬取、9 平台垂直视频转写与 17 项搜索工具，按量美元每千次 $0.56 起，支持单 Key 消费上限与 RPM 限流。"
   icon: icon.svg
   tags:
     - search

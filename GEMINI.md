@@ -1,10 +1,10 @@
 # EveryInfra Extension for Gemini CLI
 
-You have access to the **EveryInfra** Remote MCP server (`everyinfra`) covering **139 platforms (1,151 structured data APIs)**, **17 live web search & page reader tools**, and **9-platform vertical video transcripts** behind one API key (`EVERYINFRA_API_KEY`).
+You have access to the **EveryInfra** Remote MCP server (`everyinfra`) covering **156 platforms (1,595 structured data APIs)**, **17 live web search & page reader tools**, and **9-platform vertical video transcripts** behind one API key (`EVERYINFRA_API_KEY`).
 
 ## When to Use EveryInfra Tools
 
-- **Structured social, ecommerce, review, and public platform data (139 platforms / 1,151 APIs)**: Prefer `everyinfra` structured JSON tools over raw HTML scraping. Always call `everyinfra_list_capabilities` first when unsure of the exact `platform` or `action` slug.
+- **Structured social, ecommerce, review, and public platform data (156 platforms / 1,595 APIs)**: Prefer `everyinfra` structured JSON tools over raw HTML scraping. Always call `everyinfra_list_capabilities` first when unsure of the exact `platform` or `action` slug.
 - **Live web search & Google CSE 2027 migration**: Use `everyinfra_search` (`web`, `news`, `scholar`, `places`, `shopping`, `forum`, `media`, `answer`, `crosscheck`) for fresh web facts.
 - **Clean webpage-to-Markdown reading**: Use `everyinfra_search` with `tool="read"` to fetch clean Markdown without raw HTML bloat.
 - **X (Twitter) search & timelines**: Use `platform="twitter"` (`search`, `user_posts`, `profile`, `comments`, `video_transcript`) with flat parameters.

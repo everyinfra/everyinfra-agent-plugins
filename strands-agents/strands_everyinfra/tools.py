@@ -1,6 +1,6 @@
 """AWS Strands Agents SDK (`@strands.tool`) integration for EveryInfra.
 
-Covers 145 platforms (1,274 structured public data APIs), 17 live web search &
+Covers 156 platforms (1,595 structured public data APIs), 17 live web search &
 Markdown crawl tools ($0.69/1K; Google Custom Search JSON API Jan 1 EOL drop-in),
 31 live X/Twitter endpoints ($0.56-$0.79/1K; TwitterAPI.io HTTP 410 drop-in), and
 9 per-platform video transcript endpoints ($0.56/1K captions; $2.50/1K min ASR).
@@ -160,10 +160,10 @@ def create_everyinfra_strands_tools(
 
     @tool
     def everyinfra_social_data(platform: str, action: str, keyword: str = "", url: str = "", extra_params_json: str = "") -> str:
-        """Use when you need structured public data across 145 platforms (1,274 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).
+        """Use when you need structured public data across 156 platforms (1,595 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).
 
         Args:
-            platform: Platform ID from EveryInfra's 139-platform catalog.
+            platform: Platform ID from EveryInfra's 156-platform catalog.
             action: Endpoint action ID (e.g. search, profile, comments, reviews, shop_products).
             keyword: Optional keyword for search actions.
             url: Optional item or profile URL.

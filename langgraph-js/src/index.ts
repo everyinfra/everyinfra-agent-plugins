@@ -227,11 +227,11 @@ export function createEveryInfraLangGraphTools(opts: ClientOptions = {}): LangGr
     ),
     makeTool(
       "everyinfra_social_data",
-      "Use when a LangGraph agent needs structured public data across 138 platforms (1,142 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
+      "Use when a LangGraph agent needs structured public data across 156 platforms (1,595 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
       {
         type: "object",
         properties: {
-          platform: { type: "string", description: "Platform ID from EveryInfra's 138-platform catalog." },
+          platform: { type: "string", description: "Platform ID from EveryInfra's 156-platform catalog." },
           action: { type: "string", description: "Action ID (e.g. search, profile, comments, reviews, shop_products)." },
           keyword: { type: "string", description: "Optional search keyword." },
           url: { type: "string", description: "Optional item or profile URL." },

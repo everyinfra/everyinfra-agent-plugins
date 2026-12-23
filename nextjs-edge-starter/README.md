@@ -1,6 +1,6 @@
 # `@everyinfra/nextjs-starter` — Official Next.js App Router & Vercel Edge Starter
 
-Zero-dependency **Next.js App Router / Vercel Edge Route Handlers** starter powered by **EveryInfra** (**139 platforms / 1,151 structured APIs**, **17 live search tools**, **Google Custom Search JSON API Jan 1, 2027 EOL adapter**, **TwitterAPI.io HTTP 410 drop-in**, **clean Markdown reader/crawler**, and **9-platform vertical video transcripts**).
+Zero-dependency **Next.js App Router / Vercel Edge Route Handlers** starter powered by **EveryInfra** (**156 platforms / 1,595 structured APIs**, **17 live search tools**, **Google Custom Search JSON API Jan 1, 2027 EOL adapter**, **TwitterAPI.io HTTP 410 drop-in**, **clean Markdown reader/crawler**, and **9-platform vertical video transcripts**).
 
 - Pay-as-you-go USD from **$0.56 / 1K calls** (per-key USD spend caps & RPM limits).
 - Works on both **Node.js** and **Vercel Edge (`export const runtime = "edge"`)** with automatic `Idempotency-Key`, 429/502/503/504 backoff, and async `job_id` polling.

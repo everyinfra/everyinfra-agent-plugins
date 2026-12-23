@@ -1,6 +1,6 @@
 # EveryInfra Multi-Language Official SDK Factory (6 Languages)
 
-Auto-generated & maintained from our curated 35-operation OpenAPI 3.0.3 spec ([`speakeasy/everyinfra-sdk-openapi.yaml`](../speakeasy/everyinfra-sdk-openapi.yaml)) covering **139 platforms / 1,151 structured data APIs**, **17 live search & Markdown crawl tools**, and **9-platform vertical video transcripts** behind one Bearer API key.
+Auto-generated & maintained from our curated 35-operation OpenAPI 3.0.3 spec ([`speakeasy/everyinfra-sdk-openapi.yaml`](../speakeasy/everyinfra-sdk-openapi.yaml)) covering **156 platforms / 1,595 structured data APIs**, **17 live search & Markdown crawl tools**, and **9-platform vertical video transcripts** behind one Bearer API key.
 
 - Get API Key: [everyinfra.com/app](https://everyinfra.com/app?utm_source=github&utm_medium=sdk&utm_campaign=d1-sdk-factory&arm=b1)
 - Documentation: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=sdk&utm_campaign=d1-sdk-factory&arm=b1)

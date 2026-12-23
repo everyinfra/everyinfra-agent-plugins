@@ -1,6 +1,6 @@
 # `@everyinfra/mcp-stdio-bridge` — Containerized stdio Bridge for EveryInfra Remote MCP
 
-Zero-dependency Node.js 22 **stdio-to-Streamable-HTTP** bridge connecting local stdio MCP hosts and **Glama container inspection / TDQS** directly to **EveryInfra Remote MCP** (`https://api.everyinfra.com/mcp`) — **138 platforms / 1,142 structured APIs**, **17 live search tools**, and **9-platform vertical video transcripts** from **$0.56 / 1K calls** (per-key USD spend caps & RPM limits).
+Zero-dependency Node.js 22 **stdio-to-Streamable-HTTP** bridge connecting local stdio MCP hosts and **Glama container inspection / TDQS** directly to **EveryInfra Remote MCP** (`https://api.everyinfra.com/mcp`) — **156 platforms / 1,595 structured APIs**, **17 live search tools**, and **9-platform vertical video transcripts** from **$0.56 / 1K calls** (per-key USD spend caps & RPM limits).
 
 - Keyless `initialize` and `tools/list` work without an API key so MCP inspectors can read all 10 live tool definitions.
 - Set `EVERYINFRA_API_KEY` to execute `tools/call` against production.

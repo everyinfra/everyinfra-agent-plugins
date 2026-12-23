@@ -29,7 +29,7 @@
   "interface": {
     "displayName": "EveryInfra",
     "shortDescription": "Search, structured data, AI and automation APIs",
-    "longDescription": "Give Codex EveryInfra routing and outcome skills plus one remote MCP connection. Discover live schemas before structured-data (121 platforms, 873 APIs), platform-native video transcript, search, or AI calls, and use bounded REST guidance for EveryMail and EveryProxy.",
+    "longDescription": "Give Codex EveryInfra routing and outcome skills plus one remote MCP connection. Discover live schemas before structured-data (156 platforms, 1,595 APIs), platform-native video transcript, search, or AI calls, and use bounded REST guidance for EveryMail and EveryProxy.",
     "developerName": "EveryInfra",
     "category": "Engineering",
     "capabilities": [

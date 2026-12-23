@@ -1,6 +1,6 @@
 {
   "name": "everyinfra/sdk",
-  "description": "Official PHP SDK for EveryInfra (139 platforms / 1,151 structured data APIs, 17 live search tools, 9-platform video transcripts).",
+  "description": "Official PHP SDK for EveryInfra (156 platforms / 1,595 structured data APIs, 17 live search tools, 9-platform video transcripts).",
   "type": "library",
   "license": "MIT",
   "homepage": "https://everyinfra.com/en/docs?utm_source=packagist&utm_medium=sdk&utm_campaign=d1-php-sdk&arm=b1",
