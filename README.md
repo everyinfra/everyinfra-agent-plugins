@@ -1,5 +1,11 @@
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (156 platforms, 1,595 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/banner-en.jpg" width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/d1-everyinfra-agent-plugins-banner-1280x640-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/d1-everyinfra-agent-plugins-banner-1280x640-light.png">
+    <img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (156 platforms, 1,595 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/d1-everyinfra-agent-plugins-banner-1280x640-light.png" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
