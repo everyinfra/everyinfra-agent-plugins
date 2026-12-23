@@ -30,8 +30,10 @@
 
 # EveryInfra MCP Server & Agent Plugin
 
-One API key and one MCP endpoint for public web data: **1,595 data APIs across 156 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits. **Low context cost:** router `SKILL.md` is `2.4 KB` (~`484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of loading 1,595 endpoint schemas into context.
+One API key and one MCP endpoint for public web data: **1,595 data APIs across 156 platforms (11 categories)**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits. **Low context cost:** router `SKILL.md` is `2.4 KB` (~`484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of loading 1,595 endpoint schemas into context.
 
+> **Instant No-Signup Bearer API Key (from `$10 USD`)**: Skip account sign-up and get a live `ei_` key right after payment at **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-payfirst-plg-b1)** — or let your AI agent create an order via `POST https://api.everyinfra.com/api/v1/prepaid-keys` following **[everyinfra.com/auth.md](https://everyinfra.com/auth.md)**.
+>
 > **Direct REST / `curl` for AI Agents (always include the `/api` prefix)**:
 > - Platform data (156 platforms; 1688 slug is `alibaba1688`): `POST https://api.everyinfra.com/api/v1/social`
 > - Web search, read, map & crawl (17 tools): `POST https://api.everyinfra.com/api/v1/search`
