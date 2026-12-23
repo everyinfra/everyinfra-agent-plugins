@@ -5,7 +5,7 @@ description: Use EverySearch for current web, semantic, academic, forum, page-re
 
 # EverySearch
 
-Use the MCP tool `everyinfra_search`. Its live input schema is the source of truth for available
+Use the MCP tool `everyinfra_search` (or direct REST `POST https://api.everyinfra.com/api/v1/search` covering 17 web/semantic/academic/forum/read/map/crawl tools; if an API key is missing, see `https://everyinfra.com/auth.md`). Its live input schema is the source of truth for available
 `tool` values and parameters.
 
 - Use the narrowest retrieval mechanism that matches the user's question.

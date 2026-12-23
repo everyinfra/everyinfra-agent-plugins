@@ -17,14 +17,19 @@ Canonical documentation:
 - Portable plugin manifest: ./plugins/everyinfra/plugin.json
 - Skill router: ./plugins/everyinfra/skills/everyinfra/SKILL.md
 
-Runtime endpoint: https://api.everyinfra.com/mcp
-API documentation: https://everyinfra.com/en/docs
+Runtime endpoints:
+- Remote MCP: https://api.everyinfra.com/mcp
+- Direct REST platform data (145 platforms; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
+- Direct REST web search/read/map/crawl (17 tools): POST https://api.everyinfra.com/api/v1/search
+- Free compact catalog (no key): GET https://api.everyinfra.com/api/v1/social/catalog?compact=1
+- Agent API key guide: https://everyinfra.com/auth.md
+- API documentation: https://everyinfra.com/en/docs
 
 Current package boundary:
-- MCP workflows: EveryData (121 platforms / 873 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
+- MCP workflows: EveryData (145 platforms / 1,274 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
 - REST-only guidance: EveryMail, EveryProxy
-- Command line: the `everyinfra-cli` skill drives the `everyinfra` tool (`pipx install everyinfra`)
-- Nine skills total: one router, five product skills, two outcome workflows, one command-line skill
+- Command line: the `everyinfra-cli` skill drives `@everyinfra/cli` / `everyinfra-cli`
+- Sixteen skills total in `plugins/everyinfra/skills/` (router, product skills, vertical workflows, migration & open `SKILL.md`)
 
 Do not infer live availability, price, billing, official marketplace approval, or app registration
 from this file. Use live MCP discovery, public catalogs, and host status for those facts.

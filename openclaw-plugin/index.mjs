@@ -41,7 +41,7 @@ export class EveryInfraOpenClawClient {
   async request(method, path, body, { idempotent = false } = {}) {
     if (!this.apiKey) {
       throw new Error(
-        "Missing EVERYINFRA_API_KEY. Set plugins.entries['everyinfra-openclaw-plugin'].config.apiKey or EVERYINFRA_API_KEY. Get one at https://everyinfra.com/app?utm_source=openclaw&utm_medium=plugin&utm_campaign=d1-openclaw&arm=b1"
+        "Missing EVERYINFRA_API_KEY. Set plugins.entries['everyinfra-openclaw-plugin'].config.apiKey or EVERYINFRA_API_KEY. Agent key guide: https://everyinfra.com/auth.md | Free compact catalog: https://api.everyinfra.com/api/v1/social/catalog?compact=1 | Console: https://everyinfra.com/app?utm_source=openclaw&utm_medium=plugin&utm_campaign=d1-openclaw&arm=b1&ui_locales=en"
       );
     }
     const idempotencyKey = idempotent ? crypto.randomUUID() : null;

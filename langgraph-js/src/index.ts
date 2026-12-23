@@ -78,7 +78,7 @@ export class EveryInfraLangGraphClient {
     autoPoll = true,
   ): Promise<Record<string, unknown>> {
     if (!this.apiKey) {
-      throw new Error("Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?ref=d1-lgjs-b1");
+      throw new Error("Missing EVERYINFRA_API_KEY. Agent key guide: https://everyinfra.com/auth.md | Free compact catalog: https://api.everyinfra.com/api/v1/social/catalog?compact=1 | Console: https://everyinfra.com/app?ref=d1-lgjs-b1&ui_locales=en");
     }
     const idem = method.toUpperCase() === "POST" ? `lgjs-${crypto.randomBytes(8).toString("hex")}` : undefined;
     const initial = await this.sendWithRetry(method, path, body, idem);

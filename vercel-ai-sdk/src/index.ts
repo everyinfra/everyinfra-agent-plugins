@@ -109,7 +109,7 @@ export class EveryInfraClient {
     const key = (options.apiKey ?? envKey ?? '').trim();
     if (!key) {
       throw new EveryInfraError(
-        'Missing EVERYINFRA_API_KEY. Pass apiKey or set EVERYINFRA_API_KEY (get one at https://everyinfra.com/app?ref=d1-vercel-ai-b1).',
+        'Missing EVERYINFRA_API_KEY. Pass apiKey or set EVERYINFRA_API_KEY. Agent key guide: https://everyinfra.com/auth.md | Free compact catalog: https://api.everyinfra.com/api/v1/social/catalog?compact=1 | Console: https://everyinfra.com/app?ref=d1-vercel-ai-b1&ui_locales=en',
       );
     }
     this.apiKey = key;

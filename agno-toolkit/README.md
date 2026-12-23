@@ -19,3 +19,10 @@ agent.print_response("Search X and live web results for MCP server benchmarks.")
 - API Docs: https://everyinfra.com/en/docs?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-agno&arm=b1
 - Console & API Keys: https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-agno&arm=b1&ui_locales=en
 - Pricing: https://everyinfra.com/en/pricing?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-agno&arm=b1
+
+## Direct REST / `curl` & Agent Auth
+
+- Platform data (145 platforms, 1,274 APIs; 1688 slug is `alibaba1688`): `POST https://api.everyinfra.com/api/v1/social`
+- Web search, read, map & crawl (17 tools): `POST https://api.everyinfra.com/api/v1/search`
+- Free compact catalog (no key): https://api.everyinfra.com/api/v1/social/catalog?compact=1
+- Autonomous agent API key guide: https://everyinfra.com/auth.md

@@ -58,7 +58,9 @@ class EveryInfraStrandsClient:
     def _headers(self, idem: Optional[str] = None) -> Dict[str, str]:
         key = self.api_key or os.environ.get("EVERYINFRA_API_KEY", "")
         if not key:
-            raise ValueError("Missing EVERYINFRA_API_KEY. Create one at https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-strands&arm=b1&ui_locales=en")
+            raise ValueError(
+                "Missing EVERYINFRA_API_KEY. Agent key guide: https://everyinfra.com/auth.md | Free compact catalog: https://api.everyinfra.com/api/v1/social/catalog?compact=1 | Console: https://everyinfra.com/app?utm_source=pypi&utm_medium=sdk&utm_campaign=d1-strands&arm=b1&ui_locales=en"
+            )
         headers = {
             "Authorization": f"Bearer {key}",
             "Content-Type": "application/json",
