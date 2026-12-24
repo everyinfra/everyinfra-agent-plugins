@@ -1,0 +1,240 @@
+{
+  "info": {
+    "name": "EveryInfra — Wildberries API (Product Detail, Reviews, Questions & Seller Info)",
+    "description": "Structured Wildberries marketplace public data API — SKU pricing/specs, customer reviews, buyer Q&A, and seller legal info without seller portal tokens or ЭДО onboarding.\n\n- Platform Docs: https://everyinfra.com/en/wildberries-api?ref=d1-pm-wb-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/wildberries.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-wb-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-wb-b1\n- Pricing: Pay-as-you-go USD from $0.83/1K (`product_detail`) to $4.83/1K (`reviews`/`questions`), with per-key USD spend caps and RPM limits (171 platforms / 1,753 APIs).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{EVERYINFRA_API_KEY}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// EveryInfra Zero-Signup Sandbox Auto-Key (30 calls or $0.05 USD, 24h, sync endpoints <= $0.006)",
+          "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
+          "if (!existingKey) {",
+          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL') || 'https://api.everyinfra.com/api/v1/sandbox/token';",
+          "  pm.sendRequest({",
+          "    url: sandboxUrl,",
+          "    method: 'POST',",
+          "    header: { 'Content-Type': 'application/json' },",
+          "    body: { mode: 'raw', raw: JSON.stringify({ ref: 'd1-pm-wb-b1', client_name: 'postman' }) }",
+          "  }, (err, res) => {",
+          "    if (!err && res && res.code === 200) {",
+          "      const body = res.json();",
+          "      if (body && body.token) {",
+          "        pm.collectionVariables.set('EVERYINFRA_API_KEY', body.token);",
+          "        console.log('EveryInfra sandbox key acquired (calls_remaining=' + body.calls_remaining + ').');",
+          "      }",
+          "    } else {",
+          "      console.warn('Sandbox key unavailable or endpoint exceeds $0.006 sandbox cap. Create a key at https://everyinfra.com/app?ref=d1-pm-wb-b1&ui_locales=en or https://everyinfra.com/en/prepaid?ref=d1-pm-wb-b1');",
+          "    }",
+          "  });",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "https://api.everyinfra.com"
+    },
+    {
+      "key": "EVERYINFRA_API_KEY",
+      "value": ""
+    },
+    {
+      "key": "SANDBOX_TOKEN_URL",
+      "value": "https://api.everyinfra.com/api/v1/sandbox/token"
+    }
+  ],
+  "item": [
+    {
+      "name": "Wildberries Product Detail",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"wildberries\",\n  \"action\": \"product_detail\",\n  \"params\": {\n    \"product_id\": \"219572928\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch Wildberries product card, price, sizes, brand, rating, and stock by numeric product_id. | Live price: $0.83/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "Wildberries Seller Info",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"wildberries\",\n  \"action\": \"seller_info\",\n  \"params\": {\n    \"seller_id\": \"139652\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch public Wildberries supplier/seller profile and legal entity details by seller_id. | Live price: $1.83/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "Wildberries Product Reviews",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"wildberries\",\n  \"action\": \"reviews\",\n  \"params\": {\n    \"product_id\": \"219572928\",\n    \"sort\": \"newest\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Extract customer reviews by product_id with optional rating filter, sort, and page_token. | Live price: $4.83/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "Wildberries Product Questions (Q&A)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"wildberries\",\n  \"action\": \"questions\",\n  \"params\": {\n    \"product_id\": \"219572928\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Extract buyer questions and seller answers by product_id with optional page_token. | Live price: $4.83/1K (sync, sandbox-eligible)."
+      }
+    }
+  ]
+}

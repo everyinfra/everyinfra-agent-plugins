@@ -20,3 +20,12 @@ Import any collection below directly into Postman (v2.1.0 JSON) to test **156 pl
 10. [`10-video-transcripts-9-platforms.postman_collection.json`](10-video-transcripts-9-platforms.postman_collection.json) — All 9 platform-native video transcript endpoints (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR)
 
 Also import [`everyinfra-production.postman_environment.json`](everyinfra-production.postman_environment.json) and set `EVERYINFRA_API_KEY`. Free catalog (`/api/v1/social/catalog`) and MCP `initialize`/`tools/list` requests run without a key.
+
+### High-Intent Marketplace & Travel Migration Collections (Added 2026-12-25)
+
+| # | Collection | Endpoints | Live USD Pricing | Public Postman Link |
+|---|---|---:|---|---|
+| 11 | `11-coupang-api-kr-tw.postman_collection.json` | 5 (KR + TW) | `$2.44–$29.76/1K` | [Open in Postman](https://www.postman.com/xiaoxihexiaoyu-189308/everyinfra-public-api/collection/55049546-67c8299f-5f15-4378-9273-502d106ed293) |
+| 12 | `12-wildberries-api.postman_collection.json` | 4 | `$0.83–$4.83/1K` | [Open in Postman](https://www.postman.com/xiaoxihexiaoyu-189308/everyinfra-public-api/collection/55049546-d524963a-4ef6-4130-a49a-b5d5073a4b3c) |
+| 13 | `13-taobao-product-api.postman_collection.json` | 8 | `$3.00–$19.19/1K` | [Open in Postman](https://www.postman.com/xiaoxihexiaoyu-189308/everyinfra-public-api/collection/55049546-01a2dbe6-9d89-4b2d-b7f2-c9be93337df7) |
+| 14 | `14-tripadvisor-migration.postman_collection.json` | 5 | `$1.39/1K` flat | [Open in Postman](https://www.postman.com/xiaoxihexiaoyu-189308/everyinfra-public-api/collection/55049546-fb133ed0-9fe0-444d-8bdd-85962c19fd6e) |
