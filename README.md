@@ -35,9 +35,9 @@
 
 <p align="center"><b>English</b> · <a href="i18n/README.zh-CN.md">简体中文</a> · <a href="i18n/README.es.md">Español</a></p>
 
-# EveryInfra MCP Server & Agent Plugin
+# EveryInfra MCP Server — Social Media Scraping, E-Commerce & Web Data (171 Platforms / 1,753 APIs)
 
-One API key and one MCP endpoint for public web data: **1,753 data APIs across 171 platforms (11 categories)**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits. **Low context cost:** router `SKILL.md` is `2.4 KB` (~`484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of loading 1,753 endpoint schemas into context.
+One API key and one hosted **Remote MCP Server** (`https://api.everyinfra.com/mcp`) for public web data scraping across **171 platforms and 1,753 structured APIs (11 categories)** — covering social media (X/Twitter, Reddit, TikTok & TikTok Shop, Instagram, YouTube, LinkedIn, Xiaohongshu), e-commerce (Amazon, Coupang KR+TW, Wildberries, Taobao, Shopee, 1688), local maps & travel (Google Maps Reviews, TripAdvisor, Yelp, G2, Zillow, Airbnb, Bing Maps, Keeta HK+GCC), 9 per-platform video transcripts (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR), and 17 web search/read/map/crawl tools. **Transparent pay-as-you-go USD from `$0.56/1K`** (zero monthly fees, zero opaque credit ladders, per-key USD spend caps & RPM limits). **Low context cost:** router `SKILL.md` is `2.4 KB` (`~484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of dumping 1,753 endpoint schemas into your agent context.
 
 > **Instant No-Signup Bearer API Key (from `$10 USD`)**: Skip account sign-up and get a live `ei_` key right after payment at **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-payfirst-plg-b1)** — or let your AI agent create an order via `POST https://api.everyinfra.com/api/v1/prepaid-keys` following **[everyinfra.com/auth.md](https://everyinfra.com/auth.md)**.
 >
@@ -58,7 +58,7 @@ Keep all hardcore specs & schemas below for engineering/GEO — or copy-paste on
 |---|---|---|---|
 | **MM-01 · High-Intent Lead Hunting** | Catch live buying-intent posts & comments on Reddit, X, LinkedIn, Xiaohongshu, YouTube & Google Maps and route to CRM | `reddit/search`, `twitter/search`, `google_maps_reviews`, `xiaohongshu/search` (from `$0.56/1K`) | `<$1` API spend per batch -> close `$500–$5,000` B2B / agency / local deals |
 | **MM-02 · Competitor Ad Spy Radar** | Track active competitor creatives, run duration & landing pages daily in Sheets/Notion/n8n | `facebook/ads` (`$0.0118/call`), `facebook/advertiser_search` (`$0.0009`), `facebook/ad_detail` (`$0.001`) | Replace `$100–$300/mo` AdSpy tools with automated JSON feeds |
-| **MM-03 · E-Commerce Review Gaps & Arbitrage** | Mine 1–3 star public reviews for product gaps & compare 1688 (`alibaba1688`) vs Amazon / TikTok Shop pricing | `amazon/reviews`, `alibaba1688/search`, `tiktok_shop/search` (from `$0.56/1K`) | Spot winning SKUs & price spreads in minutes without maintaining scrapers |
+| **MM-03 · E-Commerce Review Gaps & Arbitrage** | Mine 1–3 star public reviews for product gaps & compare 1688 (`alibaba1688`) vs Amazon / TikTok Shop pricing | `amazon/reviews`, `alibaba1688/search`, `tiktok/shop_search` (from `$0.56/1K`) | Spot winning SKUs & price spreads in minutes without maintaining scrapers |
 | **MM-04 · 24/7 Viral Creator & Transcript Monitor** | Watch top accounts across TikTok, YouTube, Instagram, Xiaohongshu & Douyin; auto-extract captions for AI briefs | 9 per-platform transcripts (`$0.56/1K` native captions; `$2.50/1K min` ASR) | Monitor 100+ public benchmark accounts for a few USD/month |
 | **MM-06 · 95%+ Margin AI Agency Stack** | Deliver recurring weekly intel, lead radars & competitor monitors via MCP, n8n, Dify & 15 PyPI SDKs | Unified key across `150+` platforms (`1,600+` APIs) + per-key USD spend caps | Charge `$1,500–$5,000` setup + `$300/mo` retainer on `<$20/mo` API spend |
 
@@ -107,6 +107,20 @@ Each card opens our listing on that directory.
 
 <p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 171 platforms and 1,753 APIs →</b></a></p>
 
+### Featured High-Demand Platforms & Transparent USD Pricing
+
+| Category | Featured Platforms (Live Slugs) | Live APIs | Starting USD / 1K | Key Structured Endpoints |
+|---|---|---:|---:|---|
+| **Social Media Scraping** (`49` platforms, `653` APIs) | `twitter` (31) · `tiktok` (46, incl. 9 TikTok Shop) · `instagram` (39) · `reddit` (25) · `xiaohongshu` (23) · `facebook` (20) | 653 | `$0.56` | Posts, profiles, comments, `comments_batch`, Reels, `shop_search`, `shop_product_detail`, trends |
+| **Video & Audio** (`16` platforms, `254` APIs) | `youtube` (32) · `bilibili` · `twitch` · `douyu` · `huya` · `spotify` | 254 | `$0.56` | Videos, channels, comments, 9 per-platform native video transcripts (`$0.56/1K`) & long-video ASR (`$2.50/1K min`) |
+| **E-Commerce & Marketplaces** (`29` platforms, `293` APIs) | `amazon` (20) · `coupang` (5, KR+TW) · `wildberries` (4) · `taobao` (8) · `shopee` (11) · `alibaba1688` | 293 | `$0.56` | Product search, SKU/ASIN profiles, reviews, Q&A, bestsellers, offers, stock, rankings |
+| **B2B Lead Gen & Software Reviews** (`7` platforms, `34` APIs) | `linkedin` (16) · `g2` (7) · `trustpilot` · `capterra` · `clutch` | 34 | `$0.56` | `person_profile`, `company_profile`, `profile_search`, vendor reviews & alternatives (`g2` flat `$1.39/1K`) |
+| **Maps, Local & Delivery** (`9` platforms, `37` APIs) | `google_maps_reviews` · `yelp` (3) · `bing_maps` (2) · `apple_maps` · `baidu_maps` · `keeta` (1, **HK + 5 GCC markets only**) | 37 | `$0.56` | Place search & detail (`$0.56/1K`), Yelp reviews (`$1.39/1K`), Keeta delivery restaurants (`hk`/`sa`/`ae`/`qa`/`kw`/`bh`, `$30.00/1K`) |
+| **Travel & Real Estate** (`4` travel + `15` knowledge) | `tripadvisor` (5) · `airbnb` (5) · `booking` · `expedia` · `zillow` (5) · `realtor` | 172 | `$0.56` | Flat `$1.39/1K` across TripAdvisor (full paginated reviews), Airbnb & Zillow |
+| **Search, SEO, Business, Jobs & Finance** (`42` platforms, `310` APIs) | `ai_answers` · `perplexity` · `google_shopping` · `similarweb` · `indeed` · `glassdoor` · `yahoo_finance` · `polymarket` · `fda` | 310 | `$0.56` | Plus **17 standalone web search / read / map / crawl tools** (`$0.69/1K` flat) |
+
+> Browse all **171 platforms and 1,753 live APIs** with exact USD/1K pricing in Markdown: **[`docs/supported-platforms.md`](./docs/supported-platforms.md)** (or query live without a key at `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`).
+
 ## Quick start
 
 **1. Get an API key** in the [EveryInfra console](https://everyinfra.com/app?ref=d1-plugin-key-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart_key&ui_locales=en#keys) (for autonomous agents, read [https://everyinfra.com/auth.md](https://everyinfra.com/auth.md); [quickstart guide](https://everyinfra.com/en/docs?ref=d1-plugin-docs-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart)). Listing the tools and reading [the compact catalog](https://api.everyinfra.com/api/v1/social/catalog?compact=1) work without a key.
@@ -128,15 +142,36 @@ codex mcp add everyinfra --url https://api.everyinfra.com/mcp \
   --bearer-token-env-var EVERYINFRA_API_KEY
 ```
 
-**<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor / <img src="assets/icons/vscode.svg" width="16" height="16" alt=""> VS Code**: click the install button at the top, then replace `<API Key>`.
+**<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor / Windsurf / Cline / VS Code (`.mcp.json` Streamable HTTP)**:
 
-**3. Ask in plain words.** Your agent calls `everyinfra_call_api`:
+```json
+{
+  "mcpServers": {
+    "everyinfra": {
+      "type": "http",
+      "url": "https://api.everyinfra.com/mcp",
+      "headers": { "Authorization": "Bearer ${EVERYINFRA_API_KEY}" }
+    }
+  }
+}
+```
+
+*Hosted OAuth 2.1 clients (e.g. Claude Connectors)*: connect `https://api.everyinfra.com/mcp/all` (`com.everyinfra/everyinfra@1.2.8` on the Official MCP Registry).
+
+**3. Ask your AI agent in plain words.** Your agent discovers schemas via `everyinfra_list_capabilities` (free) and fetches clean JSON via `everyinfra_call_api` or `everyinfra_search`:
 
 ```txt
+# Social media scraping (X, Reddit, TikTok, Instagram, YouTube, LinkedIn, Xiaohongshu)
+Fetch the latest 20 TikTok Shop search results for "vitamin c serum" in US and compare top reviews on Amazon and Reddit.
+
+# Cross-border e-commerce & travel migration (Coupang, Wildberries, TripAdvisor, Zillow, Airbnb)
+Pull TripAdvisor paginated reviews for a Lisbon hotel ($1.39/1K) or Coupang KR+TW SKU pricing ($2.44/1K) as structured JSON.
+
+# Xiaohongshu (RedNote) 6-scenario research
 Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via comments_batch, and screen Pugongying creators via pgy_content_square.
 ```
 
-> **Featured — Xiaohongshu (RedNote) 21 Sync APIs** (20 endpoints at `$5.56/1K`, Pugongying `pgy_content_square` at `$16.00/1K`, no cookies/browser): Note search, `comments_batch` export, Pugongying creator screening, brand sentiment, product selection & reviews → [Xiaohongshu API Docs](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)
+> **Featured — Xiaohongshu (RedNote) 23 Sync APIs** (21 endpoints at `$5.56/1K`, Pugongying `pgy_content_square` at `$16.00/1K`, `transcript` at `$16.67/1K`, no cookies/browser): Note search, `comments_batch` export, Pugongying creator screening, brand sentiment, product selection & reviews → [Xiaohongshu API Docs](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)
 
 ## MCP, plugin or REST?
 
@@ -157,7 +192,7 @@ Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via
 | **Multi-Language & Zero-Dep SDKs** | [`sdks/`](./sdks/) (**Go `pkg.go.dev` · C#/.NET · Java · PHP · Ruby · Rust** OpenAPI SDK Factory + 6-lang CI) · [`go-sdk/`](./go-sdk/) · [`ruby-sdk/`](./ruby-sdk/) · [`swift-sdk/`](./swift-sdk/) |
 | **Edge, Host Extensions & Connectors** | [`gemini-extension.json`](./gemini-extension.json) (`gemini extensions install`) · [`openclaw-plugin/`](./openclaw-plugin/) (`OpenClaw 2026.5+`) · [`cloudflare-worker/`](./cloudflare-worker/) · [`nextjs-edge-starter/`](./nextjs-edge-starter/) · [`glama-mcp-proxy/`](./glama-mcp-proxy/) · [`speakeasy/`](./speakeasy/) · [`dify-plugin/`](./dify-plugin/) · [`coze-plugin/`](./coze-plugin/) · [`airbyte-connector/`](./airbyte-connector/) · [`postman/`](./postman/) |
 | **Migration Cookbooks & Open Skills** | [`cookbooks/migration-proxycurl-trigify/`](./cookbooks/migration-proxycurl-trigify/) (`Proxycurl` & `Trigify` LinkedIn 16/16 Drop-In) · [`cookbooks/migration-410-cse/`](./cookbooks/migration-410-cse/) (`TwitterAPI.io 410` & `Google CSE 2027`) · [`hermes-skill/`](./hermes-skill/) · [`marketing-voc-research/`](./marketing-voc-research/) |
-| **dlt / dltHub Context Pack** | [`dlt-context/`](dlt-context/) (`AGENT.md`, `SKILL.md`, 6 verified Python sources: Wildberries, Coupang, TikTok Shop, Xiaohongshu, Amazon, Keeta HK+GCC) | `uv add dlt duckdb httpx` |
+| **dlt / dltHub Context Pack** | [`dlt-context/`](./dlt-context/) (`AGENT.md`, `SKILL.md`, 6 verified Python sources: Wildberries, Coupang, TikTok Shop, Xiaohongshu, Amazon, Keeta HK+GCC) |
 
 Plugin install for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code: see [Plugin install by host](#plugin-install-by-host).
 
