@@ -24,6 +24,7 @@
   <a href="https://sealkeeper.run/agents/everyinfra.com/api-everyinfra-com"><img src="https://img.shields.io/badge/SealKeeper-SEAL_Silver-475569?style=for-the-badge" alt="SealKeeper SEAL Silver Active"></a>
   <a href="#quick-start"><img src="https://img.shields.io/badge/Context_Footprint-~500_tok_SKILL_%C2%B7_10_MCP_tools-0F766E?style=for-the-badge" alt="Measured Context Footprint: ~500 tokens router SKILL.md, 10 unified MCP tools (~3.5K tokens) covering 1,595 APIs"></a>
   <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
+  <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/Official_Firefox_Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Official Firefox Add-on"></a>
   <a href="https://gitmcp.io/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/GitMCP-Agent_Docs-111827?style=for-the-badge" alt="Connect EveryInfra docs via GitMCP"></a>
   <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Marketplace Plugin"></a>
 </p>
