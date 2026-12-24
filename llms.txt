@@ -6,6 +6,9 @@
 Canonical documentation:
 - Public source: https://github.com/everyinfra/everyinfra-agent-plugins
 - README: ./README.md
+- Full 171-platform / 1,753-API pricing matrix (.md): ./docs/supported-platforms.md
+- Machine-readable APIs.json / apis.yml: ./apis.json, ./apis.yml
+- dlt / dltHub AI Context Pack (6 featured sources): ./dlt-context/AGENT.md
 - AI discovery contract: ./docs/ai-discovery.md
 - Architecture boundaries: ./docs/architecture.md
 - Installation: ./docs/installation.md
@@ -25,6 +28,11 @@ Runtime endpoints:
 - No-signup instant Bearer API key (from $10 USD): https://everyinfra.com/en/prepaid?ref=d1-payfirst-mcp-b1
 - Programmatic agent key purchase API (`POST /api/v1/prepaid-keys`): https://everyinfra.com/auth.md
 - API documentation: https://everyinfra.com/en/docs
+
+Featured MCP platforms (transparent USD/1K, no credits):
+- Social (49 plats / 653 APIs): twitter, reddit, tiktok (incl. 9 TikTok Shop endpoints), instagram, youtube, linkedin, xiaohongshu, facebook
+- E-commerce (29 plats / 293 APIs): amazon, coupang (KR+TW), wildberries, taobao, shopee, alibaba1688
+- Maps, Travel & Reviews: google_maps_reviews, yelp, g2, tripadvisor ($1.39/1K), zillow ($1.39/1K), airbnb ($1.39/1K), bing_maps ($0.56/1K), keeta (HK + 5 GCC markets only: hk, sa, ae, qa, kw, bh)
 
 Current package boundary:
 - MCP workflows: EveryData (171 platforms / 1,753 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
