@@ -1,11 +1,11 @@
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Datos públicos de 160 plataformas (1,713 APIs), transcripciones de vídeo y 17 herramientas de búsqueda para agentes de IA" src="../assets/banner-es.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Datos públicos de 171 plataformas (1,753 APIs), transcripciones de vídeo y 17 herramientas de búsqueda para agentes de IA" src="../assets/banner-es.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/hero-es-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/hero-es-light.svg">
-    <img alt="Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1,713 APIs de datos en 160 plataformas." src="../assets/hero-es-light.svg" width="100%">
+    <img alt="Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1,753 APIs de datos en 171 plataformas." src="../assets/hero-es-light.svg" width="100%">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 
 # Servidor MCP y plugin para agentes de EveryInfra
 
-Una clave de API y un endpoint MCP para datos públicos de la web: **1,713 APIs de datos en 160 plataformas**, transcripciones nativas de vídeo en 9 plataformas ($0.56/1K subtítulos nativos; $2.50/1K min ASR) y 17 herramientas de búsqueda web. Desde $0.56 por 1.000 llamadas.
+Una clave de API y un endpoint MCP para datos públicos de la web: **1,753 APIs de datos en 171 plataformas**, transcripciones nativas de vídeo en 9 plataformas ($0.56/1K subtítulos nativos; $2.50/1K min ASR) y 17 herramientas de búsqueda web. Desde $0.56 por 1.000 llamadas.
 
 <table>
 <tr><th width="50%">Sin EveryInfra</th><th width="50%">Con EveryInfra</th></tr>
@@ -60,13 +60,13 @@ Cada tarjeta abre nuestra ficha en ese directorio.
   <a href="https://integrations.sh/everyinfra.com"><img src="../assets/launch-cards/integrations-sh-es.jpg" width="32%" alt="EveryInfra en integrations.sh"></a>
 </p>
 
-## 160 plataformas, una sola estructura JSON
+## 171 plataformas, una sola estructura JSON
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/platform-wall-es-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/platform-wall-es-light.svg">
-    <img alt="Logotipos de 23 de las 160 plataformas con su número de APIs" src="../assets/platform-wall-es-light.svg" width="100%">
+    <img alt="Logotipos de 23 de las 171 plataformas con su número de APIs" src="../assets/platform-wall-es-light.svg" width="100%">
   </picture>
 </p>
 

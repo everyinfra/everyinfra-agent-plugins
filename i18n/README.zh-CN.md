@@ -1,11 +1,11 @@
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到 160 平台 1,713 项公开网页数据、9 平台垂直视频转写与 17 项搜索工具" src="../assets/banner-zh.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到 171 平台 1,753 项公开网页数据、9 平台垂直视频转写与 17 项搜索工具" src="../assets/banner-zh.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/hero-zh-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/hero-zh-light.svg">
-    <img alt="一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。160 个平台的 1,713 个数据接口。" src="../assets/hero-zh-light.svg" width="100%">
+    <img alt="一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。171 个平台的 1,753 个数据接口。" src="../assets/hero-zh-light.svg" width="100%">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 
 # EveryInfra MCP Server 与 Agent 插件
 
-一个 API Key、一个 MCP 地址，拿到公开网页数据：**160 个平台的 1,713 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 $0.56 起，失败不计费。
+一个 API Key、一个 MCP 地址，拿到公开网页数据：**171 个平台的 1,753 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 $0.56 起，失败不计费。
 
 <table>
 <tr><th width="50%">没有 EveryInfra</th><th width="50%">用了 EveryInfra</th></tr>
@@ -60,17 +60,17 @@
   <a href="https://integrations.sh/everyinfra.com"><img src="../assets/launch-cards/integrations-sh-zh.jpg" width="32%" alt="EveryInfra 已上架 integrations.sh"></a>
 </p>
 
-## 160 个平台，一种 JSON 结构
+## 171 个平台，一种 JSON 结构
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/platform-wall-zh-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/platform-wall-zh-light.svg">
-    <img alt="160 个平台中 23 个的标志和各自的接口数" src="../assets/platform-wall-zh-light.svg" width="100%">
+    <img alt="171 个平台中 23 个的标志和各自的接口数" src="../assets/platform-wall-zh-light.svg" width="100%">
   </picture>
 </p>
 
-<p align="center"><a href="https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>查看全部 160 个平台和 1,713 项接口 →</b></a></p>
+<p align="center"><a href="https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>查看全部 171 个平台和 1,753 项接口 →</b></a></p>
 
 ## 三步上手
 
