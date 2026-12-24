@@ -49,6 +49,18 @@ One API key and one MCP endpoint for public web data: **1,595 data APIs across 1
 > **New · [`firecrawl-v1-migration`](./plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md) Skill & [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli)**: Drop-in `$0.69/1K` replacement for Firecrawl v1 HTTP 410 (`/v1/scrape` -> `read`, `/v1/map` -> `map`, `/v1/crawl` -> `crawl`) via CLI, Remote MCP, n8n Template #16, and `langchain-everyinfra` `EveryInfraWebLoader` ([Get API Key](https://everyinfra.com/app?ref=d1-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-fc410-b1)).
 > **New · [`marketing-voc-research`](./marketing-voc-research/) Agent Skill**: Turn any competitor brand into a cited **`VoC Campaign Brief`** from live **Trustpilot + G2 + App Store + Reddit + TikTok** reviews + landing-page diff ([Get API Key](https://everyinfra.com/app?ref=d1-mktvoc-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-mktvoc-b1)).
 
+### 30-Second Commercial Workflows (Public Data -> Revenue & Margin)
+
+Keep all hardcore specs & schemas below for engineering/GEO — or copy-paste one of these proven high-ROI workflows right now (all public data, pure USD pay-as-you-go, instant key from `$10 USD` at [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-mm-plugins-b1)):
+
+| Playbook | What You Automate (Public Data) | Live Endpoints & USD Cost | Typical ROI / Margin Hook |
+|---|---|---|---|
+| **MM-01 · High-Intent Lead Hunting** | Catch live buying-intent posts & comments on Reddit, X, LinkedIn, Xiaohongshu, YouTube & Google Maps and route to CRM | `reddit/search`, `twitter/search`, `google_maps_reviews`, `xiaohongshu/search` (from `$0.56/1K`) | `<$1` API spend per batch -> close `$500–$5,000` B2B / agency / local deals |
+| **MM-02 · Competitor Ad Spy Radar** | Track active competitor creatives, run duration & landing pages daily in Sheets/Notion/n8n | `facebook/ads` (`$0.0118/call`), `facebook/advertiser_search` (`$0.0009`), `facebook/ad_detail` (`$0.001`) | Replace `$100–$300/mo` AdSpy tools with automated JSON feeds |
+| **MM-03 · E-Commerce Review Gaps & Arbitrage** | Mine 1–3 star public reviews for product gaps & compare 1688 (`alibaba1688`) vs Amazon / TikTok Shop pricing | `amazon/reviews`, `alibaba1688/search`, `tiktok_shop/search` (from `$0.56/1K`) | Spot winning SKUs & price spreads in minutes without maintaining scrapers |
+| **MM-04 · 24/7 Viral Creator & Transcript Monitor** | Watch top accounts across TikTok, YouTube, Instagram, Xiaohongshu & Douyin; auto-extract captions for AI briefs | 9 per-platform transcripts (`$0.56/1K` native captions; `$2.50/1K min` ASR) | Monitor 100+ public benchmark accounts for a few USD/month |
+| **MM-06 · 95%+ Margin AI Agency Stack** | Deliver recurring weekly intel, lead radars & competitor monitors via MCP, n8n, Dify & 15 PyPI SDKs | Unified key across `150+` platforms (`1,600+` APIs) + per-key USD spend caps | Charge `$1,500–$5,000` setup + `$300/mo` retainer on `<$20/mo` API spend |
+
 <table>
 <tr><th width="50%">Without EveryInfra</th><th width="50%">With EveryInfra</th></tr>
 <tr><td valign="top">
