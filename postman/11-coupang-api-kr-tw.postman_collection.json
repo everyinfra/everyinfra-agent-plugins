@@ -1,0 +1,284 @@
+{
+  "info": {
+    "name": "EveryInfra — Coupang API (KR + TW Products, Search, Ranking & Best Sellers)",
+    "description": "Structured Coupang Korea (KR) and Taiwan (TW) e-commerce data API — product detail, keyword search, category products, best sellers, and live rankings without Coupang Partners approval.\n\n- Platform Docs: https://everyinfra.com/en/coupang-api?ref=d1-pm-coupang-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/coupang.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-coupang-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-coupang-b1\n- Pricing: Pay-as-you-go USD from $2.44/1K (`product_detail`) to $29.76/1K (`ranking`), with per-key USD spend caps and RPM limits (171 platforms / 1,753 APIs).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{EVERYINFRA_API_KEY}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// EveryInfra Zero-Signup Sandbox Auto-Key (30 calls or $0.05 USD, 24h, sync endpoints <= $0.006)",
+          "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
+          "if (!existingKey) {",
+          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL') || 'https://api.everyinfra.com/api/v1/sandbox/token';",
+          "  pm.sendRequest({",
+          "    url: sandboxUrl,",
+          "    method: 'POST',",
+          "    header: { 'Content-Type': 'application/json' },",
+          "    body: { mode: 'raw', raw: JSON.stringify({ ref: 'd1-pm-coupang-b1', client_name: 'postman' }) }",
+          "  }, (err, res) => {",
+          "    if (!err && res && res.code === 200) {",
+          "      const body = res.json();",
+          "      if (body && body.token) {",
+          "        pm.collectionVariables.set('EVERYINFRA_API_KEY', body.token);",
+          "        console.log('EveryInfra sandbox key acquired (calls_remaining=' + body.calls_remaining + ').');",
+          "      }",
+          "    } else {",
+          "      console.warn('Sandbox key unavailable or endpoint exceeds $0.006 sandbox cap. Create a key at https://everyinfra.com/app?ref=d1-pm-coupang-b1&ui_locales=en or https://everyinfra.com/en/prepaid?ref=d1-pm-coupang-b1');",
+          "    }",
+          "  });",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "https://api.everyinfra.com"
+    },
+    {
+      "key": "EVERYINFRA_API_KEY",
+      "value": ""
+    },
+    {
+      "key": "SANDBOX_TOKEN_URL",
+      "value": "https://api.everyinfra.com/api/v1/sandbox/token"
+    }
+  ],
+  "item": [
+    {
+      "name": "Coupang Product Detail (KR + TW)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"coupang\",\n  \"action\": \"product_detail\",\n  \"params\": {\n    \"product_id\": \"7335597976\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch structured SKU price, title, rating, seller, and stock metadata by Coupang product_id (optional item_id). | Live price: $2.44/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "Coupang Keyword Search (KR + TW)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"coupang\",\n  \"action\": \"search\",\n  \"params\": {\n    \"keyword\": \"무선 이어폰\",\n    \"sort\": \"bestAsc\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Search Coupang product listings with optional min_price, max_price, sort, and page_token pagination. | Live price: $25.00/1K (sync)."
+      }
+    },
+    {
+      "name": "Coupang Best Sellers",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"coupang\",\n  \"action\": \"best_sellers\",\n  \"params\": {\n    \"limit\": 20\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Retrieve current Coupang best-selling products by optional category and limit. | Live price: $28.40/1K (sync)."
+      }
+    },
+    {
+      "name": "Coupang Category Products",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"coupang\",\n  \"action\": \"category_products\",\n  \"params\": {\n    \"category_id\": \"194276\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "List products inside a Coupang category_id with optional page_token pagination. | Live price: $29.76/1K (sync)."
+      }
+    },
+    {
+      "name": "Coupang Live Ranking",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"coupang\",\n  \"action\": \"ranking\",\n  \"params\": {\n    \"list_type\": \"best\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch Coupang ranking charts by list_type and optional page_token. | Live price: $29.76/1K (sync)."
+      }
+    }
+  ]
+}

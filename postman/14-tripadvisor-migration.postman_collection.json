@@ -1,0 +1,284 @@
+{
+  "info": {
+    "name": "EveryInfra — TripAdvisor API Migration (Terra Alternative: Search, Profile, Reviews, Restaurants & Attractions)",
+    "description": "Drop-in TripAdvisor public travel data API built for teams migrating off TripAdvisor Content API (Terra) 3-review limits and $9-$15/1K entity pricing. Flat $1.39/1K requests across all 5 live sync endpoints with paginated review batches.\n\n- Platform Docs: https://everyinfra.com/en/tripadvisor-api?ref=d1-pm-ta-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/tripadvisor.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-ta-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-ta-b1\n- Pricing: Flat $1.39/1K USD across all 5 TripAdvisor endpoints (sync, sandbox-eligible), with per-key USD spend caps and RPM limits (171 platforms / 1,753 APIs).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{EVERYINFRA_API_KEY}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// EveryInfra Zero-Signup Sandbox Auto-Key (30 calls or $0.05 USD, 24h, sync endpoints <= $0.006)",
+          "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
+          "if (!existingKey) {",
+          "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL') || 'https://api.everyinfra.com/api/v1/sandbox/token';",
+          "  pm.sendRequest({",
+          "    url: sandboxUrl,",
+          "    method: 'POST',",
+          "    header: { 'Content-Type': 'application/json' },",
+          "    body: { mode: 'raw', raw: JSON.stringify({ ref: 'd1-pm-ta-b1', client_name: 'postman' }) }",
+          "  }, (err, res) => {",
+          "    if (!err && res && res.code === 200) {",
+          "      const body = res.json();",
+          "      if (body && body.token) {",
+          "        pm.collectionVariables.set('EVERYINFRA_API_KEY', body.token);",
+          "        console.log('EveryInfra sandbox key acquired (calls_remaining=' + body.calls_remaining + ').');",
+          "      }",
+          "    } else {",
+          "      console.warn('Sandbox key unavailable or endpoint exceeds $0.006 sandbox cap. Create a key at https://everyinfra.com/app?ref=d1-pm-ta-b1&ui_locales=en or https://everyinfra.com/en/prepaid?ref=d1-pm-ta-b1');",
+          "    }",
+          "  });",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "https://api.everyinfra.com"
+    },
+    {
+      "key": "EVERYINFRA_API_KEY",
+      "value": ""
+    },
+    {
+      "key": "SANDBOX_TOKEN_URL",
+      "value": "https://api.everyinfra.com/api/v1/sandbox/token"
+    }
+  ],
+  "item": [
+    {
+      "name": "TripAdvisor Location Search",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tripadvisor\",\n  \"action\": \"search\",\n  \"params\": {\n    \"keyword\": \"Lisbon boutique hotels\",\n    \"lang\": \"en\",\n    \"currency\": \"USD\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Search TripAdvisor hotels, restaurants, and attractions by keyword with optional content_type, lang, currency, and page_token. | Live price: $1.39/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "TripAdvisor Entity Profile",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tripadvisor\",\n  \"action\": \"profile\",\n  \"params\": {\n    \"url\": \"https://www.tripadvisor.com/Hotel_Review-g189158-d231886-Reviews-Avenida_Palace_Hotel-Lisbon_Lisbon_District_Central_Portugal.html\",\n    \"lang\": \"en\",\n    \"currency\": \"USD\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch full TripAdvisor hotel, restaurant, or attraction profile metadata by URL. | Live price: $1.39/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "TripAdvisor Paginated Reviews (No 3-Review Cap)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tripadvisor\",\n  \"action\": \"reviews\",\n  \"params\": {\n    \"url\": \"https://www.tripadvisor.com/Hotel_Review-g189158-d231886-Reviews-Avenida_Palace_Hotel-Lisbon_Lisbon_District_Central_Portugal.html\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Fetch full paginated review batches (beyond Terra's 3-review limit) via page_token. | Live price: $1.39/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "TripAdvisor Restaurants Search",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tripadvisor\",\n  \"action\": \"restaurants\",\n  \"params\": {\n    \"keyword\": \"Tokyo ramen\",\n    \"lang\": \"en\",\n    \"currency\": \"USD\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Search restaurant listings by keyword with optional content_type, lang, currency, and page_token. | Live price: $1.39/1K (sync, sandbox-eligible)."
+      }
+    },
+    {
+      "name": "TripAdvisor Attractions Search",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('Valid JSON response', () => { pm.response.json(); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "postman-{{$guid}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"platform\": \"tripadvisor\",\n  \"action\": \"attractions\",\n  \"params\": {\n    \"keyword\": \"Kyoto temples\",\n    \"lang\": \"en\",\n    \"currency\": \"USD\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{BASE_URL}}/api/v1/social",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "social"
+          ]
+        },
+        "description": "Search attraction listings by keyword with optional content_type, lang, currency, and page_token. | Live price: $1.39/1K (sync, sandbox-eligible)."
+      }
+    }
+  ]
+}
