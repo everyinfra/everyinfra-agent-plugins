@@ -19,7 +19,7 @@ Canonical documentation:
 
 Runtime endpoints:
 - Remote MCP: https://api.everyinfra.com/mcp
-- Direct REST platform data (156 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
+- Direct REST platform data (160 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
 - Direct REST web search/read/map/crawl (17 tools): POST https://api.everyinfra.com/api/v1/search
 - Free compact catalog (no key): GET https://api.everyinfra.com/api/v1/social/catalog?compact=1
 - No-signup instant Bearer API key (from $10 USD): https://everyinfra.com/en/prepaid?ref=d1-payfirst-mcp-b1
@@ -27,7 +27,7 @@ Runtime endpoints:
 - API documentation: https://everyinfra.com/en/docs
 
 Current package boundary:
-- MCP workflows: EveryData (156 platforms / 1,595 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
+- MCP workflows: EveryData (160 platforms / 1,713 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
 - REST-only guidance: EveryMail, EveryProxy
 - Command line: the `everyinfra-cli` skill drives `@everyinfra/cli` / `everyinfra-cli`
 - Sixteen skills total in `plugins/everyinfra/skills/` (router, product skills, vertical workflows, migration & open `SKILL.md`)

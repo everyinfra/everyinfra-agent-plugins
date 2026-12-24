@@ -10,7 +10,7 @@ Ask the user for an EveryInfra API key. New keys start with `ei_`.
 - No-signup instant Bearer API key (pay from `$10 USD`, zero email/login): https://everyinfra.com/en/prepaid?ref=d1-payfirst-mcp-b1
 - Autonomous agent key acquisition (`POST https://api.everyinfra.com/api/v1/prepaid-keys`): https://everyinfra.com/auth.md
 - Full console sign-up: https://everyinfra.com/app?utm_source=cline&utm_medium=directory&utm_campaign=listing_2026q4&utm_content=get_key&ui_locales=en
-- Free compact catalog (156 platforms / 1,595 APIs, no key required): https://api.everyinfra.com/api/v1/social/catalog?compact=1
+- Free compact catalog (160 platforms / 1,713 APIs, no key required): https://api.everyinfra.com/api/v1/social/catalog?compact=1
 - Direct REST endpoints (always include `/api` prefix): `POST https://api.everyinfra.com/api/v1/social` (1688 slug: `alibaba1688`) and `POST https://api.everyinfra.com/api/v1/search` (17 tools).
 
 Listing the tools works without a key. Data, video transcript, search and AI calls need it. Never write the
