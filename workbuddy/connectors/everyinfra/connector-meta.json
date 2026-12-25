@@ -3,7 +3,7 @@
   "name_zh": "万有引擎 EveryInfra",
   "name_en": "EveryInfra",
   "description": "Query public data from Xiaohongshu, Douyin, Taobao, JD, TikTok, Amazon and many more platforms, plus web search and multi-source fact checks.",
-  "description_zh": "查询小红书、抖音、淘宝、京东、TikTok、亚马逊等平台的公开数据，并支持网页检索与多来源核实。用你的 EveryInfra API Key 连接，按次计费，失败不扣费。",
+  "description_zh": "查询小红书、抖音、淘宝、京东、TikTok、亚马逊等平台的公开数据，并支持网页检索与多来源核实。用你的 EveryInfra API Key 连接，按量美元计费，支持单 Key 消费上限与速率限制。",
   "description_en": "Query public data from Xiaohongshu, Douyin, Taobao, JD, TikTok, Amazon and many more platforms, plus web search and multi-source fact checks. Connect with your EveryInfra API key; pay per call, no charge on failure.",
   "source": "everyinfra",
   "type": "mcp",

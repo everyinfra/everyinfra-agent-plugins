@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "8c9b0581-b2e5-58c4-bb3c-66e8fa1d5e60",
     "name": "EveryInfra — TikTok & TikTok Shop API",
-    "description": "Structured TikTok videos, native transcripts, TikTok Shop product search, creator profiles, and comments.\n\n- Docs: https://everyinfra.com/en/tiktok-api?ref=d1-pm-tt-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-tt-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-tt-b1",
+    "description": "Structured TikTok videos, native transcripts, TikTok Shop product search, creator profiles, and comments.\n\n- Docs: https://everyinfra.com/en/tiktok-api?ref=d1-pm-tt-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-tt-b1\n- Pricing (Pay-as-you-go USD): https://everyinfra.com/en/pricing?ref=d1-pm-tt-b1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

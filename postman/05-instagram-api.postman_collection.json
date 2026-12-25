@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "40408460-4bae-53cd-87d8-0008ec6d5252",
     "name": "EveryInfra — Instagram Public Data API",
-    "description": "Fetch Instagram profiles, posts, reels, comments, and hashtag search results without cookies.\n\n- Docs: https://everyinfra.com/en/instagram-api?ref=d1-pm-ig-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-ig-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-ig-b1",
+    "description": "Fetch Instagram profiles, posts, reels, comments, and hashtag search results without cookies.\n\n- Docs: https://everyinfra.com/en/instagram-api?ref=d1-pm-ig-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-ig-b1\n- Pricing (Pay-as-you-go USD): https://everyinfra.com/en/pricing?ref=d1-pm-ig-b1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

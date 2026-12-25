@@ -7,7 +7,7 @@ Built to plug the live cross-platform consumer & B2B review data gap in **ChatGP
 - **Get an API Key**: [everyinfra.com/app](https://everyinfra.com/app?ref=d1-mktvoc-b1)
 - **API Docs & Catalog (156 platforms / 1,595 capabilities)**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-mktvoc-b1)
 - **Hosted Remote MCP (OAuth 2.1)**: `https://api.everyinfra.com/mcp/all` ([Setup Guide](https://everyinfra.com/en/mcp-server?ref=d1-mktvoc-b1))
-- **Pricing**: Pay-as-you-go in USD from `$0.56 / 1K` calls; failed synchronous calls are `$0`.
+- **Pricing**: Pay-as-you-go in USD from `$0.56 / 1K` calls with per-key USD spend caps and RPM limits.
 
 ---
 

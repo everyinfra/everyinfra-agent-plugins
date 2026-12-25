@@ -61,7 +61,7 @@ balance on stderr. `everyinfra account` shows the balance; `everyinfra billing` 
 | 3 | Auth or permission (401, 403) | Fix the key, or ask the user to top up (`ai_topup_required`) or enable a key permission. |
 | 4 | Balance too low (402) | Ask the user to top up. Do not retry. |
 | 5 | Rate limited (429) | Wait `retry_after` seconds from the error JSON, then retry. |
-| 6 | Temporary failure (503) | Retry later. Failed calls are not charged. |
+| 6 | Temporary failure (503) | Retry later with exponential backoff (`Idempotency-Key` prevents duplicates). |
 | 7 | Outcome unknown | Do not retry. The call may have run and been charged. Check it with `everyinfra requests --id REQUEST_ID` or `everyinfra job JOB_ID`. |
 | 1 | Other | Read the error JSON. |
 

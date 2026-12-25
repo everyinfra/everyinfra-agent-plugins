@@ -34,7 +34,7 @@ paths:
       description: >-
         Fetch structured JSON from 156 platforms (e.g. xiaohongshu/search,
         xiaohongshu/comments_batch, xiaohongshu/pgy_content_square, pinduoduo/search,
-        pinduoduo/product_detail, pinduoduo/subsidy_check, youtube/transcript,
+        pinduoduo/shop_products, pinduoduo/subsidy_check, youtube/transcript,
         tiktok/transcript, douyin/transcript, bilibili/subtitles).
       requestBody:
         required: true

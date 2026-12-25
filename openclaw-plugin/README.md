@@ -45,5 +45,5 @@ Or export `EVERYINFRA_API_KEY` in your environment and omit `apiKey` from `openc
 
 ## Pricing & Reliability
 
-- Pay-as-you-go USD from **$0.56 / 1K calls**; **Failed synchronous calls are not charged**; prepaid balance never expires.
+- Pay-as-you-go USD from **$0.56 / 1K calls** with per-key USD spend caps and RPM limits; prepaid balance never expires.
 - Zero runtime dependencies (Node 18+ native `fetch`).

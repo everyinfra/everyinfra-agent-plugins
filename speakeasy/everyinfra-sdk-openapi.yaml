@@ -5,7 +5,7 @@ info:
   description: |
     Curated official OpenAPI specification for EveryInfra multi-language SDK generation (Go, Java, Rust, PHP, Ruby, C#, TypeScript, Python).
     Covers 156 platforms (1,595 structured data endpoints), 17 live web search & Markdown crawl tools, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and OpenAI-compatible AI cleanup.
-    Pay-as-you-go USD from $0.56 / 1K calls with per-key USD spend caps and RPM limits. Failed synchronous calls are not charged.
+    Pay-as-you-go USD from $0.56 / 1K calls with per-key USD spend caps and RPM limits.
   contact:
     name: EveryInfra Support
     email: hello@everyinfra.com

@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "92424ef3-2c95-593a-9a17-3b366a025da6",
     "name": "EveryInfra — Xiaohongshu (RedNote) Sync API (21 Endpoints)",
-    "description": "Zero-cookie Xiaohongshu (RedNote) sync APIs: note search, batch comment export, Pugongying creators, user search & shop products.\n\n- Docs: https://everyinfra.com/en/xiaohongshu-api?ref=d1-pm-xhs-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-xhs-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-xhs-b1",
+    "description": "Zero-cookie Xiaohongshu (RedNote) sync APIs: note search, batch comment export, Pugongying creators, user search & shop products.\n\n- Docs: https://everyinfra.com/en/xiaohongshu-api?ref=d1-pm-xhs-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-xhs-b1\n- Pricing (Pay-as-you-go USD): https://everyinfra.com/en/pricing?ref=d1-pm-xhs-b1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

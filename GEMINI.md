@@ -13,7 +13,7 @@ You have access to the **EveryInfra** Remote MCP server (`everyinfra`) covering 
 ## Setup & Billing Notes
 
 - Set `EVERYINFRA_API_KEY` in your shell environment before running authenticated tool calls. Keyless catalog discovery (`initialize`, `tools/list`) works immediately.
-- Pay-as-you-go USD from `$0.56 / 1K` calls; **Failed synchronous calls are not charged**; prepaid balance never expires.
+- Pay-as-you-go USD from `$0.56 / 1K` calls with per-key USD spend caps and RPM limits; prepaid balance never expires.
 - Get an API key: https://everyinfra.com/app?utm_source=gemini-cli&utm_medium=extension&utm_campaign=d1-gemini-ext&arm=b1
 - Docs & live catalog: https://everyinfra.com/en/docs?utm_source=gemini-cli&utm_medium=extension&utm_campaign=d1-gemini-ext&arm=b1
 - Remote MCP guide: https://everyinfra.com/en/mcp-server?utm_source=gemini-cli&utm_medium=extension&utm_campaign=d1-gemini-ext&arm=b1
