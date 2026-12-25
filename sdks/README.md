@@ -4,7 +4,7 @@ Auto-generated & maintained from our curated 35-operation OpenAPI 3.0.3 spec ([`
 
 - Get API Key: [everyinfra.com/app](https://everyinfra.com/app?utm_source=github&utm_medium=sdk&utm_campaign=d1-sdk-factory&arm=b1)
 - Documentation: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=sdk&utm_campaign=d1-sdk-factory&arm=b1)
-- Pricing: Pay-as-you-go USD from **$0.56 / 1K calls** (failed synchronous calls are not charged; per-key USD spend caps & RPM limits).
+- Pricing: Pay-as-you-go USD from **$0.56 / 1K calls** (transparent per-capability USD pricing; per-key USD spend caps & RPM limits).
 
 | Language | Directory | Generator / Runtime | Package Manifest | CI Gate |
 | --- | --- | --- | --- | --- |

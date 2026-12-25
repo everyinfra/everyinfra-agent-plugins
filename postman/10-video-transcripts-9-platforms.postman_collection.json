@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "148fa91e-73f0-509f-9280-892462d41466",
     "name": "EveryInfra — 9-Platform Native Video Transcripts API",
-    "description": "Per-platform native caption & transcript endpoints across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR).\n\n- Docs: https://everyinfra.com/en/docs?ref=d1-pm-vid-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-vid-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-vid-b1",
+    "description": "Per-platform native caption & transcript endpoints across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR).\n\n- Docs: https://everyinfra.com/en/docs?ref=d1-pm-vid-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-vid-b1\n- Pricing (Pay-as-you-go USD): https://everyinfra.com/en/pricing?ref=d1-pm-vid-b1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

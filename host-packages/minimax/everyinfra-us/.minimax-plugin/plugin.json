@@ -3,7 +3,7 @@
   "name": "everyinfra",
   "displayName": "EveryInfra: TikTok, Instagram, Amazon & SERP Data",
   "version": "1.0.0",
-  "description": "One API key for structured data from TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon and Google search results, plus RedNote and Douyin. 90 platforms, 414 data capabilities, 17 search tools. Pay per use from $0.56 per 1,000 data calls; failed or empty calls are not charged.",
+  "description": "One API key for structured data from TikTok, Instagram, X, YouTube, LinkedIn, Reddit, Amazon and Google search results, plus RedNote and Douyin. 171 platforms, 1,753 structured data capabilities, 17 search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits.",
   "author": "EveryInfra",
   "icon": "icon.png",
   "category": "Business",

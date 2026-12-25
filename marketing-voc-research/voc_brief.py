@@ -262,7 +262,7 @@ def render_voc_brief(report: VocReport) -> str:
             "| Competitor Promise | Verbatim Buyer Reality | Counter-Positioning Hook |",
             "|---|---|---|",
             "| Fast setup / zero friction | Cross-check Trustpilot & App Store onboarding quotes above | Lead with transparent setup time & zero-config sandbox |",
-            "| Predictable enterprise value | Cross-check G2 & Reddit switching/pricing objections above | Anchor transparent pay-as-you-go pricing & failed-call `$0` guarantee |",
+            "| Predictable enterprise value | Cross-check G2 & Reddit switching/pricing objections above | Anchor transparent pay-as-you-go USD pricing with per-key spend caps & RPM limits |",
             "| Complete feature coverage | Cross-check TikTok & Reddit feature-gap quotes above | Highlight native workflow templates & real buyer use cases |",
             "",
             "## 3. Ready-to-Test Campaign Angles",

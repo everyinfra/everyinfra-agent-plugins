@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "eec5387d-a929-58b5-bc0f-8faf58e3fde2",
     "name": "EveryInfra — Remote MCP Server (Streamable HTTP JSON-RPC)",
-    "description": "Connect Claude, Cursor, ChatGPT, and custom agents to EveryInfra's 10-tool Remote MCP Server at POST https://api.everyinfra.com/mcp.\n\n- Docs: https://everyinfra.com/en/mcp-server?ref=d1-pm-mcp-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-mcp-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-mcp-b1",
+    "description": "Connect Claude, Cursor, ChatGPT, and custom agents to EveryInfra's 10-tool Remote MCP Server at POST https://api.everyinfra.com/mcp.\n\n- Docs: https://everyinfra.com/en/mcp-server?ref=d1-pm-mcp-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-mcp-b1\n- Pricing (Pay-as-you-go USD): https://everyinfra.com/en/pricing?ref=d1-pm-mcp-b1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

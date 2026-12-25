@@ -4,7 +4,7 @@ Import any collection below directly into Postman (v2.1.0 JSON) to test **156 pl
 
 - **Get API Key**: <https://everyinfra.com/app?ref=d1-postman-readme-b1>
 - **Documentation**: <https://everyinfra.com/en/docs?ref=d1-postman-readme-b1>
-- **Pricing (USD, failed runs $0)**: <https://everyinfra.com/en/pricing?ref=d1-postman-readme-b1>
+- **Pricing (Pay-as-you-go USD)**: <https://everyinfra.com/en/pricing?ref=d1-postman-readme-b1>
 
 ## Included Collections
 

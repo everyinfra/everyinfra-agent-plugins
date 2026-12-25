@@ -26,6 +26,7 @@
   <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
   <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/Official_Firefox_Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Official Firefox Add-on"></a>
   <a href="https://gitmcp.io/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/GitMCP-Agent_Docs-111827?style=for-the-badge" alt="Connect EveryInfra docs via GitMCP"></a>
+  <a href="https://deepwiki.com/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/DeepWiki-AI_Code_Wiki-0F172A?style=for-the-badge" alt="Explore EveryInfra on DeepWiki"></a>
   <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Marketplace Plugin"></a>
 </p>
 

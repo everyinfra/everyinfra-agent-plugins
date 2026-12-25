@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "7cc3f441-a62d-54dd-b0a3-337fa606d553",
     "name": "EveryInfra — LinkedIn & Google Maps B2B Leads API",
-    "description": "Public LinkedIn jobs, company profiles, people profiles, and Google Maps business listings for B2B enrichment.\n\n- Docs: https://everyinfra.com/en/docs?ref=d1-pm-b2b-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-b2b-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-b2b-b1",
+    "description": "Public LinkedIn jobs, company profiles, people profiles, and Google Maps business listings for B2B enrichment.\n\n- Docs: https://everyinfra.com/en/docs?ref=d1-pm-b2b-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-b2b-b1\n- Pricing (Pay-as-you-go USD): https://everyinfra.com/en/pricing?ref=d1-pm-b2b-b1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

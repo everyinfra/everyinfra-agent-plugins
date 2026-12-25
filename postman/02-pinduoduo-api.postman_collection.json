@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "4ca11140-2881-5920-9584-e289c89c2990",
     "name": "EveryInfra — Pinduoduo Sync E-Commerce API (15 Endpoints)",
-    "description": "Zero-cookie Pinduoduo sync APIs: product search, SKU details, buyer reviews, 10B Subsidy eligibility, shop info & trending searches.\n\n- Docs: https://everyinfra.com/en/pinduoduo-api?ref=d1-pm-pdd-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-pdd-b1\n- Pricing (USD, failed runs $0): https://everyinfra.com/en/pricing?ref=d1-pm-pdd-b1",
+    "description": "Zero-cookie Pinduoduo sync APIs: product search, SKU details, buyer reviews, 10B Subsidy eligibility, shop info & trending searches.\n\n- Docs: https://everyinfra.com/en/pinduoduo-api?ref=d1-pm-pdd-b1\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-pdd-b1\n- Pricing (Pay-as-you-go USD): https://everyinfra.com/en/pricing?ref=d1-pm-pdd-b1",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {
