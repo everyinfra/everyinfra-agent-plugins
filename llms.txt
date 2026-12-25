@@ -10,6 +10,7 @@ Canonical documentation:
 - Machine-readable APIs.json / apis.yml: ./apis.json, ./apis.yml
 - dlt / dltHub AI Context Pack (6 featured sources): ./dlt-context/AGENT.md
 - Vercel AI SDK Remote MCP example (`generateText`/`streamText` + Reddit 2027 migration): ./examples/vercel-ai-sdk/README.md
+- Claude Agent SDK Remote MCP example (Python `claude-agent-sdk` + TypeScript `@anthropic-ai/claude-agent-sdk` + Firecrawl v1 410 drop-in): ./examples/claude-agent-sdk/README.md
 - AI discovery contract: ./docs/ai-discovery.md
 - Architecture boundaries: ./docs/architecture.md
 - Installation: ./docs/installation.md
