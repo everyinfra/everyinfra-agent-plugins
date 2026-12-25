@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "EveryInfra — TripAdvisor API Migration (Terra Alternative: Search, Profile, Reviews, Restaurants & Attractions)",
-    "description": "Drop-in TripAdvisor public travel data API built for teams migrating off TripAdvisor Content API (Terra) 3-review limits and $9-$15/1K entity pricing. Flat $1.39/1K requests across all 5 live sync endpoints with paginated review batches.\n\n- Platform Docs: https://everyinfra.com/en/tripadvisor-api?ref=d1-pm-ta-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/tripadvisor.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-ta-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-ta-b1\n- Pricing: Flat $1.39/1K USD across all 5 TripAdvisor endpoints (sync, sandbox-eligible), with per-key USD spend caps and RPM limits (171 platforms / 1,753 APIs).",
+    "description": "Drop-in TripAdvisor public travel data API built for teams migrating off TripAdvisor Content API (Terra) 3-review limits and $9-$15/1K entity pricing. Flat $1.39/1K requests across all 5 live sync endpoints with paginated review batches.\n\n- Platform Docs: https://everyinfra.com/en/tripadvisor-api?ref=d1-pm-ta-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/tripadvisor.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-ta-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-ta-b1\n- Pricing: Flat $1.39/1K USD across all 5 TripAdvisor endpoints (sync, sandbox-eligible), with per-key USD spend caps and RPM limits (176 platforms / 1,785 APIs).",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {
@@ -20,7 +20,7 @@
       "script": {
         "type": "text/javascript",
         "exec": [
-          "// EveryInfra Zero-Signup Sandbox Auto-Key (30 calls or $0.05 USD, 24h, sync endpoints <= $0.006)",
+          "// EveryInfra Zero-Signup Sandbox Auto-Key (instant sandbox trial key, 24h, sync endpoints <= $0.006)",
           "const existingKey = pm.collectionVariables.get('EVERYINFRA_API_KEY') || pm.environment.get('EVERYINFRA_API_KEY');",
           "if (!existingKey) {",
           "  const sandboxUrl = pm.collectionVariables.get('SANDBOX_TOKEN_URL') || 'https://api.everyinfra.com/api/v1/sandbox/token';",

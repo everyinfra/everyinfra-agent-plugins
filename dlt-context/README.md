@@ -1,6 +1,6 @@
 # EveryInfra Context Pack for `dlt` / dltHub
 
-Ready-to-use `AGENT.md`, `SKILL.md`, typed Python `dlt` source factories, runnable DuckDB pipeline examples, and 100% offline mocked tests for loading structured public web data from **EveryInfra** (**171 platforms / 1,753 APIs / 11 categories + 17 AI search tools**) into any `dlt` destination (`duckdb`, `postgres`, `bigquery`, `snowflake`, `filesystem`).
+Ready-to-use `AGENT.md`, `SKILL.md`, typed Python `dlt` source factories, runnable DuckDB pipeline examples, and 100% offline mocked tests for loading structured public web data from **EveryInfra** (**176 platforms / 1,785 APIs / 11 categories + 17 AI search tools**) into any `dlt` destination (`duckdb`, `postgres`, `bigquery`, `snowflake`, `filesystem`).
 
 - **Docs**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-dlthub-ctx-b1)
 - **Agent Auth Guide**: [everyinfra.com/auth.md](https://everyinfra.com/auth.md)
@@ -19,7 +19,7 @@ Ready-to-use `AGENT.md`, `SKILL.md`, typed Python `dlt` source factories, runnab
 | **Amazon** | `amazon_source` | 20 sync endpoints (`search`, `profile`, `reviews`, `bestsellers`, `deals`, ...) | `$0.56–$16.67` | `examples/amazon_pipeline.py` |
 | **Keeta (HK + 5 GCC)** | `keeta_source` | `restaurants` across `hk`, `sa`, `ae`, `qa`, `kw`, `bh` only | `$30.00` | `examples/keeta_pipeline.py` |
 
-Plus `everyinfra_social_source(platform, action, params)` for all remaining 165 platforms (1,753 capabilities total). Pay-as-you-go USD with per-key spend caps and RPM limits.
+Plus `everyinfra_social_source(platform, action, params)` for all remaining 165 platforms (1,785 capabilities total). Pay-as-you-go USD with per-key spend caps and RPM limits.
 
 ## Quick Start
 

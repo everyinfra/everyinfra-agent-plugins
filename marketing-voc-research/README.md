@@ -42,7 +42,7 @@ compare them against their landing page promises, and draft a VoC Campaign Brief
 Requires Python 3.9+ (standard library only, zero `pip install`):
 
 ```bash
-# 1. Preview the exact API calls and brief layout without spending credits
+# 1. Preview the exact API calls and brief layout without spending USD balance
 python3 marketing-voc-research/voc_brief.py \
   --brand "Notion" \
   --domain "notion.so" \
