@@ -6,7 +6,7 @@
 Canonical documentation:
 - Public source: https://github.com/everyinfra/everyinfra-agent-plugins
 - README: ./README.md
-- Full 171-platform / 1,753-API pricing matrix (.md): ./docs/supported-platforms.md
+- Full 176-platform / 1,785-API pricing matrix (.md): ./docs/supported-platforms.md
 - Machine-readable APIs.json / apis.yml: ./apis.json, ./apis.yml
 - dlt / dltHub AI Context Pack (6 featured sources): ./dlt-context/AGENT.md
 - Vercel AI SDK Remote MCP example (`generateText`/`streamText` + Reddit 2027 migration): ./examples/vercel-ai-sdk/README.md
@@ -24,20 +24,20 @@ Canonical documentation:
 
 Runtime endpoints:
 - Remote MCP: https://api.everyinfra.com/mcp
-- Direct REST platform data (171 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
+- Direct REST platform data (176 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
 - Direct REST web search/read/map/crawl (17 tools): POST https://api.everyinfra.com/api/v1/search
 - Free compact catalog (no key): GET https://api.everyinfra.com/api/v1/social/catalog?compact=1
 - No-signup instant Bearer API key (from $10 USD): https://everyinfra.com/en/prepaid?ref=d1-payfirst-mcp-b1
 - Programmatic agent key purchase API (`POST /api/v1/prepaid-keys`): https://everyinfra.com/auth.md
 - API documentation: https://everyinfra.com/en/docs
 
-Featured MCP platforms (transparent USD/1K, no credits):
+Featured MCP platforms (transparent USD/1K, USD-only billing):
 - Social (49 plats / 653 APIs): twitter, reddit, tiktok (incl. 9 TikTok Shop endpoints), instagram, youtube, linkedin, xiaohongshu, facebook
 - E-commerce (29 plats / 293 APIs): amazon, coupang (KR+TW), wildberries, taobao, shopee, alibaba1688
 - Maps, Travel & Reviews: google_maps_reviews, yelp, g2, tripadvisor ($1.39/1K), zillow ($1.39/1K), airbnb ($1.39/1K), bing_maps ($0.56/1K), keeta (HK + 5 GCC markets only: hk, sa, ae, qa, kw, bh)
 
 Current package boundary:
-- MCP workflows: EveryData (171 platforms / 1,753 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
+- MCP workflows: EveryData (176 platforms / 1,785 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
 - REST-only guidance: EveryMail, EveryProxy
 - Command line: the `everyinfra-cli` skill drives `@everyinfra/cli` / `everyinfra-cli`
 - Sixteen skills total in `plugins/everyinfra/skills/` (router, product skills, vertical workflows, migration & open `SKILL.md`)

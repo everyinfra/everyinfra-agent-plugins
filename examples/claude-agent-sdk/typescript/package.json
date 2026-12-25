@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "EveryInfra Remote MCP Server (171 platforms, 1,753 APIs + 17 search tools) with @anthropic-ai/claude-agent-sdk",
+  "description": "EveryInfra Remote MCP Server (176 platforms, 1,785 APIs + 17 search tools) with @anthropic-ai/claude-agent-sdk",
   "scripts": {
     "start": "node claude-agent-everyinfra.mjs",
     "test": "node --test test/claude-agent-sdk.test.mjs"

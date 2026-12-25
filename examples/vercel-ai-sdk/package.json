@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Runnable Vercel AI SDK (generateText / streamText + experimental_createMCPClient) example for EveryInfra Hosted Remote MCP: 171 platforms, 1,753 structured APIs, 17 search tools & Reddit 2027 migration.",
+  "description": "Runnable Vercel AI SDK (generateText / streamText + experimental_createMCPClient) example for EveryInfra Hosted Remote MCP: 176 platforms, 1,785 structured APIs, 17 search tools & Reddit 2027 migration.",
   "scripts": {
     "start": "node quickstart.mjs",
     "stream:reddit": "node stream-reddit-migration.mjs",
