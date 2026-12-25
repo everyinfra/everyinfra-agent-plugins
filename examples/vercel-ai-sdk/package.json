@@ -1,0 +1,16 @@
+{
+  "name": "@everyinfra/example-vercel-ai-sdk-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable Vercel AI SDK (generateText / streamText + experimental_createMCPClient) example for EveryInfra Hosted Remote MCP: 171 platforms, 1,753 structured APIs, 17 search tools & Reddit 2027 migration.",
+  "scripts": {
+    "start": "node quickstart.mjs",
+    "stream:reddit": "node stream-reddit-migration.mjs",
+    "test": "node --test test/vercel-mcp.test.mjs"
+  },
+  "dependencies": {
+    "ai": "^5.0.0",
+    "@ai-sdk/openai": "^2.0.0"
+  }
+}
