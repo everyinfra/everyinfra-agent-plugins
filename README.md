@@ -121,6 +121,7 @@ Each card opens our listing on that directory.
 | **Search, SEO, Business, Jobs & Finance** (`42` platforms, `310` APIs) | `ai_answers` · `perplexity` · `google_shopping` · `similarweb` · `indeed` · `glassdoor` · `yahoo_finance` · `polymarket` · `fda` | 310 | `$0.56` | Plus **17 standalone web search / read / map / crawl tools** (`$0.69/1K` flat) |
 
 > Browse all **176 platforms and 1,818 live APIs** with exact USD/1K pricing in Markdown: **[`docs/supported-platforms.md`](./docs/supported-platforms.md)** (or query live without a key at `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`).
+- **Perplexity Plugins (Remote MCP + GitHub `plugin.json`)**: [`docs/perplexity-setup.md`](docs/perplexity-setup.md)
 
 ## Quick start
 
