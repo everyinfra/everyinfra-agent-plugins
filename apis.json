@@ -1,7 +1,7 @@
 {
   "aid": "everyinfra-com",
   "name": "EveryInfra",
-  "description": "Unified public web data, search, and AI infrastructure for developers and AI agents: 176 platforms (1,818 structured REST APIs across 11 categories), 9 per-platform video transcript APIs, 17 web read/map/crawl/search tools, and a Remote MCP server under one API key with pay-as-you-go USD pricing from $0.56/1K.",
+  "description": "Unified public web data, search, and AI infrastructure for developers and AI agents: 176 platforms (1,820 structured REST APIs across 11 categories), 9 per-platform video transcript APIs, 17 web read/map/crawl/search tools, and a Remote MCP server under one API key with pay-as-you-go USD pricing from $0.56/1K.",
   "type": "Index",
   "url": "https://everyinfra.com/apis.json",
   "specificationVersion": "0.19",
@@ -20,8 +20,8 @@
   "apis": [
     {
       "aid": "everyinfra-com:unified-data-api",
-      "name": "EveryInfra Unified Web Data & Search API (176 Platforms / 1,818 APIs)",
-      "description": "Single REST gateway covering 176 public web platforms (1,818 structured endpoints), 9 per-platform video transcripts, and 17 search/read/map/crawl tools. Pay-as-you-go USD from $0.56/1K with per-key spend caps and RPM limits.",
+      "name": "EveryInfra Unified Web Data & Search API (176 Platforms / 1,820 APIs)",
+      "description": "Single REST gateway covering 176 public web platforms (1,820 structured endpoints), 9 per-platform video transcripts, and 17 search/read/map/crawl tools. Pay-as-you-go USD from $0.56/1K with per-key spend caps and RPM limits.",
       "humanURL": "https://everyinfra.com/en/docs?ref=d1-apisio-1225",
       "baseURL": "https://api.everyinfra.com",
       "tags": [
@@ -229,7 +229,7 @@
     {
       "aid": "everyinfra-com:mcp-server",
       "name": "EveryInfra Remote MCP Server (Streamable HTTP & OAuth 2.1)",
-      "description": "Production Remote MCP server exposing 10 unified tools (~3.5K est. tokens) covering all 176 platforms (1,818 APIs) and 17 web search tools, listed in the Official MCP Registry (com.everyinfra/everyinfra).",
+      "description": "Production Remote MCP server exposing 10 unified tools (~3.5K est. tokens) covering all 176 platforms (1,820 APIs) and 17 web search tools, listed in the Official MCP Registry (com.everyinfra/everyinfra).",
       "humanURL": "https://everyinfra.com/en/mcp-server?ref=d1-apisio-1225",
       "baseURL": "https://api.everyinfra.com/mcp",
       "tags": [
