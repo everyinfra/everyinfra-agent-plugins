@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/d1-everyinfra-agent-plugins-banner-1280x640-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/d1-everyinfra-agent-plugins-banner-1280x640-light.png">
-    <img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (176 platforms, 1,818 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/d1-everyinfra-agent-plugins-banner-1280x640-light.png" width="100%">
+    <img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (176 platforms, 1,820 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/d1-everyinfra-agent-plugins-banner-1280x640-light.png" width="100%">
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,818 data APIs across 176 platforms." src="assets/hero-light.svg" width="100%">
+    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,820 data APIs across 176 platforms." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -22,7 +22,7 @@
   <a href="#codex"><img src="https://img.shields.io/badge/Codex-one_command-2F363D?style=for-the-badge" alt="Codex: one command"></a>
   <a href="https://glama.ai/mcp/servers/everyinfra/everyinfra-agent-plugins/schema"><img src="https://img.shields.io/badge/Glama_TDQS-A_(4.4%2F5.0)-16A34A?style=for-the-badge" alt="Glama TDQS A 4.4/5.0"></a>
   <a href="https://sealkeeper.run/agents/everyinfra.com/api-everyinfra-com"><img src="https://img.shields.io/badge/SealKeeper-SEAL_Silver-475569?style=for-the-badge" alt="SealKeeper SEAL Silver Active"></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Context_Footprint-~500_tok_SKILL_%C2%B7_10_MCP_tools-0F766E?style=for-the-badge" alt="Measured Context Footprint: ~500 tokens router SKILL.md, 10 unified MCP tools (~3.5K tokens) covering 1,818 APIs"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Context_Footprint-~500_tok_SKILL_%C2%B7_10_MCP_tools-0F766E?style=for-the-badge" alt="Measured Context Footprint: ~500 tokens router SKILL.md, 10 unified MCP tools (~3.5K tokens) covering 1,820 APIs"></a>
   <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
   <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/Official_Firefox_Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Official Firefox Add-on"></a>
   <a href="https://gitmcp.io/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/GitMCP-Agent_Docs-111827?style=for-the-badge" alt="Connect EveryInfra docs via GitMCP"></a>
@@ -36,9 +36,9 @@
 
 <p align="center"><b>English</b> · <a href="i18n/README.zh-CN.md">简体中文</a> · <a href="i18n/README.es.md">Español</a></p>
 
-# EveryInfra MCP Server — Social Media Scraping, E-Commerce & Web Data (176 Platforms / 1,818 APIs)
+# EveryInfra MCP Server — Social Media Scraping, E-Commerce & Web Data (176 Platforms / 1,820 APIs)
 
-One API key and one hosted **Remote MCP Server** (`https://api.everyinfra.com/mcp`) for public web data scraping across **176 platforms and 1,818 structured APIs (11 categories)** — covering social media (X/Twitter, Reddit, TikTok & TikTok Shop, Instagram, YouTube, LinkedIn, Xiaohongshu), e-commerce (Amazon, Coupang KR+TW, Wildberries, Taobao, Shopee, 1688), local maps & travel (Google Maps Reviews, TripAdvisor, Yelp, G2, Zillow, Airbnb, Bing Maps, Keeta HK+GCC), 9 per-platform video transcripts (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR), and 17 web search/read/map/crawl tools. **Transparent pay-as-you-go USD from `$0.56/1K`** (zero monthly fees, zero opaque tiered billing, per-key USD spend caps & RPM limits). **Low context cost:** router `SKILL.md` is `2.4 KB` (`~484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of dumping 1,818 endpoint schemas into your agent context.
+One API key and one hosted **Remote MCP Server** (`https://api.everyinfra.com/mcp`) for public web data scraping across **176 platforms and 1,820 structured APIs (11 categories)** — covering social media (X/Twitter, Reddit, TikTok & TikTok Shop, Instagram, YouTube, LinkedIn, Xiaohongshu), e-commerce (Amazon, Coupang KR+TW, Wildberries, Taobao, Shopee, 1688), local maps & travel (Google Maps Reviews, TripAdvisor, Yelp, G2, Zillow, Airbnb, Bing Maps, Keeta HK+GCC), 9 per-platform video transcripts (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR), and 17 web search/read/map/crawl tools. **Transparent pay-as-you-go USD from `$0.56/1K`** (zero monthly fees, zero opaque tiered billing, per-key USD spend caps & RPM limits). **Low context cost:** router `SKILL.md` is `2.4 KB` (`~484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of dumping 1,820 endpoint schemas into your agent context.
 
 > **Instant No-Signup Bearer API Key (from `$10 USD`)**: Skip account sign-up and get a live `ei_` key right after payment at **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-payfirst-plg-b1)** — or let your AI agent create an order via `POST https://api.everyinfra.com/api/v1/prepaid-keys` following **[everyinfra.com/auth.md](https://everyinfra.com/auth.md)**.
 >
@@ -47,7 +47,7 @@ One API key and one hosted **Remote MCP Server** (`https://api.everyinfra.com/mc
 > - Web search, read, map & crawl (17 tools): `POST https://api.everyinfra.com/api/v1/search`
 > - Free compact catalog (no key): [https://api.everyinfra.com/api/v1/social/catalog?compact=1](https://api.everyinfra.com/api/v1/social/catalog?compact=1) · Agent API key guide: [https://everyinfra.com/auth.md](https://everyinfra.com/auth.md)
 
-> **New · Deterministic Structured JSON for Claude 5.6 / Opus 5.6 (Zero LLM JSON-Parsing Retries)**: Don't burn output tokens asking an LLM to parse raw HTML into JSON or pay for failed JSON generations — EveryInfra returns **deterministic, schema-normalized JSON straight from the API** across all 176 platforms (1,818 APIs), while router `SKILL.md` (`~500` est. tokens) + `10` unified MCP tools (`~3.5K` est. tokens) cuts tool-definition overhead by **~90%+** ([Instant $10 Key](https://everyinfra.com/en/prepaid?ref=d1-payfirst-json-b1) · [Console](https://everyinfra.com/app?utm_source=github&utm_medium=readme&utm_campaign=d1-opus56-ctx&arm=b1&ui_locales=en) · [Docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=d1-opus56-ctx&arm=b1)).
+> **New · Deterministic Structured JSON for Claude 5.6 / Opus 5.6 (Zero LLM JSON-Parsing Retries)**: Don't burn output tokens asking an LLM to parse raw HTML into JSON or pay for failed JSON generations — EveryInfra returns **deterministic, schema-normalized JSON straight from the API** across all 176 platforms (1,820 APIs), while router `SKILL.md` (`~500` est. tokens) + `10` unified MCP tools (`~3.5K` est. tokens) cuts tool-definition overhead by **~90%+** ([Instant $10 Key](https://everyinfra.com/en/prepaid?ref=d1-payfirst-json-b1) · [Console](https://everyinfra.com/app?utm_source=github&utm_medium=readme&utm_campaign=d1-opus56-ctx&arm=b1&ui_locales=en) · [Docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=d1-opus56-ctx&arm=b1)).
 > **New · [`firecrawl-v1-migration`](./plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md) Skill & [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli)**: Drop-in `$0.69/1K` replacement for Firecrawl v1 HTTP 410 (`/v1/scrape` -> `read`, `/v1/map` -> `map`, `/v1/crawl` -> `crawl`) via CLI, Remote MCP, n8n Template #16, and `langchain-everyinfra` `EveryInfraWebLoader` ([Get API Key](https://everyinfra.com/app?ref=d1-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-fc410-b1)).
 > **New · [`marketing-voc-research`](./marketing-voc-research/) Agent Skill**: Turn any competitor brand into a cited **`VoC Campaign Brief`** from live **Trustpilot + G2 + App Store + Reddit + TikTok** reviews + landing-page diff ([Get API Key](https://everyinfra.com/app?ref=d1-mktvoc-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-mktvoc-b1)).
 
@@ -106,7 +106,7 @@ Each card opens our listing on that directory.
   </picture>
 </p>
 
-<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 176 platforms and 1,818 APIs →</b></a></p>
+<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 176 platforms and 1,820 APIs →</b></a></p>
 
 ### Featured High-Demand Platforms & Transparent USD Pricing
 
@@ -120,7 +120,7 @@ Each card opens our listing on that directory.
 | **Travel & Real Estate** (`4` travel + `15` knowledge) | `tripadvisor` (5) · `airbnb` (5) · `booking` · `expedia` · `zillow` (5) · `realtor` | 172 | `$0.56` | Flat `$1.39/1K` across TripAdvisor (full paginated reviews), Airbnb & Zillow |
 | **Search, SEO, Business, Jobs & Finance** (`42` platforms, `310` APIs) | `ai_answers` · `perplexity` · `google_shopping` · `similarweb` · `indeed` · `glassdoor` · `yahoo_finance` · `polymarket` · `fda` | 310 | `$0.56` | Plus **17 standalone web search / read / map / crawl tools** (`$0.69/1K` flat) |
 
-> Browse all **176 platforms and 1,818 live APIs** with exact USD/1K pricing in Markdown: **[`docs/supported-platforms.md`](./docs/supported-platforms.md)** (or query live without a key at `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`).
+> Browse all **176 platforms and 1,820 live APIs** with exact USD/1K pricing in Markdown: **[`docs/supported-platforms.md`](./docs/supported-platforms.md)** (or query live without a key at `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`).
 - **Perplexity Plugins (Remote MCP + GitHub `plugin.json`)**: [`docs/perplexity-setup.md`](docs/perplexity-setup.md)
 
 ## Quick start
@@ -204,7 +204,7 @@ Plugin install for <img src="assets/icons/codex.svg" width="16" height="16" alt=
 
 Listed on [<img src="assets/icons/glama.svg" width="16" height="16" alt=""> Glama](https://glama.ai/mcp/connectors/com.everyinfra/everyinfra) · [<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor Directory](https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data) · [<img src="assets/icons/modelscope.svg" width="16" height="16" alt=""> ModelScope MCP](https://www.modelscope.cn/mcp/servers/xiaoyuaimaomao/EveryInfra) · [<img src="assets/icons/clawhub.svg" width="16" height="16" alt=""> ClawHub](https://clawhub.ai/skills/everyinfra) · [<img src="assets/icons/lobehub.svg" width="16" height="16" alt=""> LobeHub](https://lobehub.com/mcp/everyinfra) · [<img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder marketplace](https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da) · [<img src="assets/icons/rapidapi.svg" width="16" height="16" alt=""> RapidAPI](https://rapidapi.com/xiaoxihexiaoyu/api/xiaohongshu-rednote-scraper-api) · [integrations.sh](https://integrations.sh/everyinfra.com) · [n8n Verified](https://n8n.io/integrations/everyinfra/) · [Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra) · [Postman Public API Network](https://www.postman.com/xiaoxihexiaoyu-189308/everyinfra-public-api/overview) · [skills.sh](https://skills.sh/everyinfra/everyinfra-cli/everyinfra-cli) · the official <img src="assets/icons/mcp.svg" width="16" height="16" alt=""> MCP Registry (`com.everyinfra/everyinfra` & `io.github.xiaoxihexiaoyu/everyinfra`).
 
-<sub>Numbers come from the live catalog on 2026-12-25 (`176` platforms / `1,818` capabilities (incl. `coupang`, `wildberries`, `keeta`, `baidu_maps`)). The live catalog and MCP tool schemas are authoritative.</sub>
+<sub>Numbers come from the live catalog on 2026-12-25 (`176` platforms / `1,820` capabilities (incl. `coupang`, `wildberries`, `keeta`, `baidu_maps`)). The live catalog and MCP tool schemas are authoritative.</sub>
 
 ---
 
@@ -313,7 +313,7 @@ flowchart LR
 
 | Layer | Repository state | What is not implied |
 | --- | --- | --- |
-| Remote MCP | Production advertises 10 unified tools at `https://api.everyinfra.com/mcp` (`~3.5K` est. tokens): capability list, data call (176 platforms / 1,818 APIs incl. platform-native video transcripts) and job status, AI chat, web search, plus account, requests, top-up link, and ticket tools. | Discovery is not proof that an account is authenticated or has the balance or top-up a call requires. |
+| Remote MCP | Production advertises 10 unified tools at `https://api.everyinfra.com/mcp` (`~3.5K` est. tokens): capability list, data call (176 platforms / 1,820 APIs incl. platform-native video transcripts) and job status, AI chat, web search, plus account, requests, top-up link, and ticket tools. | Discovery is not proof that an account is authenticated or has the balance or top-up a call requires. |
 | Plugin package | Portable and host-specific manifests, skills, MCP metadata, and assets are present. | Presence is not a clean-host installation test. |
 | Repository validator | Cross-host JSON, path, skill, MCP, and credential-safety checks are available. | Repository validation is not marketplace approval. |
 | Self-hosted catalogs | Six marketplace manifests (<img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy) and a <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code root manifest are present in this repository. | A catalog file is not an official listing. |

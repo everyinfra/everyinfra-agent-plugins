@@ -2,7 +2,7 @@
  * EveryInfra Hosted Remote MCP helper for Vercel AI SDK (`generateText` / `streamText`).
  *
  * Connects to https://api.everyinfra.com/mcp (Streamable HTTP, 10 unified tools, ~3.5K est. tokens)
- * covering 176 public web data platforms (1,818 structured APIs across 11 categories)
+ * covering 176 public web data platforms (1,820 structured APIs across 11 categories)
  * plus 17 standalone AI web search / read / map / crawl tools.
  *
  * Docs: https://everyinfra.com/en/docs?ref=d1-vercel-mcp-b1

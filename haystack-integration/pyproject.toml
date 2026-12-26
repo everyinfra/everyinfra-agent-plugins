@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "everyinfra-haystack"
-version = "0.1.1"
-description = "Official Haystack 2.0 integration for EveryInfra: structured data ingestion across 156 platforms (1,595 APIs), EveryInfraWebCrawler (Firecrawl v1 HTTP 410 drop-in read/map/crawl at $0.69/1K), 17 web search tools, and per-platform video transcript fetchers behind one API key."
+version = "0.1.3"
+description = "Official Haystack 2.0 integration for EveryInfra: structured data ingestion across 176 platforms (1,820 Data & SEO/GEO APIs), EveryInfraWebCrawler (Firecrawl v1 HTTP 410 drop-in read/map/crawl at $0.69/1K), 17 web search tools, and per-platform video transcript fetchers behind one API key."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
