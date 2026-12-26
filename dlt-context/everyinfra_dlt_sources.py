@@ -1,7 +1,7 @@
 """EveryInfra dlt (data load tool) REST sources for AI-assisted data pipelines.
 
 Covers 6 high-demand e-commerce & local-commerce platforms plus a generic social source
-for all 176 platforms (1,785 structured APIs, 11 categories) and 17 AI search tools
+for all 176 platforms (1,818 structured APIs, 11 categories) and 17 AI search tools
 under one Bearer API key (`POST https://api.everyinfra.com/api/v1/social`).
 
 Supported specialized source factories:
@@ -505,7 +505,7 @@ def everyinfra_social_source(
     api_key: Optional[str] = None,
     client: Optional[EveryInfraClient] = None,
 ) -> Any:
-    """Generic dlt source for any of the 176 EveryInfra platforms (1,785 structured APIs)."""
+    """Generic dlt source for any of the 176 EveryInfra platforms (1,818 structured APIs)."""
     cli = client or EveryInfraClient(api_key=api_key)
     rname = resource_name or f"{platform}_{action}"
 

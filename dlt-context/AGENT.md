@@ -4,7 +4,7 @@ Use this context when a user asks a coding agent (Claude Code, Cursor, Codex, Co
 
 ## Surface Summary (Verified Live Catalog)
 
-- **Gateway**: `POST https://api.everyinfra.com/api/v1/social` (176 public web platforms, 1,785 structured APIs across 11 categories) + `POST https://api.everyinfra.com/api/v1/search` (17 AI web search / read / map / crawl tools).
+- **Gateway**: `POST https://api.everyinfra.com/api/v1/social` (176 public web platforms, 1,818 structured APIs across 11 categories) + `POST https://api.everyinfra.com/api/v1/search` (17 AI web search / read / map / crawl tools).
 - **No-key discovery**: `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` returns all 176 platform slugs, action names, required/optional parameters, and live USD pricing.
 - **Auth**: `Authorization: Bearer $EVERYINFRA_API_KEY` (stored in `.dlt/secrets.toml` under `[sources.everyinfra]` or env `EVERYINFRA_API_KEY`; never hardcode keys).
 - **Onboarding**: Read `https://everyinfra.com/auth.md` or create a key at `https://everyinfra.com/app?ref=d1-dlthub-ctx-b1&ui_locales=en` (instant prepaid key: `https://everyinfra.com/en/prepaid?ref=d1-dlthub-ctx-b1`).

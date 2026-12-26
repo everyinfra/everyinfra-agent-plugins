@@ -1,6 +1,6 @@
 ---
 name: everyinfra-dlt-pipelines
-description: "Use when building dlt (data load tool) Python ingestion pipelines for public e-commerce, social, or local-commerce APIs (Wildberries, Coupang, TikTok Shop, Xiaohongshu, Amazon, Keeta HK+GCC, or any of 176 EveryInfra platforms / 1,785 APIs) into DuckDB, Postgres, BigQuery, or Snowflake."
+description: "Use when building dlt (data load tool) Python ingestion pipelines for public e-commerce, social, or local-commerce APIs (Wildberries, Coupang, TikTok Shop, Xiaohongshu, Amazon, Keeta HK+GCC, or any of 176 EveryInfra platforms / 1,818 APIs) into DuckDB, Postgres, BigQuery, or Snowflake."
 ---
 
 # EveryInfra dlt Pipeline Skill

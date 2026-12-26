@@ -1,9 +1,9 @@
 # EveryInfra + Claude Agent SDK (Python & TypeScript)
 
-Connect Anthropic's **Claude Agent SDK** (`claude-agent-sdk` for Python and `@anthropic-ai/claude-agent-sdk` for TypeScript) directly to **EveryInfra's hosted Remote MCP Server** (`https://api.everyinfra.com/mcp`) for deterministic structured JSON across **176 platforms (1,785 APIs)** and **17 web search / read / map / crawl tools** — with zero local Chrome, zero personal cookies, and transparent pay-as-you-go USD pricing.
+Connect Anthropic's **Claude Agent SDK** (`claude-agent-sdk` for Python and `@anthropic-ai/claude-agent-sdk` for TypeScript) directly to **EveryInfra's hosted Remote MCP Server** (`https://api.everyinfra.com/mcp`) for deterministic structured JSON across **176 platforms (1,818 APIs)** and **17 web search / read / map / crawl tools** — with zero local Chrome, zero personal cookies, and transparent pay-as-you-go USD pricing.
 
 > **Why EveryInfra with Claude Agent SDK?**
-> - **10 unified MCP tools (`~3.5K` est. tokens)** instead of bloating context with 1,785 tool schemas.
+> - **10 unified MCP tools (`~3.5K` est. tokens)** instead of bloating context with 1,818 tool schemas.
 > - **Drop-in Firecrawl v1 HTTP 410 alternative** (`read`, `map`, `crawl`, `web` from `$0.69/1K` USD) plus **176 live social, e-commerce, maps, and 9-platform video transcript APIs** from `$0.56/1K` USD.
 > - **Instant no-signup Bearer API key (from `$10 USD`)**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-claude-sdk-b1) · Autonomous agent key flow (`POST /api/v1/prepaid-keys`): [everyinfra.com/auth.md](https://everyinfra.com/auth.md) · Free compact catalog: [api.everyinfra.com/api/v1/social/catalog?compact=1](https://api.everyinfra.com/api/v1/social/catalog?compact=1).
 
@@ -76,7 +76,7 @@ node --test typescript/test/claude-agent-sdk.test.mjs
 |---|---|---|
 | **Streamable HTTP (API Key)** | `https://api.everyinfra.com/mcp` | `Authorization: Bearer <EVERYINFRA_API_KEY>` |
 | **Hosted OAuth 2.1 (CIMD)** | `https://api.everyinfra.com/mcp/all` | OAuth 2.1 (`auth.everyinfra.com`) or Bearer key |
-| **Free Compact Catalog** | `https://api.everyinfra.com/api/v1/social/catalog?compact=1` | No key required (`176` platforms / `1,785` APIs) |
+| **Free Compact Catalog** | `https://api.everyinfra.com/api/v1/social/catalog?compact=1` | No key required (`176` platforms / `1,818` APIs) |
 
 - **Console & API Keys**: [everyinfra.com/app](https://everyinfra.com/app?ref=d1-claude-sdk-b1)
 - **Full Documentation**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-claude-sdk-b1)

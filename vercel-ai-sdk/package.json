@@ -1,7 +1,7 @@
 {
   "name": "@everyinfra/ai-sdk",
   "version": "0.1.0",
-  "description": "Official Vercel AI SDK tools for EveryInfra: 176 structured public-data platforms (1,785 APIs), 17 live web search & Markdown crawl tools ($0.69/1K), and 9 per-platform video transcript endpoints behind one API key.",
+  "description": "Official Vercel AI SDK tools for EveryInfra: 176 structured public-data platforms (1,818 APIs), 17 live web search & Markdown crawl tools ($0.69/1K), and 9 per-platform video transcript endpoints behind one API key.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",

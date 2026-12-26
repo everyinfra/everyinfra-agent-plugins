@@ -1,6 +1,7 @@
 {
   "name": "@everyinfra/openclaw-plugin",
   "version": "0.1.0",
+  "private": true,
   "description": "Official OpenClaw plugin for EveryInfra — 156 platforms (1,595 structured data APIs), 17 live web search tools, X search, and 9-platform video transcripts.",
   "type": "module",
   "main": "./index.mjs",

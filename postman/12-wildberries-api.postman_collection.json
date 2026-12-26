@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "EveryInfra — Wildberries API (Product Detail, Reviews, Questions & Seller Info)",
-    "description": "Structured Wildberries marketplace public data API — SKU pricing/specs, customer reviews, buyer Q&A, and seller legal info without seller portal tokens or ЭДО onboarding.\n\n- Platform Docs: https://everyinfra.com/en/wildberries-api?ref=d1-pm-wb-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/wildberries.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-wb-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-wb-b1\n- Pricing: Pay-as-you-go USD from $0.83/1K (`product_detail`) to $4.83/1K (`reviews`/`questions`), with per-key USD spend caps and RPM limits (176 platforms / 1,785 APIs).",
+    "description": "Structured Wildberries marketplace public data API — SKU pricing/specs, customer reviews, buyer Q&A, and seller legal info without seller portal tokens or ЭДО onboarding.\n\n- Platform Docs: https://everyinfra.com/en/wildberries-api?ref=d1-pm-wb-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/wildberries.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-wb-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-wb-b1\n- Pricing: Pay-as-you-go USD from $0.83/1K (`product_detail`) to $4.83/1K (`reviews`/`questions`), with per-key USD spend caps and RPM limits (176 platforms / 1,818 APIs).",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {

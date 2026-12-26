@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "EveryInfra — TripAdvisor API Migration (Terra Alternative: Search, Profile, Reviews, Restaurants & Attractions)",
-    "description": "Drop-in TripAdvisor public travel data API built for teams migrating off TripAdvisor Content API (Terra) 3-review limits and $9-$15/1K entity pricing. Flat $1.39/1K requests across all 5 live sync endpoints with paginated review batches.\n\n- Platform Docs: https://everyinfra.com/en/tripadvisor-api?ref=d1-pm-ta-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/tripadvisor.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-ta-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-ta-b1\n- Pricing: Flat $1.39/1K USD across all 5 TripAdvisor endpoints (sync, sandbox-eligible), with per-key USD spend caps and RPM limits (176 platforms / 1,785 APIs).",
+    "description": "Drop-in TripAdvisor public travel data API built for teams migrating off TripAdvisor Content API (Terra) 3-review limits and $9-$15/1K entity pricing. Flat $1.39/1K requests across all 5 live sync endpoints with paginated review batches.\n\n- Platform Docs: https://everyinfra.com/en/tripadvisor-api?ref=d1-pm-ta-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/tripadvisor.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-ta-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-ta-b1\n- Pricing: Flat $1.39/1K USD across all 5 TripAdvisor endpoints (sync, sandbox-eligible), with per-key USD spend caps and RPM limits (176 platforms / 1,818 APIs).",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {
