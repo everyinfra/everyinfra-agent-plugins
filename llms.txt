@@ -15,6 +15,7 @@ Canonical documentation:
 - Architecture boundaries: ./docs/architecture.md
 - Installation: ./docs/installation.md
 - MCP install steps for agents: ./llms-install.md
+- Perplexity Plugins & Remote MCP setup: ./docs/perplexity-setup.md
 - Troubleshooting: ./docs/troubleshooting.md
 - Permissions and billing: ./docs/permissions.md
 - AI API: https://everyinfra.com/en/market/ai
