@@ -1,6 +1,7 @@
 {
   "name": "@everyinfra/openai-tools",
   "version": "0.1.0",
+  "private": true,
   "description": "Zero-dependency OpenAI Responses API, Chat Completions, and OpenAI Agents JS/TS SDK toolkit for EveryInfra (156 platforms / 1,595 APIs, 17 live search tools, TwitterAPI.io 410 X drop-in, 9-platform video transcripts).",
   "type": "module",
   "main": "./src/index.ts",

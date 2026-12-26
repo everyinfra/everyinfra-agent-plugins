@@ -1,6 +1,6 @@
 # Vercel AI SDK + EveryInfra Hosted Remote MCP Example
 
-Connect **Vercel AI SDK** (`generateText` / `streamText` + `experimental_createMCPClient`) directly to **EveryInfra Hosted Remote MCP** (`https://api.everyinfra.com/mcp`) for structured public web data across **176 platforms (1,785 APIs, 11 categories)** and **17 standalone web search / read / map / crawl tools** under one Bearer API key.
+Connect **Vercel AI SDK** (`generateText` / `streamText` + `experimental_createMCPClient`) directly to **EveryInfra Hosted Remote MCP** (`https://api.everyinfra.com/mcp`) for structured public web data across **176 platforms (1,818 APIs, 11 categories)** and **17 standalone web search / read / map / crawl tools** under one Bearer API key.
 
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://api.everyinfra.com/mcp` (`10` unified tools, `~3.5K` est. tokens; Official MCP Registry `com.everyinfra/everyinfra@1.2.8`)
 - **Free Live Compact Catalog (No Key)**: `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`
@@ -26,7 +26,7 @@ try {
 
 | Dimension | EveryInfra Hosted Remote MCP | Narrow Single-Vertical / Tiered-Bundle Tools |
 |---|---|---|
-| **Platform & API Coverage** | **176 platforms / 1,785 structured APIs** across 11 categories + **17 web search/read/map/crawl tools** | Typically `<100` platforms; misses cross-border marketplaces (`coupang`, `wildberries`, `taobao`, `xiaohongshu`, `keeta` HK+GCC) |
+| **Platform & API Coverage** | **176 platforms / 1,818 structured APIs** across 11 categories + **17 web search/read/map/crawl tools** | Typically `<100` platforms; misses cross-border marketplaces (`coupang`, `wildberries`, `taobao`, `xiaohongshu`, `keeta` HK+GCC) |
 | **Pricing Model** | **Transparent pay-as-you-go USD from `$0.56/1K`** (zero monthly fees, per-key USD spend caps & RPM limits) | Opaque tiered pricing multipliers or fixed monthly subscriptions |
 | **Context Footprint** | **`10` unified MCP tools (~`3.5K` est. tokens)** + free live schema discovery | Heavy per-endpoint tool schemas or stale bundled snapshots |
 | **Video Transcripts** | **9 per-platform native caption endpoints (`$0.56/1K`)** + long-video ASR (`$2.50/1K min`) | Missing or requires separate transcription vendor |

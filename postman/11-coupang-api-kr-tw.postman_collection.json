@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "EveryInfra — Coupang API (KR + TW Products, Search, Ranking & Best Sellers)",
-    "description": "Structured Coupang Korea (KR) and Taiwan (TW) e-commerce data API — product detail, keyword search, category products, best sellers, and live rankings without Coupang Partners approval.\n\n- Platform Docs: https://everyinfra.com/en/coupang-api?ref=d1-pm-coupang-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/coupang.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-coupang-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-coupang-b1\n- Pricing: Pay-as-you-go USD from $2.44/1K (`product_detail`) to $29.76/1K (`ranking`), with per-key USD spend caps and RPM limits (176 platforms / 1,785 APIs).",
+    "description": "Structured Coupang Korea (KR) and Taiwan (TW) e-commerce data API — product detail, keyword search, category products, best sellers, and live rankings without Coupang Partners approval.\n\n- Platform Docs: https://everyinfra.com/en/coupang-api?ref=d1-pm-coupang-b1\n- OpenAPI Spec: https://api.everyinfra.com/openapi/coupang.json\n- Get API Key: https://everyinfra.com/app?ref=d1-pm-coupang-b1&ui_locales=en\n- Instant $10 Key: https://everyinfra.com/en/prepaid?ref=d1-pm-coupang-b1\n- Pricing: Pay-as-you-go USD from $2.44/1K (`product_detail`) to $29.76/1K (`ranking`), with per-key USD spend caps and RPM limits (176 platforms / 1,818 APIs).",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {
