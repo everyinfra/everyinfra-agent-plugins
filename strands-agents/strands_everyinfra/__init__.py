@@ -11,4 +11,4 @@ __all__ = [
     "TRANSCRIPT_ACTIONS",
     "create_everyinfra_strands_tools",
 ]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

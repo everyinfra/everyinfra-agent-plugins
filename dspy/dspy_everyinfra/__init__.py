@@ -13,4 +13,4 @@ __all__ = [
     "TRANSCRIPT_ACTIONS",
     "create_everyinfra_dspy_tools",
 ]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

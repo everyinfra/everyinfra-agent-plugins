@@ -18,8 +18,8 @@ parameters:
       en_US: Xiaohongshu Scenario
       zh_Hans: 小红书场景
     human_description:
-      en_US: "Choose one of 6 high-demand Xiaohongshu sync workflows (full docs: https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)."
-      zh_Hans: "选择小红书 6 大高频同步场景（文档与定价：https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1）。"
+      en_US: "Choose one of 6 high-demand Xiaohongshu sync workflows (full docs: https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-api-1227)."
+      zh_Hans: "选择小红书 6 大高频同步场景（文档与定价：https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-api-1227）。"
     llm_description: "Action: search, comments_batch, pgy_content_square, product_search, search_users, or reviews."
     form: llm
     options:

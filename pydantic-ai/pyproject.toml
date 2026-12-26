@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pydantic-ai-everyinfra"
-version = "0.1.0"
-description = "Official PydanticAI tools for EveryInfra: 139 structured public-data platforms (1,595 APIs), 17 live web search & Markdown crawl tools ($0.69/1K), and 9 per-platform video transcript endpoints behind one API key."
+version = "0.1.1"
+description = "Official PydanticAI async tools for EveryInfra: 176 platforms (1,820 Data & SEO/GEO APIs), Firecrawl v1 410 drop-in web reader, 9 platform-native video transcripts, and 17 AI search tools. Failed synchronous calls are not charged."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"

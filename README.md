@@ -173,7 +173,7 @@ Pull TripAdvisor paginated reviews for a Lisbon hotel ($1.39/1K) or Coupang KR+T
 Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via comments_batch, and screen Pugongying creators via pgy_content_square.
 ```
 
-> **Featured — Xiaohongshu (RedNote) 23 Sync APIs** (21 endpoints at `$5.56/1K`, Pugongying `pgy_content_square` at `$16.00/1K`, `transcript` at `$16.67/1K`, no cookies/browser): Note search, `comments_batch` export, Pugongying creator screening, brand sentiment, product selection & reviews → [Xiaohongshu API Docs](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)
+> **Featured — Xiaohongshu (RedNote) 23 Sync APIs** (21 endpoints at `$5.56/1K`, Pugongying `pgy_content_square` at `$16.00/1K`, `transcript` at `$16.67/1K`, no cookies/browser): Note search, `comments_batch` export, Pugongying creator screening, brand sentiment, product selection & reviews → [Get API Key](https://everyinfra.com/app?ref=d1-xhs-app-1227) · [Instant Prepaid Key](https://everyinfra.com/en/prepaid?ref=d1-xhs-prepaid-1227) · [23 XHS APIs](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-api-1227) · [Pricing](https://everyinfra.com/en/pricing?ref=d1-xhs-price-1227) · [Remote MCP](https://everyinfra.com/en/mcp-server?ref=d1-xhs-mcp-1227)
 
 ## MCP, plugin or REST?
 
@@ -182,7 +182,7 @@ Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via
 | Live tools in an agent | Remote MCP | `https://api.everyinfra.com/mcp`, 10 live tools (`Glama TDQS A · 4.4/5.0`, `SealKeeper Silver`) |
 | Reusable workflows | This plugin | **16 skills** (router, product, migration, VoC & open `SKILL.md`) plus MCP metadata |
 | A shell or a coding agent | Command line | [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli) (`npx -y @everyinfra/cli` / `uvx everyinfra-cli`): 8 skills, 10-host `setup --agent`, `--jsonl`, sandbox |
-| Visual workflows & AI Agents | Official n8n / Dify / Coze | [`n8n-nodes-everyinfra@0.2.4`](https://github.com/everyinfra/n8n-nodes-everyinfra) (Verified, 19 templates), [Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra), [`coze-plugin/`](./coze-plugin/) |
+| Visual workflows & AI Agents | Official n8n / Dify / Coze | [`n8n-nodes-everyinfra@0.2.6`](https://github.com/everyinfra/n8n-nodes-everyinfra) (Verified, 19 templates), [Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra), [`coze-plugin/`](./coze-plugin/) |
 | An app, framework or Edge worker | Official SDKs & Starters | [API docs](https://everyinfra.com/en/docs?ref=d1-plugin-rest-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=path_rest) + 25+ official AI framework, language & edge kits below |
 
 ### Official AI Framework, Language SDK & Edge Starter Matrix
