@@ -1,0 +1,60 @@
+name: Publish everyinfra SDK to npm
+
+on:
+  push:
+    tags:
+      - "sdk-v*"
+  workflow_dispatch:
+    inputs:
+      package_dir:
+        description: "Directory containing the everyinfra npm package"
+        required: false
+        type: string
+        default: "sdks/node"
+      dry_run:
+        description: "Run npm pack --dry-run instead of publishing"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    name: Publish everyinfra via npm OIDC Trusted Publishing
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: ${{ inputs.package_dir || 'sdks/node' }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Set up Node.js (npm >= 11.5.1 for OIDC Trusted Publishing)
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "lts/*"
+
+      - name: Ensure npm >= 11.5.1
+        run: |
+          npm --version
+          node -e 'const [maj, min, pat] = require("child_process").execSync("npm -v").toString().trim().split(".").map(Number); if (maj < 11 || (maj === 11 && min < 5) || (maj === 11 && min === 5 && pat < 1)) process.exit(1);' || npm install -g npm@latest
+          npm --version
+
+      - name: Verify package directory & build
+        run: |
+          test -f package.json
+          node -e 'const p = require("./package.json"); if (p.name !== "everyinfra") throw new Error("Unexpected package name: " + p.name);'
+          npm ci || npm install
+          npm run build
+
+      - name: Publish via OIDC with SLSA provenance
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            npm pack --dry-run
+          else
+            npm publish --provenance --access public
+          fi
