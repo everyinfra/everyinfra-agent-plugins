@@ -6,7 +6,7 @@
 Canonical documentation:
 - Public source: https://github.com/everyinfra/everyinfra-agent-plugins
 - README: ./README.md
-- Full 176-platform / 1,835-API pricing matrix (.md): ./docs/supported-platforms.md
+- Full 176-platform / 1,844-API pricing matrix (.md): ./docs/supported-platforms.md
 - Machine-readable APIs.json / apis.yml: ./apis.json, ./apis.yml
 - dlt / dltHub AI Context Pack (6 featured sources): ./dlt-context/AGENT.md
 - Vercel AI SDK Remote MCP example (`generateText`/`streamText` + Reddit 2027 migration): ./examples/vercel-ai-sdk/README.md
@@ -25,7 +25,7 @@ Canonical documentation:
 
 Runtime endpoints:
 - Remote MCP: https://api.everyinfra.com/mcp
-- Direct REST platform data (180 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
+- Direct REST platform data (182 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
 - Direct REST web search/read/map/crawl (17 tools): POST https://api.everyinfra.com/api/v1/search
 - Free compact catalog (no key): GET https://api.everyinfra.com/api/v1/social/catalog?compact=1
 - No-signup instant Bearer API key (from $10 USD): https://everyinfra.com/en/prepaid?ref=d1-payfirst-mcp-b1
@@ -34,14 +34,14 @@ Runtime endpoints:
 
 Featured MCP platforms (transparent USD/1K, USD-only billing, failed synchronous calls are not charged):
 - Social (49 plats / 680 APIs): twitter, reddit, tiktok (incl. 9 TikTok Shop endpoints), instagram, youtube, linkedin, xiaohongshu, facebook
-- E-commerce (32 plats / 303 APIs): amazon, ozon, mercari, roblox, coupang (KR+TW), wildberries, taobao, shopee, alibaba1688
-- Maps, Travel & Reviews: google_maps_reviews, yelp, g2, tripadvisor ($1.39/1K), zillow ($1.39/1K), airbnb ($1.39/1K), bing_maps ($0.56/1K), amap (directions), keeta (HK + 5 GCC markets only: hk, sa, ae, qa, kw, bh)
-- Business & Government (9 plats / 122 APIs): product_recalls (US CPSC + UK OPSS + EU Safety Gate, 10 sync actions, $0.56-$3.00/1K, https://everyinfra.com/en/product-recalls-api.md), cn_tender (4 sync actions, $0.79-$32.00/1K, https://everyinfra.com/en/cn-tender-api.md), gov_contracts, us_regulations, company_registry, fda
+- E-commerce (33 plats / 309 APIs): amazon, lazada, ozon, mercari, roblox, coupang (KR+TW), wildberries, taobao, shopee, alibaba1688
+- Maps, Travel & Reviews: google_maps_reviews, yelp, g2, tripadvisor ($1.39/1K), zillow ($1.39/1K), airbnb ($1.39/1K), bing_maps ($0.56/1K), amap (directions/search/search_nearby), keeta (HK + 5 GCC markets only: hk, sa, ae, qa, kw, bh)
+- Business & Government (10 plats / 123 APIs): china_icp, product_recalls (US CPSC + UK OPSS + EU Safety Gate, 10 sync actions, $0.56-$3.00/1K, https://everyinfra.com/en/product-recalls-api.md), cn_tender (4 sync actions, $0.79-$32.00/1K, https://everyinfra.com/en/cn-tender-api.md), gov_contracts, us_regulations, company_registry, fda
 - Travel (5 plats / 21 APIs): agoda (3 sync actions, $0.56/1K, https://everyinfra.com/en/agoda-api.md), airbnb, booking, expedia, tripadvisor
 - Machine-readable discovery: https://everyinfra.com/apis.json | https://everyinfra.com/.well-known/api-catalog | https://api.everyinfra.com/openapi.json
 
 Current package boundary:
-- MCP workflows: EveryData (180 platforms / 1,835 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
+- MCP workflows: EveryData (182 platforms / 1,844 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
 - REST-only guidance: EveryMail, EveryProxy
 - Command line: the `everyinfra-cli` skill drives `@everyinfra/cli` / `everyinfra-cli`
 - Sixteen skills total in `plugins/everyinfra/skills/` (router, product skills, vertical workflows, migration & open `SKILL.md`)
