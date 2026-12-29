@@ -6,7 +6,7 @@
 Canonical documentation:
 - Public source: https://github.com/everyinfra/everyinfra-agent-plugins
 - README: ./README.md
-- Full 176-platform / 1,844-API pricing matrix (.md): ./docs/supported-platforms.md
+- Full 176-platform / 1,872-API pricing matrix (.md): ./docs/supported-platforms.md
 - Machine-readable APIs.json / apis.yml: ./apis.json, ./apis.yml
 - dlt / dltHub AI Context Pack (6 featured sources): ./dlt-context/AGENT.md
 - Vercel AI SDK Remote MCP example (`generateText`/`streamText` + Reddit 2027 migration): ./examples/vercel-ai-sdk/README.md
@@ -25,7 +25,7 @@ Canonical documentation:
 
 Runtime endpoints:
 - Remote MCP: https://api.everyinfra.com/mcp
-- Direct REST platform data (182 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
+- Direct REST platform data (183 platforms / 11 categories; 1688 slug is `alibaba1688`): POST https://api.everyinfra.com/api/v1/social
 - Direct REST web search/read/map/crawl (17 tools): POST https://api.everyinfra.com/api/v1/search
 - Free compact catalog (no key): GET https://api.everyinfra.com/api/v1/social/catalog?compact=1
 - No-signup instant Bearer API key (from $10 USD): https://everyinfra.com/en/prepaid?ref=d1-payfirst-mcp-b1
@@ -41,7 +41,7 @@ Featured MCP platforms (transparent USD/1K, USD-only billing, failed synchronous
 - Machine-readable discovery: https://everyinfra.com/apis.json | https://everyinfra.com/.well-known/api-catalog | https://api.everyinfra.com/openapi.json
 
 Current package boundary:
-- MCP workflows: EveryData (182 platforms / 1,844 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
+- MCP workflows: EveryData (183 platforms / 1,872 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
 - REST-only guidance: EveryMail, EveryProxy
 - Command line: the `everyinfra-cli` skill drives `@everyinfra/cli` / `everyinfra-cli`
 - Sixteen skills total in `plugins/everyinfra/skills/` (router, product skills, vertical workflows, migration & open `SKILL.md`)

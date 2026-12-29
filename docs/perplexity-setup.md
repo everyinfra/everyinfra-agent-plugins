@@ -1,6 +1,6 @@
 # Connect EveryInfra to Perplexity Plugins (Remote MCP & GitHub Plugin)
 
-Use [EveryInfra](https://everyinfra.com/en/mcp-server?ref=d1-pplx-doc-b1) inside **Perplexity** to pull structured real-time public data from **176+ platforms (1,800+ APIs)** — including Instagram, X (Twitter), YouTube, TikTok, TikTok Shop, Xiaohongshu, LinkedIn, Amazon, Reddit, Google Maps, US/UK/EU Product Recalls, and Agoda — plus **17 AI search tools**, all behind one API key.
+Use [EveryInfra](https://everyinfra.com/en/mcp-server?ref=d1-pplx-doc-b1) inside **Perplexity** to pull structured real-time public data from **183 platforms (1,872 APIs)** — including Instagram, X (Twitter), YouTube, TikTok, TikTok Shop, Xiaohongshu, LinkedIn, Amazon, Reddit, Google Maps, US/UK/EU Product Recalls, and Agoda — plus **17 AI search tools**, all behind one API key.
 
 - **Transparent pay-as-you-go USD pricing**: from `$0.56 / 1K` calls (no opaque multi-credit tier markups, no monthly seat subscription).
 - **Clear failure billing**: failed synchronous calls are not charged.

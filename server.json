@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.everyinfra/everyinfra",
-  "description": "182 platforms (1,844 structured APIs), 9 video transcripts & 17 AI search tools. From $0.56/1K.",
+  "description": "183 platforms (1,872 structured APIs), 9 video transcripts & 17 AI search tools. From $0.56/1K.",
   "title": "EveryInfra",
   "repository": {
     "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
     "source": "github"
   },
-  "version": "1.2.14",
+  "version": "1.2.15",
   "websiteUrl": "https://everyinfra.com/en/mcp-server?ref=d1-mcp-reg-b1&utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
   "icons": [
     {
