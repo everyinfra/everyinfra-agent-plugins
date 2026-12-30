@@ -1,36 +1,36 @@
-# EveryInfra Supported Platforms & Transparent USD Pricing (183 Platforms / 1,872 APIs)
+# EveryInfra Supported Platforms & Transparent USD Pricing (184 Platforms / 1,903 APIs)
 
-> Live snapshot verified on `2026-12-30` against `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` (**183 platforms**, **1,872 structured data & SEO/GEO capabilities** across **11 categories**: `Data APIs 163 / 1,803` + `SEO / GEO 20 / 69`, plus **17 separate AI search tools**). Pay-as-you-go USD from `$0.56 / 1,000` calls; **failed synchronous calls are not charged**. Free `$1` trial: star both `everyinfra/everyinfra-agent-plugins` and `everyinfra/seo-skills`, then claim `$1` in the console after sign-up.
+> Live snapshot verified on `2026-12-30` against `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` (**184 platforms**, **1,903 structured data & SEO/GEO capabilities** across **11 categories**: `Data APIs 164 / 1,832` + `SEO / GEO 20 / 71`, plus **17 separate AI search tools**). Pay-as-you-go USD from `$0.56 / 1,000` calls; **failed synchronous calls are not charged**.
 
 - **API Keys & Console**: [everyinfra.com/app](https://everyinfra.com/app?ref=d1-platforms-doc-b1)
 - **No-Signup Instant Key ($10+)**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-platforms-doc-b1)
 - **Full API Docs**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-platforms-doc-b1)
-- **MCP Server Setup**: [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d1-platforms-doc-b1) (`/mcp` unauthenticated discovery: `10` tools; `/mcp/all` OAuth 2.1: `25` tools)
+- **MCP Server Setup**: [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d1-platforms-doc-b1) (`https://api.everyinfra.com/mcp` API-key discovery: `10` tools; `/mcp/all` OAuth 2.1: `25` tools)
 - **Live Compact Catalog JSON**: `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`
 
-## Category Summary (11 Categories · 183 Platforms · 1,872 Structured APIs)
+## Category Summary (11 Categories · 184 Platforms · 1,903 Structured APIs)
 
 | Category | Platforms | Endpoints | From (USD / 1K) | Sample Platform Slugs |
 |---|---:|---:|---:|---|
-| **Social media** (`social`) | 49 | 700 | `$0.56` | `baidu_hot`, `behance`, `bluesky`, `deviantart`, `discord`, `discourse`, `douban`, `douyin` ... |
-| **E-commerce** (`ecommerce`) | 34 | 317 | `$0.56` | `alibaba1688`, `alibaba_intl`, `aliexpress`, `amazon`, `app_store`, `coupang`, `craigslist`, `dewu` ... |
-| **Lead generation** (`lead_gen`) | 7 | 32 | `$0.56` | `capterra`, `clutch`, `company_data`, `g2`, `linkedin`, `owler`, `thomasnet`, `trustpilot` ... |
-| **Jobs & hiring** (`jobs`) | 10 | 51 | `$0.56` | `ats_jobs`, `dice`, `glassdoor`, `indeed`, `naukri`, `seek`, `stepstone`, `upwork` ... |
+| **Social media** (`social`) | 49 | 719 | `$0.56` | `baidu_hot`, `behance`, `bluesky`, `deviantart`, `discord`, `discourse`, `douban`, `douyin` ... |
+| **E-commerce** (`ecommerce`) | 34 | 318 | `$0.56` | `alibaba1688`, `alibaba_intl`, `aliexpress`, `amazon`, `app_store`, `coupang`, `craigslist`, `dewu` ... |
+| **Lead generation** (`lead_gen`) | 7 | 34 | `$0.56` | `capterra`, `clutch`, `company_data`, `g2`, `linkedin`, `owler`, `thomasnet`, `trustpilot` ... |
+| **Jobs & hiring** (`jobs`) | 11 | 53 | `$0.56` | `ats_jobs`, `dice`, `glassdoor`, `google_jobs`, `indeed`, `naukri`, `seek`, `stepstone` ... |
 | **Business & government** (`business`) | 10 | 123 | `$0.56` | `china_icp`, `cn_tender`, `company_data`, `company_registry`, `economic_data`, `fda`, `gov_contracts`, `product_recalls` ... |
-| **Knowledge & data** (`knowledge`) | 17 | 168 | `$0.56` | `academic_data`, `ai_models`, `arxiv`, `bangumi`, `crexi`, `eventbrite`, `github`, `grokipedia` ... |
+| **Knowledge & data** (`knowledge`) | 17 | 171 | `$0.56` | `academic_data`, `ai_models`, `arxiv`, `bangumi`, `crexi`, `eventbrite`, `github`, `grokipedia` ... |
 | **Video & music** (`video`) | 16 | 258 | `$0.56` | `bilibili`, `dailymotion`, `douyu`, `fanqie`, `hongguo`, `huya`, `iqiyi`, `maoyan` ... |
 | **Travel** (`travel`) | 5 | 21 | `$0.56` | `agoda`, `airbnb`, `booking`, `expedia`, `tripadvisor` |
-| **Finance & crypto** (`finance`) | 6 | 92 | `$0.56` | `crypto_market`, `crypto_news`, `guba`, `kalshi`, `polymarket`, `yahoo_finance` |
-| **Maps & local** (`maps`) | 10 | 41 | `$0.56` | `amap`, `apple_maps`, `baidu_maps`, `bing_maps`, `dianping`, `duckduckgo_maps`, `google_maps_reviews`, `keeta` ... |
-| **SEO / GEO** (`ai_seo`) | 20 | 69 | `$0.56` | `ai_answers`, `apple_maps`, `backlinks`, `bing`, `bing_maps`, `chatgpt`, `copilot`, `duckduckgo` ... |
+| **Finance & crypto** (`finance`) | 6 | 93 | `$0.56` | `crypto_market`, `crypto_news`, `guba`, `kalshi`, `polymarket`, `yahoo_finance` |
+| **Maps & local** (`maps`) | 10 | 42 | `$0.56` | `amap`, `apple_maps`, `baidu_maps`, `bing_maps`, `dianping`, `duckduckgo_maps`, `google_maps_reviews`, `keeta` ... |
+| **SEO / GEO** (`ai_seo`) | 20 | 71 | `$0.56` | `ai_answers`, `apple_maps`, `backlinks`, `bing`, `bing_maps`, `chatgpt`, `copilot`, `duckduckgo` ... |
 
 ## Recently Added & Expanded Platforms (2026-12-30 Live Snapshot)
 
-- **E-Commerce (New)**: `wechat_minigame` (`search`, `top_chart`, `featured`, `app_detail`); **Expanded**: `wildberries` (+2: `categories`, `similar_queries`), `roblox` (+1: `top_chart`), `taobao` (+1: `questions_v2`)
-- **Social Media (Expanded)**: `weibo` (+20 capabilities including `checkin_search`, `influencer_*`, `place_*`)
-- **Previous Wave (`2026-12-29`)**: `lazada`, `ozon`, `mercari`, `china_icp`, `amap`
+- **Jobs (New)**: `google_jobs` (`search`, `job_detail`)
+- **Social Media & Dev (Expanded)**: `twitter` (+8: `list_info`, `trend_locations`, `user_highlights`, `community_moderators`, `hashflags`, `search_jobs`, etc.), `bluesky` (+4: `search`, `likers`, `reposters`, `quotes`), `instagram` (`+ post_transcript`), `douyin` (`+ followers_list`), `linkedin` (+2), `tiktok` (+2), `github` (+2), `google_trends` (+2), `facebook` (`+ comment_replies`), `reddit` (`+ search_users`), `hackernews` (`+ story_detail`), `etsy` (`+ shop_listings`), `google_maps_reviews` (`+ business_posts`), `yahoo_finance` (`+ quote`), `zillow` (`+ agent_detail`)
+- **Previous Wave (`2026-12-30` AM / `12-29`)**: `wechat_minigame`, `weibo` (+20), `lazada`, `ozon`, `mercari`, `china_icp`, `amap`
 
-## Full Platform Directory (183 Platforms)
+## Full Platform Directory (184 Platforms)
 
 | Platform Slug | Categories | Endpoints | From (USD / 1K) | Sample Actions |
 |---|---|---:|---:|---|
@@ -56,7 +56,7 @@
 | `bilibili` | `video` | 47 | `$0.56` | `search`, `profile`, `user_posts`, `video`, `comments` |
 | `bing` | `ai_seo`, `ai_seo.serp` | 1 | `$0.56` | `search` |
 | `bing_maps` | `maps`, `ai_seo`, `ai_seo.local` | 2 | `$0.56` | `search`, `place_detail` |
-| `bluesky` | `social` | 6 | `$1.39` | `profile`, `user_posts`, `followers`, `following`, `search_people` |
+| `bluesky` | `social` | 10 | `$0.67` | `profile`, `user_posts`, `followers`, `following`, `search_people` |
 | `booking` | `travel` | 4 | `$1.39` | `search`, `profile`, `reviews`, `prices` |
 | `capterra` | `lead_gen` | 2 | `$1.39` | `reviews`, `category` |
 | `chatgpt` | `ai_seo`, `ai_seo.answers` | 1 | `$1.25` | `answer` |
@@ -80,43 +80,44 @@
 | `discourse` | `social` | 3 | `$3.36` | `latest_topics`, `search_posts`, `topic_detail` |
 | `dongchedi` | `ecommerce` | 4 | `$3.00` | `new_cars`, `series_prices`, `videos`, `video_categories` |
 | `douban` | `social` | 11 | `$0.56` | `search`, `reviews`, `comments`, `group_topic`, `group_topics` |
-| `douyin` | `social` | 63 | `$0.56` | `search`, `profile`, `user_posts`, `video`, `video_stats` |
+| `douyin` | `social` | 64 | `$0.56` | `search`, `profile`, `user_posts`, `video`, `video_stats` |
 | `douyu` | `video` | 3 | `$0.83` | `live_rooms`, `room_detail`, `live_categories` |
 | `dribbble` | `social` | 8 | `$1.39` | `search`, `shots`, `profile`, `user_shots`, `showcase` |
 | `duckduckgo` | `ai_seo`, `ai_seo.serp` | 1 | `$0.56` | `search` |
 | `duckduckgo_maps` | `maps`, `ai_seo`, `ai_seo.local` | 1 | `$0.56` | `search` |
 | `ebay` | `ecommerce` | 10 | `$0.67` | `search`, `store`, `reviews`, `sold`, `product_detail` |
 | `economic_data` | `business` | 15 | `$0.79` | `world_bank_indicator`, `world_bank_indicator_search`, `world_bank_countries`, `world_bank_topics`, `eu_inflation` |
-| `etsy` | `ecommerce` | 5 | `$1.39` | `search`, `profile`, `reviews`, `shop`, `product_detail` |
+| `etsy` | `ecommerce` | 6 | `$0.56` | `search`, `profile`, `reviews`, `shop`, `product_detail` |
 | `eventbrite` | `knowledge` | 17 | `$0.56` | `search`, `event_detail`, `organizer_detail`, `organizer_events`, `trending_searches` |
 | `expedia` | `travel` | 4 | `$1.39` | `search`, `profile`, `reviews`, `car_rental` |
-| `facebook` | `social` | 20 | `$0.56` | `search`, `profile`, `user_posts`, `profiles_batch`, `posts_batch` |
+| `facebook` | `social` | 21 | `$0.56` | `search`, `profile`, `user_posts`, `profiles_batch`, `posts_batch` |
 | `fanqie` | `video` | 3 | `$3.00` | `ranking`, `book_detail`, `categories` |
 | `fda` | `business` | 8 | `$18.39` | `drug_recalls`, `food_recalls`, `drug_shortages`, `drug_approvals`, `recall_stats` |
 | `flickr` | `social` | 10 | `$0.56` | `search`, `user_posts`, `tag`, `photo_detail`, `user_favorites` |
 | `g2` | `lead_gen` | 7 | `$1.39` | `search`, `profile`, `reviews`, `vendor`, `alternatives` |
 | `gab` | `social` | 4 | `$1.39` | `profile`, `user_posts`, `post`, `replies` |
 | `gemini` | `ai_seo`, `ai_seo.answers` | 1 | `$1.25` | `answer` |
-| `github` | `knowledge` | 27 | `$0.56` | `repository`, `user`, `user_repositories`, `repository_issues`, `search_issues` |
+| `github` | `knowledge` | 29 | `$0.56` | `repository`, `user`, `user_repositories`, `repository_issues`, `search_issues` |
 | `glassdoor` | `jobs` | 6 | `$1.39` | `search`, `profile`, `reviews`, `salaries`, `interviews` |
 | `google_ads_transparency` | `ai_seo`, `ai_seo.site` | 9 | `$0.68` | `ads`, `ad_detail`, `advertiser_detail`, `advertiser_search`, `search_suggest` |
 | `google_ai_mode` | `ai_seo`, `ai_seo.answers` | 1 | `$1.25` | `answer` |
 | `google_ai_overview` | `ai_seo`, `ai_seo.answers` | 1 | `$1.25` | `answer` |
-| `google_maps_reviews` | `maps`, `ai_seo`, `ai_seo.local` | 6 | `$0.56` | `search`, `profile`, `reviews`, `contributor_reviews`, `business_listings` |
+| `google_jobs` | `jobs` | 2 | `$0.60` | `search`, `job_detail` |
+| `google_maps_reviews` | `maps`, `ai_seo`, `ai_seo.local` | 7 | `$0.56` | `search`, `profile`, `reviews`, `contributor_reviews`, `business_listings` |
 | `google_news` | `ai_seo`, `ai_seo.serp` | 13 | `$0.60` | `search`, `top_headlines`, `topic_news`, `local_news`, `editions` |
 | `google_play` | `ecommerce` | 20 | `$0.56` | `search`, `profile`, `reviews`, `keywords_for_app`, `bulk_metrics` |
 | `google_shopping` | `ai_seo`, `ai_seo.serp` | 1 | `$0.79` | `search` |
-| `google_trends` | `ai_seo`, `ai_seo.site` | 1 | `$8.81` | `interest_over_time` |
+| `google_trends` | `ai_seo`, `ai_seo.site` | 3 | `$0.56` | `interest_over_time`, `interest_by_region`, `related_queries` |
 | `gov_contracts` | `business` | 23 | `$0.96` | `us_awards`, `us_award_detail`, `us_agencies`, `us_top_recipients`, `us_spending_by_agency` |
 | `grokipedia` | `knowledge` | 1 | `$1.19` | `article` |
 | `guba` | `finance` | 2 | `$16.67` | `stock_posts`, `post_detail` |
-| `hackernews` | `social` | 6 | `$0.56` | `search_stories`, `front_page`, `ask_stories`, `show_stories`, `story_comments` |
+| `hackernews` | `social` | 7 | `$0.56` | `search_stories`, `front_page`, `ask_stories`, `show_stories`, `story_comments` |
 | `hongguo` | `video` | 27 | `$1.60` | `search`, `series_detail`, `toplist`, `search_suggest`, `episodes` |
 | `huggingface` | `knowledge` | 7 | `$0.56` | `search_models`, `model_detail`, `search_datasets`, `dataset_detail`, `search_spaces` |
 | `hupu` | `social` | 3 | `$16.67` | `board_threads`, `thread_detail`, `thread_replies` |
 | `huya` | `video` | 1 | `$0.83` | `profile` |
 | `indeed` | `jobs` | 5 | `$1.39` | `search`, `profile`, `company_reviews`, `salaries`, `interviews` |
-| `instagram` | `social` | 39 | `$0.56` | `post`, `profile`, `persona`, `user_posts`, `discover` |
+| `instagram` | `social` | 40 | `$0.56` | `post`, `profile`, `persona`, `user_posts`, `discover` |
 | `iqiyi` | `video` | 10 | `$0.56` | `search`, `video`, `album`, `search_suggest`, `album_episodes` |
 | `jd` | `ecommerce` | 16 | `$2.44` | `search`, `product_detail`, `reviews`, `shop`, `product_price` |
 | `juejin` | `social` | 4 | `$14.39` | `search`, `articles`, `article_detail`, `comments` |
@@ -127,7 +128,7 @@
 | `kuaishou` | `social` | 18 | `$0.56` | `search`, `user_posts`, `trending`, `video`, `comments` |
 | `lazada` | `ecommerce` | 2 | `$0.56` | `search`, `product_detail` |
 | `lemmy` | `social` | 14 | `$0.56` | `search`, `community`, `feed`, `comments`, `communities` |
-| `linkedin` | `lead_gen` | 16 | `$0.56` | `search`, `profile_search`, `person_profile`, `company_profile`, `comments` |
+| `linkedin` | `lead_gen` | 18 | `$0.56` | `search`, `profile_search`, `person_profile`, `company_profile`, `comments` |
 | `lobsters` | `social` | 9 | `$0.79` | `trending`, `latest_posts`, `tag_posts`, `post_detail`, `comments` |
 | `lowendtalk` | `social` | 4 | `$0.79` | `latest_posts`, `category_posts`, `post_detail`, `comments` |
 | `maoyan` | `video` | 16 | `$3.00` | `cities`, `cinema_filters`, `cinemas`, `cinema_detail`, `now_showing` |
@@ -157,7 +158,7 @@
 | `ptt` | `social` | 6 | `$0.64` | `board_posts`, `post_detail`, `search`, `comments`, `hot_boards` |
 | `quora` | `social` | 6 | `$1.39` | `search`, `questions`, `answers`, `posts`, `profiles` |
 | `realtor` | `knowledge` | 3 | `$1.39` | `search`, `property_search`, `property_detail` |
-| `reddit` | `social` | 25 | `$0.56` | `search`, `subreddit_posts`, `post_detail`, `comments`, `user_posts` |
+| `reddit` | `social` | 26 | `$0.56` | `search`, `subreddit_posts`, `post_detail`, `comments`, `user_posts` |
 | `roblox` | `ecommerce` | 4 | `$0.56` | `game_stats`, `search`, `top_chart`, `catalog_items` |
 | `rumble` | `video` | 6 | `$1.39` | `search`, `profile`, `user_posts`, `video`, `comments` |
 | `seek` | `jobs` | 5 | `$0.56` | `search`, `job_detail`, `company_jobs`, `company`, `company_reviews` |
@@ -180,7 +181,7 @@
 | `thomasnet` | `lead_gen` | 2 | `$1.39` | `search`, `company` |
 | `threads` | `social` | 25 | `$0.56` | `search`, `profile`, `user_posts`, `post_detail`, `comments` |
 | `tieba` | `social` | 3 | `$16.04` | `search`, `forum_posts`, `comments` |
-| `tiktok` | `social` | 46 | `$0.56` | `search`, `profile`, `user_videos`, `video`, `comments` |
+| `tiktok` | `social` | 48 | `$0.56` | `search`, `profile`, `user_videos`, `video`, `comments` |
 | `tokopedia` | `ecommerce` | 17 | `$0.56` | `search`, `product_detail`, `reviews`, `shop_info`, `shop_products` |
 | `toutiao` | `social` | 10 | `$0.56` | `article`, `profile`, `user_posts`, `profile_search`, `comments` |
 | `trendyol` | `ecommerce` | 17 | `$0.60` | `search`, `product_detail`, `reviews`, `shop_info`, `shop_products` |
@@ -189,7 +190,7 @@
 | `truth_social` | `social` | 5 | `$1.39` | `profile`, `user_posts`, `replies`, `post`, `trending` |
 | `tumblr` | `social` | 8 | `$0.56` | `search`, `tag`, `user_posts`, `profile`, `post_detail` |
 | `twitch` | `video` | 7 | `$1.39` | `search`, `profile`, `clips`, `streams`, `top_streams` |
-| `twitter` | `social` | 31 | `$0.56` | `search`, `profile`, `user_posts`, `post`, `comments` |
+| `twitter` | `social` | 39 | `$0.56` | `search`, `profile`, `user_posts`, `post`, `comments` |
 | `upwork` | `jobs` | 3 | `$0.79` | `search`, `freelancers`, `job_detail` |
 | `us_regulations` | `business` | 20 | `$1.11` | `search`, `document_detail`, `public_inspection`, `open_comments`, `presidential_documents` |
 | `v2ex` | `social` | 7 | `$0.79` | `trending`, `latest_posts`, `node_posts`, `post_detail`, `comments` |
@@ -209,11 +210,11 @@
 | `xianyu` | `ecommerce` | 9 | `$0.81` | `search`, `item_detail`, `seller_items`, `home_feed`, `trending_searches` |
 | `xiaohongshu` | `social` | 23 | `$5.56` | `search`, `profile`, `user_posts`, `note`, `video` |
 | `xing` | `jobs`, `lead_gen` | 6 | `$1.39` | `jobs`, `job_detail`, `company`, `profile`, `company_posts` |
-| `yahoo_finance` | `finance` | 10 | `$1.39` | `search`, `history`, `financials`, `news`, `analyst` |
+| `yahoo_finance` | `finance` | 11 | `$0.56` | `search`, `history`, `financials`, `news`, `analyst` |
 | `yandex` | `ai_seo`, `ai_seo.local` | 3 | `$1.39` | `search`, `market`, `reviews` |
 | `yelp` | `maps` | 3 | `$1.39` | `search`, `profile`, `reviews` |
 | `youku` | `video` | 7 | `$1.39` | `search`, `video`, `profile`, `transcript`, `search_suggest` |
 | `youtube` | `video` | 32 | `$0.56` | `search`, `profile`, `user_posts`, `video`, `comments` |
 | `zhihu` | `social` | 33 | `$0.56` | `search`, `content_detail`, `content_comments`, `comment_replies`, `profile` |
 | `zhuanzhuan` | `ecommerce` | 21 | `$3.00` | `search`, `item_detail`, `seller_info`, `seller_items`, `trending_searches` |
-| `zillow` | `knowledge` | 5 | `$1.39` | `search`, `zip_search`, `profile`, `property_detail`, `agents` |
+| `zillow` | `knowledge` | 6 | `$0.56` | `search`, `zip_search`, `profile`, `property_detail`, `agents` |

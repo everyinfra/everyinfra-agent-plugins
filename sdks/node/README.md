@@ -2,10 +2,10 @@
 
 [![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f) [![npm version](https://img.shields.io/npm/v/everyinfra?style=flat-square&color=0A7F73)](https://www.npmjs.com/package/everyinfra)
 
-> **v0.4.2** on npm (`everyinfra`) — one API key, one USD balance, **zero runtime dependencies** across **183 platforms (1,872 structured Data & SEO/GEO APIs)**, **platform-native video transcripts across 9 video platforms**, **17 live web search & SERP tools**, and OpenAI-compatible AI cleanup for topped-up accounts. Built for Node 18+, TypeScript pipelines, Edge runtimes, MCP servers, and AI agents.
+> **v0.4.2** on npm (`everyinfra`) — one API key, one USD balance, **zero runtime dependencies** across **184 platforms (1,903 structured Data & SEO/GEO APIs)**, **platform-native video transcripts across 9 video platforms**, **17 live web search & SERP tools**, and OpenAI-compatible AI cleanup for topped-up accounts. Built for Node 18+, TypeScript pipelines, Edge runtimes, MCP servers, and AI agents.
 
 - **Zero dependencies**: uses native Node 18+ `fetch` (no bloated dependency trees)
-- **TypeScript ergonomics + live discovery**: autocomplete for `Platform`, `DataCapability`, and `SearchTool`, plus unauthenticated `ei.dataCatalog()` discovery across all **183 platforms / 1,872 APIs**
+- **TypeScript ergonomics + live discovery**: autocomplete for `Platform`, `DataCapability`, and `SearchTool`, plus unauthenticated `ei.dataCatalog()` discovery across all **184 platforms / 1,903 APIs**
 - **Production reliability built in**: automatic `Idempotency-Key` deduplication on `data()`, `Retry-After`-aware exponential backoff on transient `429 / 5xx`, and async job polling (`job()` / `waitJob()`)
 - **Transparent USD pricing**: from **$0.56 / 1K calls** (`$2.50 / 1K min` long-video ASR); **Failed synchronous calls are not charged**; prepaid balance never expires
 
@@ -28,7 +28,7 @@ import { EveryInfra } from "everyinfra";
 
 const ei = new EveryInfra(process.env.EVERYINFRA_API_KEY);
 
-// 1. Structured Public Data (183 platforms / 1,872 APIs)
+// 1. Structured Public Data (184 platforms / 1,903 APIs)
 const notes = await ei.data("xiaohongshu", "search", { keyword: "camping gear" });
 const ttShop = await ei.data("tiktok", "shop_search", { keyword: "wireless earbuds", country: "US" });
 
@@ -56,7 +56,7 @@ const summary = await ei.chat([
 
 ## Why Structured Data Matters for Long-Context Agents (Claude Opus 5.6 · 1M Context)
 
-Even with 1M-token windows like **Claude Opus 5.6**, dumping raw scraped HTML or bloated headless-browser DOMs wastes context tokens and degrades retrieval accuracy. `everyinfra` returns compact, schema-normalized JSON directly from **183 platforms (1,872 APIs)** so your TypeScript agent keeps its context budget for reasoning instead of HTML boilerplate.
+Even with 1M-token windows like **Claude Opus 5.6**, dumping raw scraped HTML or bloated headless-browser DOMs wastes context tokens and degrades retrieval accuracy. `everyinfra` returns compact, schema-normalized JSON directly from **184 platforms (1,903 APIs)** so your TypeScript agent keeps its context budget for reasoning instead of HTML boilerplate.
 
 ---
 
@@ -83,7 +83,7 @@ EveryInfra exposes dedicated per-platform transcript and subtitle capabilities �
 Fetch live parameters, availability, and USD per-call pricing anytime without authentication:
 
 ```ts
-const catalog = await ei.dataCatalog();      // 183 platforms / 1,872 APIs
+const catalog = await ei.dataCatalog();      // 184 platforms / 1,903 APIs
 const tools = await ei.searchTools();        // 17 live search tools
 ```
 
