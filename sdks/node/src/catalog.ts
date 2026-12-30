@@ -1,5 +1,10 @@
-// Auto-generated from live GET https://api.everyinfra.com/api/v1/social/catalog?compact=1
-// Snapshot: 2026-12-30 (183 platforms / 1871 structured data & SEO/GEO capabilities + 17 AI search tools)
+/* 自动生成：`python3 scripts/generate-sdk.py`。手改会被覆盖。
+   与 Python 版 `sdk/python/everyinfra/catalog.py` 同一次遍历产出。
+
+   ⚠ 这里**只有判别值和必填参数**。价格、可用性一律不在包里 ——
+      它们会过期，烤进版本化的包就会有客户拿着旧数据算错账。
+      那些现读 catalog 端点。 */
+
 
 export type Platform =
   | "academic_data"
@@ -184,8 +189,7 @@ export type Platform =
   | "youtube"
   | "zhihu"
   | "zhuanzhuan"
-  | "zillow"
-;
+  | "zillow";
 
 export type DataCapability =
   | "academic_data.biomed_by_grant"
@@ -590,6 +594,7 @@ export type DataCapability =
   | "douyin.creator_trend"
   | "douyin.danmaku"
   | "douyin.feed"
+  | "douyin.followers_list"
   | "douyin.hashtag_detail"
   | "douyin.hashtag_search"
   | "douyin.live_product_search"
@@ -798,6 +803,8 @@ export type DataCapability =
   | "google_ads_transparency.search_suggest"
   | "google_ai_mode.answer"
   | "google_ai_overview.answer"
+  | "google_flights.price_calendar"
+  | "google_flights.search"
   | "google_maps_reviews.business_listings"
   | "google_maps_reviews.contributor_reviews"
   | "google_maps_reviews.profile"
@@ -2058,8 +2065,15 @@ export type DataCapability =
   | "zillow.profile"
   | "zillow.property_detail"
   | "zillow.search"
-  | "zillow.zip_search"
-;
+  | "zillow.zip_search";
+
+export type DataProduct =
+  | "douyin_creator";
+
+export const DATA_PRODUCT_CAPABILITIES: Record<DataProduct, readonly DataCapability[]> = {
+  "douyin_creator": ["douyin.profile", "douyin.user_posts", "douyin.creator_search", "douyin.creator_audience", "douyin.creator_trend", "douyin.creator_benchmark", "douyin.xingtu_creator_search", "douyin.xingtu_creator_analytics", "douyin.xingtu_rate_card", "douyin.xingtu_creator_rankings", "douyin.product_search", "douyin.product_detail", "douyin.live_product_search"],
+};
+
 
 export type SearchTool =
   | "crawl"
@@ -2078,5 +2092,6 @@ export type SearchTool =
   | "shopping"
   | "similar"
   | "suggest"
-  | "web"
-;
+  | "web";
+
+// 不像价格那样只是个数字。

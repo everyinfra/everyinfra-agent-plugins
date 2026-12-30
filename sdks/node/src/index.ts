@@ -36,5 +36,5 @@ export {
   DEFAULT_TIMEOUT_MS,
   JOB_PENDING,
 } from "./client.js";
-export type { Amount, Account, ApiResponse, Billing, ClientOptions } from "./client.js";
+export type { Amount, Account, ApiResponse, Billing, CallOptions, ClientOptions } from "./client.js";
 export type { DataCapability, Platform, SearchTool } from "./catalog.js";

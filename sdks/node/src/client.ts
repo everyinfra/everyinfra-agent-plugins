@@ -279,6 +279,16 @@ function backoffMs(attempt: number): number {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+/** 管这一次调用的三个选项，名字和接口文档一样。 */
+export type CallOptions = {
+  /** 这次最多花多少美元：可能超过就回 422 `max_cost_exceeded`，不执行、不扣费。 */
+  max_cost_usd?: number;
+  /** 想更快拿到结果：最近一小时通常能在这么多毫秒内答完的先试。不是超时，价格不变。 */
+  preferLatencyUnderMs?: number;
+  /** 必须有的字段：缺的写在响应的 `missing_fields` 里，扣费不变。 */
+  requireFields?: string[];
+};
+
 export type ClientOptions = {
   baseUrl?: string;
   timeoutMs?: number;
@@ -390,14 +400,14 @@ export class EveryInfra {
     platform: Platform | string,
     action: string,
     params: Record<string, unknown> = {},
-    opts: { mode?: "sync" | "async"; idempotencyKey?: string } = {},
+    opts: { mode?: "sync" | "async"; idempotencyKey?: string } & CallOptions = {},
   ) {
-    const mode = opts.mode ?? "sync";
+    const { mode = "sync", idempotencyKey, ...options } = opts;
     // 每次调用都带 Idempotency-Key（不给就生成，只在这次调用的重试之间复用）：同步调用同一个 Key
     // 24 小时内重发拿回第一次的响应、不再扣费；异步提交拿回原任务。跨进程重试同一个逻辑请求时自己传稳定的 Key。
-    const body = mode === "async" ? { platform, action, params, mode: "async" } : { platform, action, params };
+    const body = { platform, action, params, ...(mode === "async" ? { mode } : {}), ...options };
     return this.call("POST", "/api/v1/social", body, true, {
-      idempotencyKey: opts.idempotencyKey ?? newIdempotencyKey(),
+      idempotencyKey: idempotencyKey ?? newIdempotencyKey(),
     });
   }
 
