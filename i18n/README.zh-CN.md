@@ -1,3 +1,5 @@
+[![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
+
 <!-- SPEC-banner -->
 <p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到 183 平台 1,872 项公开网页数据、9 平台垂直视频转写与 17 项搜索工具" src="../assets/banner-zh.jpg" width="100%"></p>
 

@@ -1,3 +1,5 @@
+[![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
+
 <!-- SPEC-banner -->
 <p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Datos públicos de 183 plataformas (1,872 APIs), transcripciones de vídeo y 17 herramientas de búsqueda para agentes de IA" src="../assets/banner-es.jpg" width="100%"></p>
 

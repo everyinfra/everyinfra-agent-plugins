@@ -1,0 +1,64 @@
+{
+  "name": "everyinfra",
+  "version": "0.4.2",
+  "description": "EveryInfra official TypeScript/JavaScript SDK \u2014 structured public data from 183 platforms (1,872 Data & SEO/GEO APIs), 9-platform video transcripts, 17 AI search tools, and OpenAI-compatible AI. Failed synchronous calls are not charged.",
+  "keywords": [
+    "everyinfra",
+    "web-scraping-api",
+    "scraper-api",
+    "serp-api",
+    "mcp-server",
+    "mcp",
+    "web-search",
+    "video-transcript",
+    "data-extraction",
+    "ai-agents",
+    "claude-code",
+    "openai-agents",
+    "twitter-api",
+    "tiktok-api",
+    "youtube-api",
+    "amazon-api",
+    "xiaohongshu-api",
+    "douyin-api",
+    "google-maps-api",
+    "structured-data",
+    "typescript",
+    "sdk",
+    "api",
+    "llm-tools"
+  ],
+  "homepage": "https://everyinfra.com/en/docs?utm_source=npm&utm_medium=sdk&utm_campaign=d1-sdk-npm&arm=b1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/everyinfra/everyinfra-agent-plugins.git",
+    "directory": "sdks/node"
+  },
+  "bugs": {
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
