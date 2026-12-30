@@ -483,3 +483,11 @@ EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-
 <!-- /company-info -->
 
 <sub>Platform icons: [Simple Icons](https://simpleicons.org) (CC0). Brand names and logos belong to their owners.</sub>
+
+### Machine-Readable Docs & Latest Vertical APIs
+
+- **MCP Server (Markdown spec for LLMs)**: [`/en/mcp-server.md`](https://everyinfra.com/en/mcp-server.md?ref=d1-plugin-mcpmd-b1) · Remote MCP endpoint: `https://api.everyinfra.com/mcp` (10 API-key tools) / `https://api.everyinfra.com/mcp/all` (25 OAuth tools)
+- **Google Jobs API**: [`/en/google-jobs-api`](https://everyinfra.com/en/google-jobs-api?ref=d1-plugin-gjobs-b1) ([`.md`](https://everyinfra.com/en/google-jobs-api.md?ref=d1-plugin-gjobsmd-b1)) — `search` & `job_detail`
+- **Instagram Video Transcript**: [`/en/instagram-api/post_transcript`](https://everyinfra.com/en/instagram-api/post_transcript?ref=d1-plugin-igtr-b1) — per-platform vertical subtitle/transcript extraction
+- **Google Maps Reviews API**: [`/en/google-maps-reviews-api`](https://everyinfra.com/en/google-maps-reviews-api?ref=d1-plugin-gmrev-b1)
+- **Official Ecosystem Integrations**: Merged built-in provider in [`Haohao-end/openagent#1424`](https://github.com/Haohao-end/openagent/pull/1424), Dify Marketplace [`everyinfra/everyinfra`](https://marketplace.dify.ai/plugins/everyinfra/everyinfra), n8n Verified Node [`n8n-nodes-everyinfra`](https://www.npmjs.com/package/n8n-nodes-everyinfra), and 15/15 official PyPI framework packages.

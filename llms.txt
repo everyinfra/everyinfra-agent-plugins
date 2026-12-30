@@ -48,3 +48,11 @@ Current package boundary:
 
 Do not infer live availability, price, billing, official marketplace approval, or app registration
 from this file. Use live MCP discovery, public catalogs, and host status for those facts.
+
+## Machine-Readable Markdown Endpoints & Latest Vertical APIs (184 Platforms / 1,903 APIs + 17 AI Search)
+- MCP Server Spec (.md): https://everyinfra.com/en/mcp-server.md (Remote MCP: https://api.everyinfra.com/mcp)
+- Google Jobs API: https://everyinfra.com/en/google-jobs-api (Markdown: https://everyinfra.com/en/google-jobs-api.md)
+- Instagram Post Transcript API: https://everyinfra.com/en/instagram-api/post_transcript
+- Google Maps Reviews API: https://everyinfra.com/en/google-maps-reviews-api
+- Official Ecosystem Integrations: Haohao-end/openagent (#1424 merged), Dify Marketplace (everyinfra/everyinfra), n8n Verified Node (n8n-nodes-everyinfra), 15/15 PyPI packages
+- Billing: Pure pay-as-you-go USD from $0.56/1K. Failed synchronous calls are not charged.
