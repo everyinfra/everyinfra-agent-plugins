@@ -1,10 +1,11 @@
 /* 自动生成：`python3 scripts/generate-sdk.py`。手改会被覆盖。
    与 Python 版 `sdk/python/everyinfra/catalog.py` 同一次遍历产出。
 
-   ⚠ 这里**只有判别值和必填参数**。价格、可用性一律不在包里 ——
+   ⚠ 这里**只有判别值**。价格、可用性一律不在包里 ——
       它们会过期，烤进版本化的包就会有客户拿着旧数据算错账。
       那些现读 catalog 端点。 */
 
+// 184 平台 / 1905 数据能力 / 1 公开数据产品分组 / 17 搜索工具
 
 export type Platform =
   | "academic_data"
@@ -75,6 +76,7 @@ export type Platform =
   | "google_ads_transparency"
   | "google_ai_mode"
   | "google_ai_overview"
+  | "google_jobs"
   | "google_maps_reviews"
   | "google_news"
   | "google_play"
@@ -425,8 +427,12 @@ export type DataCapability =
   | "bing_maps.search"
   | "bluesky.followers"
   | "bluesky.following"
+  | "bluesky.likers"
   | "bluesky.post_thread"
   | "bluesky.profile"
+  | "bluesky.quotes"
+  | "bluesky.reposters"
+  | "bluesky.search"
   | "bluesky.search_people"
   | "bluesky.user_posts"
   | "booking.prices"
@@ -685,6 +691,7 @@ export type DataCapability =
   | "etsy.reviews"
   | "etsy.search"
   | "etsy.shop"
+  | "etsy.shop_listings"
   | "eventbrite.city_events"
   | "eventbrite.city_featured_events"
   | "eventbrite.city_venues"
@@ -709,6 +716,7 @@ export type DataCapability =
   | "facebook.ad_detail"
   | "facebook.ads"
   | "facebook.advertiser_search"
+  | "facebook.comment_replies"
   | "facebook.comments"
   | "facebook.event_detail"
   | "facebook.events_search"
@@ -784,6 +792,8 @@ export type DataCapability =
   | "github.trending_developers"
   | "github.user"
   | "github.user_contributions"
+  | "github.user_followers"
+  | "github.user_following"
   | "github.user_repositories"
   | "github.workflow_runs"
   | "glassdoor.interviews"
@@ -803,9 +813,10 @@ export type DataCapability =
   | "google_ads_transparency.search_suggest"
   | "google_ai_mode.answer"
   | "google_ai_overview.answer"
-  | "google_flights.price_calendar"
-  | "google_flights.search"
+  | "google_jobs.job_detail"
+  | "google_jobs.search"
   | "google_maps_reviews.business_listings"
+  | "google_maps_reviews.business_posts"
   | "google_maps_reviews.contributor_reviews"
   | "google_maps_reviews.profile"
   | "google_maps_reviews.reviews"
@@ -845,7 +856,9 @@ export type DataCapability =
   | "google_play.similar_apps"
   | "google_play.top_chart"
   | "google_shopping.search"
+  | "google_trends.interest_by_region"
   | "google_trends.interest_over_time"
+  | "google_trends.related_queries"
   | "gov_contracts.au_contracts"
   | "gov_contracts.cl_tender_detail"
   | "gov_contracts.cl_tenders"
@@ -877,6 +890,7 @@ export type DataCapability =
   | "hackernews.search_stories"
   | "hackernews.show_stories"
   | "hackernews.story_comments"
+  | "hackernews.story_detail"
   | "hackernews.user_info"
   | "hongguo.categories"
   | "hongguo.category_series"
@@ -945,6 +959,7 @@ export type DataCapability =
   | "instagram.oembed"
   | "instagram.persona"
   | "instagram.post"
+  | "instagram.post_transcript"
   | "instagram.post_translation"
   | "instagram.profile"
   | "instagram.profile_by_id"
@@ -1060,6 +1075,7 @@ export type DataCapability =
   | "lemmy.user_posts"
   | "linkedin.ad_detail"
   | "linkedin.ads"
+  | "linkedin.comment_replies"
   | "linkedin.comments"
   | "linkedin.company_posts"
   | "linkedin.company_profile"
@@ -1071,6 +1087,7 @@ export type DataCapability =
   | "linkedin.person_posts"
   | "linkedin.person_profile"
   | "linkedin.post_detail"
+  | "linkedin.post_reactions"
   | "linkedin.profile_search"
   | "linkedin.search"
   | "linkedin.transcript"
@@ -1404,6 +1421,7 @@ export type DataCapability =
   | "reddit.profile"
   | "reddit.search"
   | "reddit.search_suggest"
+  | "reddit.search_users"
   | "reddit.subreddit_highlights"
   | "reddit.subreddit_info"
   | "reddit.subreddit_posts"
@@ -1581,6 +1599,7 @@ export type DataCapability =
   | "tiktok.comment_replies"
   | "tiktok.comments"
   | "tiktok.explore"
+  | "tiktok.follower_countries"
   | "tiktok.followers"
   | "tiktok.following"
   | "tiktok.hashtag"
@@ -1613,6 +1632,7 @@ export type DataCapability =
   | "tiktok.shop_resolve_store"
   | "tiktok.shop_search"
   | "tiktok.sound_videos"
+  | "tiktok.top_ad_detail"
   | "tiktok.top_ads"
   | "tiktok.transcript"
   | "tiktok.trending_hashtags"
@@ -1701,10 +1721,14 @@ export type DataCapability =
   | "twitter.comments"
   | "twitter.community_info"
   | "twitter.community_members"
+  | "twitter.community_moderators"
   | "twitter.community_posts"
   | "twitter.followers_list"
   | "twitter.following_list"
+  | "twitter.hashflags"
+  | "twitter.job_detail"
   | "twitter.list_followers"
+  | "twitter.list_info"
   | "twitter.list_members"
   | "twitter.list_posts"
   | "twitter.post"
@@ -1716,11 +1740,15 @@ export type DataCapability =
   | "twitter.retweeters"
   | "twitter.search"
   | "twitter.search_communities"
+  | "twitter.search_jobs"
   | "twitter.search_users"
+  | "twitter.space_info"
   | "twitter.thread"
+  | "twitter.trend_locations"
   | "twitter.trending"
   | "twitter.user_about"
   | "twitter.user_affiliates"
+  | "twitter.user_highlights"
   | "twitter.user_live"
   | "twitter.user_media"
   | "twitter.user_posts"
@@ -1959,6 +1987,7 @@ export type DataCapability =
   | "yahoo_finance.institutional_holdings"
   | "yahoo_finance.news"
   | "yahoo_finance.options"
+  | "yahoo_finance.quote"
   | "yahoo_finance.search"
   | "yahoo_finance.statistics"
   | "yahoo_finance.trending"
@@ -2061,6 +2090,7 @@ export type DataCapability =
   | "zhuanzhuan.seller_info"
   | "zhuanzhuan.seller_items"
   | "zhuanzhuan.trending_searches"
+  | "zillow.agent_detail"
   | "zillow.agents"
   | "zillow.profile"
   | "zillow.property_detail"
@@ -2073,7 +2103,6 @@ export type DataProduct =
 export const DATA_PRODUCT_CAPABILITIES: Record<DataProduct, readonly DataCapability[]> = {
   "douyin_creator": ["douyin.profile", "douyin.user_posts", "douyin.creator_search", "douyin.creator_audience", "douyin.creator_trend", "douyin.creator_benchmark", "douyin.xingtu_creator_search", "douyin.xingtu_creator_analytics", "douyin.xingtu_rate_card", "douyin.xingtu_creator_rankings", "douyin.product_search", "douyin.product_detail", "douyin.live_product_search"],
 };
-
 
 export type SearchTool =
   | "crawl"
@@ -2093,5 +2122,3 @@ export type SearchTool =
   | "similar"
   | "suggest"
   | "web";
-
-// 不像价格那样只是个数字。

@@ -1,7 +1,7 @@
 {
   "name": "everyinfra",
   "version": "0.4.2",
-  "description": "EveryInfra official TypeScript/JavaScript SDK \u2014 structured public data from 184 platforms (1,903 Data & SEO/GEO APIs), 9-platform video transcripts, 17 AI search tools, and OpenAI-compatible AI. Failed synchronous calls are not charged.",
+  "description": "EveryInfra official TypeScript/JavaScript SDK — structured public data from 184 platforms (1,903 Data & SEO/GEO APIs), 9-platform video transcripts, 17 AI search tools, and OpenAI-compatible AI. Failed synchronous calls are not charged.",
   "keywords": [
     "everyinfra",
     "web-scraping-api",
@@ -55,7 +55,8 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json"
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/client.test.mjs"
   },
   "dependencies": {},
   "devDependencies": {
