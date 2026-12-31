@@ -1,4 +1,4 @@
-"""Official PydanticAI tools for EveryInfra (176 platforms / 1,820 APIs, 17 search & Markdown crawl tools, 9 video transcript platforms)."""
+"""Official PydanticAI tools for EveryInfra (184 platforms / 1,913 APIs, 17 search & Markdown crawl tools, 9 video transcript platforms)."""
 
 from __future__ import annotations
 
@@ -275,7 +275,7 @@ def everyinfra_data_tool(
     base_url: str = DEFAULT_BASE_URL,
     client: Optional[AsyncEveryInfraClient] = None,
 ) -> Tool[Any]:
-    """Create a PydanticAI Tool for EveryInfra's 139 structured public-data platforms (1,820 APIs)."""
+    """Create a PydanticAI Tool for EveryInfra's 139 structured public-data platforms (1,913 APIs)."""
     c = _client_from_args(api_key, base_url, client)
 
     async def everyinfra_data(
@@ -291,7 +291,7 @@ def everyinfra_data_tool(
         params: Optional[Dict[str, Any]] = None,
         mode: Optional[Literal["sync", "async"]] = None,
     ) -> str:
-        """Use when you need structured public JSON (posts, profiles, comments, products, reviews, local business listings, or AI citations) from 176 platforms (1,820 APIs) via EveryInfra.
+        """Use when you need structured public JSON (posts, profiles, comments, products, reviews, local business listings, or AI citations) from 184 platforms (1,913 APIs) via EveryInfra.
 
         Pass flat top-level keyword/url/username/product_id/limit. For general web search or URL Markdown reading, use everyinfra_search or everyinfra_web_reader instead.
         """

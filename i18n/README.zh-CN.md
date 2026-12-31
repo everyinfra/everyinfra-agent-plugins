@@ -1,13 +1,13 @@
 [![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
 
 <!-- SPEC-banner -->
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到 184 平台 1,903 项公开网页数据、9 平台垂直视频转写与 17 项搜索工具" src="../assets/banner-zh.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到 184 平台 1,913 项公开网页数据、9 平台垂直视频转写与 17 项搜索工具" src="../assets/banner-zh.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/hero-zh-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/hero-zh-light.svg">
-    <img alt="一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。184 个平台的 1,903 个数据接口。" src="../assets/hero-zh-light.svg" width="100%">
+    <img alt="一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。184 个平台的 1,913 个数据接口。" src="../assets/hero-zh-light.svg" width="100%">
   </picture>
 </p>
 
@@ -27,7 +27,7 @@
 
 # EveryInfra MCP Server 与 Agent 插件
 
-一个 API Key、一个 MCP 地址，拿到公开网页数据：**184 个平台的 1,903 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 $0.56 起，失败不计费。
+一个 API Key、一个 MCP 地址，拿到公开网页数据：**184 个平台的 1,913 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 $0.56 起，失败不计费。
 
 <table>
 <tr><th width="50%">没有 EveryInfra</th><th width="50%">用了 EveryInfra</th></tr>
@@ -72,7 +72,7 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>查看全部 184 个平台和 1,903 项接口 →</b></a></p>
+<p align="center"><a href="https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>查看全部 184 个平台和 1,913 项接口 →</b></a></p>
 
 ## 三步上手
 

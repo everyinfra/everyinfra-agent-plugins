@@ -17,4 +17,4 @@ Auto-generated & maintained from our curated 35-operation OpenAPI 3.0.3 spec ([`
 
 *(For zero-dependency **Go**, **Ruby**, and **Swift 6** standard-library clients without Kiota runtime packages, see [`go-sdk/`](../go-sdk/), [`ruby-sdk/`](../ruby-sdk/), and [`swift-sdk/`](../swift-sdk/).)*
 
-- **TypeScript / Node.js (`everyinfra@0.4.2`)**: [`sdks/node/`](./node/) — zero-dependency Node 18+ SDK (`npm install everyinfra`) covering 184 platforms / 1,903 capabilities + 17 AI search tools. [![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
+- **TypeScript / Node.js (`everyinfra@0.4.2`)**: [`sdks/node/`](./node/) — zero-dependency Node 18+ SDK (`npm install everyinfra`) covering 184 platforms / 1,913 capabilities + 17 AI search tools. [![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)

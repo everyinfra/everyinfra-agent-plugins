@@ -6,7 +6,7 @@
 Canonical documentation:
 - Public source: https://github.com/everyinfra/everyinfra-agent-plugins
 - README: ./README.md
-- Full 176-platform / 1,903-API pricing matrix (.md): ./docs/supported-platforms.md
+- Full 176-platform / 1,913-API pricing matrix (.md): ./docs/supported-platforms.md
 - Machine-readable APIs.json / apis.yml: ./apis.json, ./apis.yml
 - dlt / dltHub AI Context Pack (6 featured sources): ./dlt-context/AGENT.md
 - Vercel AI SDK Remote MCP example (`generateText`/`streamText` + Reddit 2027 migration): ./examples/vercel-ai-sdk/README.md
@@ -41,7 +41,7 @@ Featured MCP platforms (transparent USD/1K, USD-only billing, failed synchronous
 - Machine-readable discovery: https://everyinfra.com/apis.json | https://everyinfra.com/.well-known/api-catalog | https://api.everyinfra.com/openapi.json
 
 Current package boundary:
-- MCP workflows: EveryData (184 platforms / 1,903 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
+- MCP workflows: EveryData (184 platforms / 1,913 APIs, incl. 9 platform-native video transcripts), EverySearch (17 tools), EveryAI (AI API, free for accounts that have topped up)
 - REST-only guidance: EveryMail, EveryProxy
 - Command line: the `everyinfra-cli` skill drives `@everyinfra/cli` / `everyinfra-cli`
 - Sixteen skills total in `plugins/everyinfra/skills/` (router, product skills, vertical workflows, migration & open `SKILL.md`)
@@ -49,7 +49,7 @@ Current package boundary:
 Do not infer live availability, price, billing, official marketplace approval, or app registration
 from this file. Use live MCP discovery, public catalogs, and host status for those facts.
 
-## Machine-Readable Markdown Endpoints & Latest Vertical APIs (184 Platforms / 1,903 APIs + 17 AI Search)
+## Machine-Readable Markdown Endpoints & Latest Vertical APIs (184 Platforms / 1,913 APIs + 17 AI Search)
 - MCP Server Spec (.md): https://everyinfra.com/en/mcp-server.md (Remote MCP: https://api.everyinfra.com/mcp)
 - Google Jobs API: https://everyinfra.com/en/google-jobs-api (Markdown: https://everyinfra.com/en/google-jobs-api.md)
 - Instagram Post Transcript API: https://everyinfra.com/en/instagram-api/post_transcript

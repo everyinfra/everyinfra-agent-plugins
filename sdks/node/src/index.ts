@@ -10,7 +10,7 @@
  *     # or from GitHub Release:
  *     npm install https://github.com/everyinfra/everyinfra-agent-plugins/releases/download/sdk-v0.4.2/everyinfra-0.4.2.tgz
  *
- * 一把 Key、一个钱包，覆盖 184 平台 / 1,903 数据与 SEO/GEO 能力及 17 项 AI 搜索工具；充值过的账户还可以免费用 AI 接口。
+ * 一把 Key、一个钱包，覆盖 184 平台 / 1,913 数据与 SEO/GEO 能力及 17 项 AI 搜索工具；充值过的账户还可以免费用 AI 接口。
  * 完整文档 https://everyinfra.com/docs
  *
  * ⚠⚠ **相对导入必须带 `.js` 扩展名**（即使源文件是 `.ts`）。
