@@ -1,0 +1,16 @@
+# cordis.patch.yml — DeepSeek Harness (dsh) Remote MCP config for EveryInfra
+# Usage:
+#   export EVERYINFRA_API_KEY="ei_..."
+#   dsh --patch examples/deepseek-harness-mcp/cordis.patch.yml
+#
+# Tools register under the mcp__everyinfra__* namespace.
+# toolLoading: on-demand keeps initial prompt token overhead minimal across 184 platforms / 1,913 APIs + 17 AI search tools.
+- id: mcp-everyinfra
+  name: '@deepseek-ai/dsh-mcp-client'
+  config:
+    serverName: everyinfra
+    transport: streamable-http
+    url: https://api.everyinfra.com/mcp
+    toolLoading: on-demand
+    headers:
+      Authorization: !!js '`Bearer ${process.env.EVERYINFRA_API_KEY}`'
