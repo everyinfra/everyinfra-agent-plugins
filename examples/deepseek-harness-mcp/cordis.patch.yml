@@ -7,15 +7,15 @@
 # with toolLoading: on-demand so tools mount under mcp__everyinfra__* without
 # adding all tool schemas to every turn. Export EVERYINFRA_API_KEY before launch.
 - insert:
-    - id: dsh-everyinfra-mcp
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: everyinfra
-        transport: streamable-http
-        url: https://api.everyinfra.com/mcp
-        toolLoading: on-demand
-        catalogDescriptionMaxLength: 160
-        toolCallTimeoutMs: 60000
-        failOnStartupError: false
-        headers:
-          Authorization: !!js '`Bearer ${process.env.EVERYINFRA_API_KEY}`'
+  - id: dsh-everyinfra-mcp
+    name: '@deepseek-ai/dsh-mcp-client'
+    config:
+      serverName: everyinfra
+      transport: streamable-http
+      url: https://api.everyinfra.com/mcp
+      toolLoading: on-demand
+      catalogDescriptionMaxLength: 160
+      toolCallTimeoutMs: 60000
+      failOnStartupError: false
+      headers:
+        Authorization: !!js '`Bearer ${process.env.EVERYINFRA_API_KEY}`'

@@ -32,18 +32,18 @@ dsh plugin add github:everyinfra/everyinfra-agent-plugins#examples/deepseek-harn
 
 ```yaml
 - insert:
-    - id: dsh-everyinfra-mcp
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: everyinfra
-        transport: streamable-http
-        url: https://api.everyinfra.com/mcp
-        toolLoading: on-demand
-        catalogDescriptionMaxLength: 160
-        toolCallTimeoutMs: 60000
-        failOnStartupError: false
-        headers:
-          Authorization: !!js '`Bearer ${process.env.EVERYINFRA_API_KEY}`'
+  - id: dsh-everyinfra-mcp
+    name: '@deepseek-ai/dsh-mcp-client'
+    config:
+      serverName: everyinfra
+      transport: streamable-http
+      url: https://api.everyinfra.com/mcp
+      toolLoading: on-demand
+      catalogDescriptionMaxLength: 160
+      toolCallTimeoutMs: 60000
+      failOnStartupError: false
+      headers:
+        Authorization: !!js '`Bearer ${process.env.EVERYINFRA_API_KEY}`'
 ```
 
 3. Validate locally (manifest + YAML + optional live anonymous discovery probe):
