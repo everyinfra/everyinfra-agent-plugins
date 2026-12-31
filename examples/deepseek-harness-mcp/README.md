@@ -4,7 +4,7 @@
 >
 > **Transparent USD Pricing**: Pay-as-you-go USD from **`$0.56 / 1K`** (`web` search `$0.694 / 1K`, zero monthly subscription, per-key spend caps & RPM limits). **Failed synchronous calls are not charged.**
 >
-> [Remote MCP Guide](https://everyinfra.com/en/mcp-server?ref=d1-dsh-mcp-0101) ([`.md` for LLMs](https://everyinfra.com/en/mcp-server.md)) · [API Docs](https://everyinfra.com/en/docs?ref=d1-dsh-mcp-0101) · [USD Pricing](https://everyinfra.com/en/pricing?ref=d1-dsh-mcp-0101) · [Instant $10 Key (No Signup)](https://everyinfra.com/en/prepaid?ref=d1-dsh-mcp-0101) · [Console](https://everyinfra.com/app?ref=d1-dsh-mcp-0101)
+> [Remote MCP Guide](https://everyinfra.com/en/mcp-server?ref=d1-dsh-mcp-0101) ([`.md` for LLMs](https://everyinfra.com/en/mcp-server.md)) · [Interactive 7-Language `cordis.patch.yml` Generator](https://everyinfra.github.io/everyinfra-browser-extension/deepseek-harness-dsh-mcp-config-generator.html) · [API Docs](https://everyinfra.com/en/docs?ref=d1-dsh-mcp-0101) · [USD Pricing](https://everyinfra.com/en/pricing?ref=d1-dsh-mcp-0101) · [Instant $10 Key (No Signup)](https://everyinfra.com/en/prepaid?ref=d1-dsh-mcp-0101) · [Console](https://everyinfra.com/app?ref=d1-dsh-mcp-0101)
 
 ---
 
@@ -16,31 +16,43 @@
 
 ---
 
-## Setup Option A — CLI & Patch Layer (`cordis.patch.yml`, Persistent Across Restarts)
+## Setup Option A — Install as a DeepSeek Harness Bundle (`dsh plugin add`) or Patch Layer
+
+This directory ships a valid `dsh.bundle` manifest (`package.json` -> `./cordis.patch.yml`), or you can generate a custom config in the browser with the **[Interactive 7-Language `cordis.patch.yml` Generator](https://everyinfra.github.io/everyinfra-browser-extension/deepseek-harness-dsh-mcp-config-generator.html)**.
 
 1. Create a dedicated API key in [EveryInfra Console](https://everyinfra.com/app?ref=d1-dsh-mcp-0101) (or get an instant no-signup key from `$10 USD` at [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-dsh-mcp-0101)) — never paste your raw key into chat history.
-2. Save [`cordis.patch.yml`](./cordis.patch.yml):
-
-```yaml
-- id: mcp-everyinfra
-  name: '@deepseek-ai/dsh-mcp-client'
-  config:
-    serverName: everyinfra
-    transport: streamable-http
-    url: https://api.everyinfra.com/mcp
-    toolLoading: on-demand
-    headers:
-      Authorization: !!js '`Bearer ${process.env.EVERYINFRA_API_KEY}`'
-```
-
-3. Validate locally and launch `dsh`:
+2. Install the bundle directly or use [`cordis.patch.yml`](./cordis.patch.yml):
 
 ```bash
-# Offline config validation (zero dependencies)
+export EVERYINFRA_API_KEY="ei_..."
+dsh plugin add github:everyinfra/everyinfra-agent-plugins#examples/deepseek-harness-mcp
+```
+
+[`cordis.patch.yml`](./cordis.patch.yml):
+
+```yaml
+- insert:
+    - id: dsh-everyinfra-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: everyinfra
+        transport: streamable-http
+        url: https://api.everyinfra.com/mcp
+        toolLoading: on-demand
+        catalogDescriptionMaxLength: 160
+        toolCallTimeoutMs: 60000
+        failOnStartupError: false
+        headers:
+          Authorization: !!js '`Bearer ${process.env.EVERYINFRA_API_KEY}`'
+```
+
+3. Validate locally (manifest + YAML + optional live anonymous discovery probe):
+
+```bash
+# Offline bundle + config validation (zero dependencies)
 python3 examples/deepseek-harness-mcp/verify_dsh_config.py --dry-run
 
-# Export your key and start DeepSeek Harness with the patch layer
-export EVERYINFRA_API_KEY="ei_..."
+# Or pass the patch layer directly
 dsh --patch examples/deepseek-harness-mcp/cordis.patch.yml
 ```
 

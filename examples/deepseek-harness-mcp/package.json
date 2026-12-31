@@ -1,0 +1,41 @@
+{
+  "name": "dsh-everyinfra-mcp",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin bundle connecting @deepseek-ai/dsh-mcp-client to the hosted EveryInfra Streamable HTTP MCP server with on-demand tool loading",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/everyinfra/everyinfra-agent-plugins.git",
+    "directory": "examples/deepseek-harness-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/issues"
+  },
+  "homepage": "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/examples/deepseek-harness-mcp#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "model-context-protocol",
+    "everyinfra"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "verify_dsh_config.py",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

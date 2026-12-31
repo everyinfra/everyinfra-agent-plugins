@@ -1,16 +1,22 @@
 #!/usr/bin/env python3
-"""Validate examples/deepseek-harness-mcp/cordis.patch.yml and optionally probe EveryInfra /mcp discovery."""
+"""Validate examples/deepseek-harness-mcp bundle (package.json + cordis.patch.yml) and optionally probe /mcp."""
 from __future__ import annotations
 
 import argparse, json, os, re, sys, urllib.request
 
-PATCH_PATH = os.path.join(os.path.dirname(__file__), "cordis.patch.yml")
+BASE_DIR = os.path.dirname(__file__)
+PATCH_PATH = os.path.join(BASE_DIR, "cordis.patch.yml")
+PKG_PATH = os.path.join(BASE_DIR, "package.json")
 MCP_URL = "https://api.everyinfra.com/mcp"
 
 
-def validate_patch_text(txt: str) -> dict:
+def validate_bundle(patch_path: str = PATCH_PATH, pkg_path: str = PKG_PATH) -> dict:
+    txt = open(patch_path, encoding="utf-8").read()
+    pkg = json.loads(open(pkg_path, encoding="utf-8").read())
     checks = {
-        "has_id": bool(re.search(r"^\s*-\s+id:\s*mcp-everyinfra\b", txt, re.M)),
+        "pkg_has_dsh_bundle_patch": pkg.get("dsh", {}).get("bundle", {}).get("patch") == "./cordis.patch.yml",
+        "has_insert_block": bool(re.search(r"^\s*-\s+insert:\s*$", txt, re.M)),
+        "has_id": bool(re.search(r"^\s*-\s+id:\s*dsh-everyinfra-mcp\b", txt, re.M)),
         "has_client_pkg": "@deepseek-ai/dsh-mcp-client" in txt,
         "has_streamable_http": bool(re.search(r"transport:\s*streamable-http\b", txt)),
         "has_mcp_url": MCP_URL in txt,
@@ -39,11 +45,12 @@ def probe_mcp_discovery() -> dict:
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--patch", default=PATCH_PATH)
+    p.add_argument("--pkg", default=PKG_PATH)
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--probe-mcp", action="store_true")
     a = p.parse_args()
-    res = validate_patch_text(open(a.patch, encoding="utf-8").read())
-    out = {"patch": os.path.basename(a.patch), "validation": res}
+    res = validate_bundle(a.patch, a.pkg)
+    out = {"patch": os.path.basename(a.patch), "pkg": os.path.basename(a.pkg), "validation": res}
     if a.probe_mcp and not a.dry_run:
         out["mcp_discovery"] = probe_mcp_discovery()
     print(json.dumps(out, indent=2))
