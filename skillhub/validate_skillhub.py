@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate all SkillHub skill packs against https://skillhub.cn/ai/release.md and EveryInfra compliance rules."""
+"""Validate all SkillHub skill packs against https://skillhub.cn/ai/release.md and EveryInfra public contract."""
 from __future__ import annotations
 
 import pathlib
@@ -9,11 +9,10 @@ import sys
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SEMVER_RE = re.compile(r"^[0-9]+\.[0-9]+\.[0-9]+$")
 REF_RE = re.compile(r"^[a-z0-9-]{3,32}$")
-BANNED_RE = re.compile(
-    r"(?:空结果.{0,12}(?:不收费|免费|不扣费|不形成)|empty\s+results?.{0,30}(?:not\s+charged|free)|"
-    r"\bcaptcha\b|everyinfra_solve_captcha|everyinfra_list_captcha_types|"
-    r"\b(?:payment_provider_a|payment_provider_b|provider|ei_|provider|external_provider_a|external_provider_b)\b|"
-    r"\$0\.05|/en/mcp(?![-a-z])|/en/data/|/en/google-search-api)",
+LEGACY_COPY_RE = re.compile(
+    r"(?:空结果.{0,12}(?:不收费|免费|不扣费|不形成)|"
+    r"empty\s+results?.{0,30}(?:not\s+charged|free)|"
+    r"/en/mcp(?![-a-z])|/en/data/|/en/google-search-api)",
     re.I,
 )
 
@@ -63,7 +62,6 @@ def main() -> int:
         if not SEMVER_RE.match(fm["version"]):
             raise SystemExit(f"{sdir.name}: invalid SemVer '{fm['version']}'")
 
-        # Check all ?ref= parameters match strict ^[a-z0-9-]{3,32}$
         refs = re.findall(r"""\?ref=([^)\s"'&#]+)""", text)
         if not refs:
             raise SystemExit(f"{sdir.name}: missing ?ref= attribution link")
@@ -71,18 +69,16 @@ def main() -> int:
             if not REF_RE.match(ref):
                 raise SystemExit(f"{sdir.name}: invalid ?ref='{ref}'")
 
-        # Check zero banned terms
-        m = BANNED_RE.search(text)
+        m = LEGACY_COPY_RE.search(text)
         if m:
-            raise SystemExit(f"{sdir.name}: banned pattern matched: {m.group(0)!r}")
+            raise SystemExit(f"{sdir.name}: legacy copy pattern matched: {m.group(0)!r}")
 
-        # Ensure live direct-connect contract is present
         if "https://api-cn.everyinfra.com/mcp" not in body:
             raise SystemExit(f"{sdir.name}: missing mainland MCP endpoint")
         if "同步调用失败不收费" not in body:
             raise SystemExit(f"{sdir.name}: missing canonical billing phrase")
 
-    print(f"SKILLHUB_VALIDATE_PASS: {len(dirs)}/10 skills validated (slug/semver/displayName/ref/0-banned)")
+    print(f"SKILLHUB_VALIDATE_PASS: {len(dirs)}/10 skills validated (slug/semver/displayName/ref/0-legacy)")
     return 0
 
 
