@@ -2,7 +2,7 @@
 
 > **TL;DR**: Migrate off `https://customsearch.googleapis.com/customsearch/v1` (`403 PERMISSION_DENIED` / `410 Gone` after `2027-01-01 00:00 UTC`) to EveryInfra **`POST https://api.everyinfra.com/api/v1/search`** in ~50 lines of stdlib Python or Node.js — or connect our hosted Remote MCP server (`https://api.everyinfra.com/mcp`) directly from Claude Code, Cursor, Codex, or VS Code.
 >
-> **Pricing & Scope**: Pay-as-you-go USD with **no monthly subscription** and **no 50-domain Vertex AI Search cap** — **`$0.694 / 1K`** for `POST /api/v1/search` (`tool: "web"`, `"media"`, `"deep"` summaries, `"lens"`) and **`$1.39 / 1K`** for deep full-text / Data API `web/search` (`184` platforms / `1,913` Data & SEO/GEO APIs + `17` AI search tools behind one key). **Failed synchronous calls are not charged.**
+> **Pricing & Scope**: Pay-as-you-go USD with **no monthly subscription** and **no 50-domain Vertex AI Search cap** — **`$0.694 / 1K`** for `POST /api/v1/search` (`tool: "web"`, `"media"`, `"deep"` summaries, `"lens"`) and **`$1.39 / 1K`** for deep full-text / Data API `web/search` (`184` platforms / `1,914` Data & SEO/GEO APIs + `17` AI search tools behind one key). **Failed synchronous calls are not charged.**
 >
 > [API Docs](https://everyinfra.com/en/docs?ref=d1-cse-dropin-0101) · [Transparent USD Pricing](https://everyinfra.com/en/pricing?ref=d1-cse-dropin-0101) · [Remote MCP Setup](https://everyinfra.com/en/mcp-server?ref=d1-cse-dropin-0101) ([`.md`](https://everyinfra.com/en/mcp-server.md)) · [Instant $10 Prepaid Key (No Signup)](https://everyinfra.com/en/prepaid?ref=d1-cse-dropin-0101) · [Console](https://everyinfra.com/app?ref=d1-cse-dropin-0101)
 
@@ -80,7 +80,7 @@ python3 examples/google-cse-migration/check_cse_shutdown.py --api-key "$GOOGLE_C
 
 ## 4. Using a Remote MCP Server Instead (Claude Code / Cursor / Codex / VS Code)
 
-If you called Google CSE inside an AI agent loop, skip custom HTTP wrappers and connect EveryInfra's hosted Remote MCP server (`https://api.everyinfra.com/mcp`, `10` unified tools covering all `184` platforms / `1,913` APIs + `17` AI search tools):
+If you called Google CSE inside an AI agent loop, skip custom HTTP wrappers and connect EveryInfra's hosted Remote MCP server (`https://api.everyinfra.com/mcp`, `10` unified tools covering all `184` platforms / `1,914` APIs + `17` AI search tools):
 
 ```bash
 # Claude Code (one command)

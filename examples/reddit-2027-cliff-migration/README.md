@@ -2,7 +2,7 @@
 
 > **TL;DR**: Move read-only Reddit data pipelines off PRAW / Snoowrap / Reddit OAuth before the **`2027-01-12`** Reddit API cliff to EveryInfra **`POST https://api.everyinfra.com/api/v1/social`** (`platform: "reddit"`) in ~60 lines of zero-dependency Python or Node.js — or connect our hosted Remote MCP server (`https://api.everyinfra.com/mcp`) directly from Claude Code, Cursor, Codex, or VS Code.
 >
-> **Pricing & Scope**: **26 synchronous Reddit endpoints** behind one Bearer API key (part of EveryInfra's `184` platforms / `1,913` Data & SEO/GEO APIs + `17` AI search tools) — **24 standard endpoints at `$0.56–$0.79 / 1K`**, plus transparent pricing on 2 specialized endpoints (`user_comments` `$32.40 / 1K`, `painpoint` `$72.00 / 1K`). Pay-as-you-go USD, zero monthly subscription, per-call `max_cost_usd` guard, and **failed synchronous calls are not charged**.
+> **Pricing & Scope**: **26 synchronous Reddit endpoints** behind one Bearer API key (part of EveryInfra's `184` platforms / `1,914` Data & SEO/GEO APIs + `17` AI search tools) — **24 standard endpoints at `$0.56–$0.79 / 1K`**, plus transparent pricing on 2 specialized endpoints (`user_comments` `$32.40 / 1K`, `painpoint` `$72.00 / 1K`). Pay-as-you-go USD, zero monthly subscription, per-call `max_cost_usd` guard, and **failed synchronous calls are not charged**.
 >
 > [Reddit API Reference](https://everyinfra.com/en/reddit-api?ref=d1-rdt-mig) · [API Docs](https://everyinfra.com/en/docs?ref=d1-rdt-mig) · [Transparent USD Pricing](https://everyinfra.com/en/pricing?ref=d1-rdt-mig) · [Remote MCP Setup](https://everyinfra.com/en/mcp-server?ref=d1-rdt-mig) ([`.md`](https://everyinfra.com/en/mcp-server.md)) · [Instant $10 Prepaid Key (No Signup)](https://everyinfra.com/en/prepaid?ref=d1-rdt-mig) · [Console](https://everyinfra.com/app?ref=d1-rdt-mig)
 
@@ -71,7 +71,7 @@ node examples/reddit-2027-cliff-migration/reddit_adapter.mjs --action subreddit_
 
 ## 3. Remote MCP Server Option (Zero Wrapper Code for AI Agents)
 
-Connect EveryInfra's hosted Remote MCP server (`https://api.everyinfra.com/mcp`, `10` unified tools covering all `184` platforms / `1,913` APIs + `17` AI search tools):
+Connect EveryInfra's hosted Remote MCP server (`https://api.everyinfra.com/mcp`, `10` unified tools covering all `184` platforms / `1,914` APIs + `17` AI search tools):
 
 ```bash
 claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \

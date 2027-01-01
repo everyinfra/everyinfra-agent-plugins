@@ -1,6 +1,6 @@
 # DeepSeek Harness (`dsh`) + EveryInfra Remote MCP (`toolLoading: on-demand`)
 
-> **TL;DR**: Connect **DeepSeek Harness (`dsh v0.3+ / v0.4.0`)** to EveryInfra's hosted Remote MCP server (`https://api.everyinfra.com/mcp`) via `cordis.patch.yml` (`@deepseek-ai/dsh-mcp-client`) or the Desktop **Connectors** UI. Unlock **184 platforms / 1,913 Data & SEO/GEO APIs + 17 AI search tools** behind one Bearer API key with **`toolLoading: on-demand`** so tool schemas never bloat your context window.
+> **TL;DR**: Connect **DeepSeek Harness (`dsh v0.3+ / v0.4.0`)** to EveryInfra's hosted Remote MCP server (`https://api.everyinfra.com/mcp`) via `cordis.patch.yml` (`@deepseek-ai/dsh-mcp-client`) or the Desktop **Connectors** UI. Unlock **184 platforms / 1,914 Data & SEO/GEO APIs + 17 AI search tools** behind one Bearer API key with **`toolLoading: on-demand`** so tool schemas never bloat your context window.
 >
 > **Transparent USD Pricing**: Pay-as-you-go USD from **`$0.56 / 1K`** (`web` search `$0.694 / 1K`, zero monthly subscription, per-key spend caps & RPM limits). **Failed synchronous calls are not charged.**
 >
@@ -10,7 +10,7 @@
 
 ## Why `toolLoading: on-demand` in DeepSeek Harness
 
-- EveryInfra exposes **10 unified MCP tools** (`~3.5K` est. tokens total) instead of dumping 1,913 endpoint definitions into your prompt.
+- EveryInfra exposes **10 unified MCP tools** (`~3.5K` est. tokens total) instead of dumping 1,914 endpoint definitions into your prompt.
 - Setting **`toolLoading: on-demand`** inside `@deepseek-ai/dsh-mcp-client` defers tool schema loading in `dsh` until the agent actually needs web search, video transcripts, or platform data.
 - Tools mount under the `mcp__everyinfra__*` namespace (`everyinfra_search`, `everyinfra_call_api`, `everyinfra_list_capabilities`, `everyinfra_get_account`, etc.).
 

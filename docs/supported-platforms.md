@@ -1,6 +1,6 @@
-# EveryInfra Supported Platforms & Transparent USD Pricing (184 Platforms / 1,913 APIs)
+# EveryInfra Supported Platforms & Transparent USD Pricing (184 Platforms / 1,914 APIs)
 
-> Live snapshot verified on `2026-12-31` against `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` (**184 platforms**, **1,913 structured data & SEO/GEO capabilities** across **11 categories**: `Data APIs 164 / 1,841` + `SEO / GEO 20 / 72`, plus **17 separate AI search tools**). Pay-as-you-go USD from `$0.56 / 1,000` calls; **failed synchronous calls are not charged**.
+> Live snapshot verified on `2026-12-31` against `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` (**184 platforms**, **1,914 structured data & SEO/GEO capabilities** across **11 categories**: `Data APIs 164 / 1,842` + `SEO / GEO 20 / 72`, plus **17 separate AI search tools**). Pay-as-you-go USD from `$0.56 / 1,000` calls; **failed synchronous calls are not charged**.
 
 - **API Keys & Console**: [everyinfra.com/app](https://everyinfra.com/app?ref=d1-platforms-doc-b1)
 - **No-Signup Instant Key ($10+)**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-platforms-doc-b1)
@@ -8,7 +8,7 @@
 - **MCP Server Setup**: [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d1-platforms-doc-b1) (`https://api.everyinfra.com/mcp` API-key discovery: `10` tools; `/mcp/all` OAuth 2.1: `25` tools)
 - **Live Compact Catalog JSON**: `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`
 
-## Category Summary (11 Categories · 184 Platforms · 1,913 Structured APIs)
+## Category Summary (11 Categories · 184 Platforms · 1,914 Structured APIs)
 
 | Category | Platforms | Endpoints | From (USD / 1K) | Sample Platform Slugs |
 |---|---:|---:|---:|---|
@@ -24,7 +24,7 @@
 | **Maps & local** (`maps`) | 10 | 42 | `$0.56` | `amap`, `apple_maps`, `baidu_maps`, `bing_maps`, `dianping`, `duckduckgo_maps`, `google_maps_reviews`, `keeta` ... |
 | **SEO / GEO** (`ai_seo`) | 20 | 72 | `$0.56` | `ai_answers`, `backlinks`, `bing`, `chatgpt`, `copilot`, `duckduckgo`, `gemini`, `google_ads_transparency` ... |
 
-## Full Platform Directory (184 Platforms · 1,913 Endpoints)
+## Full Platform Directory (184 Platforms · 1,914 Endpoints)
 
 | Platform | Category | Endpoints | From (USD / 1K) | Sample Actions |
 |---|---|---:|---:|---|

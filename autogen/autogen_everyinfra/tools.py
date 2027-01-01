@@ -1,6 +1,6 @@
 """Microsoft AutoGen (`autogen-core`) async FunctionTools for EveryInfra.
 
-Covers 184 platforms (1,913 structured public data APIs), 17 live web search &
+Covers 184 platforms (1,914 structured public data APIs), 17 live web search &
 Markdown crawl tools ($0.69/1K, drop-in replacement for Google Custom Search
 JSON API), and 9 platform-native video transcript endpoints ($0.56/1K captions,
 $2.50/1K min long-video ASR).
@@ -183,7 +183,7 @@ def create_everyinfra_autogen_tools(
         url: Annotated[Optional[str], "Optional item/post/profile URL."] = None,
         extra_params_json: Annotated[Optional[str], "Optional JSON object string for additional endpoint parameters."] = None,
     ) -> str:
-        """Use when an agent needs structured public data from any of 184 platforms (1,913 APIs) without cookies or browser scraping."""
+        """Use when an agent needs structured public data from any of 184 platforms (1,914 APIs) without cookies or browser scraping."""
         params: Dict[str, Any] = {}
         if extra_params_json:
             parsed = json.loads(extra_params_json)
@@ -235,7 +235,7 @@ def create_everyinfra_autogen_tools(
         ),
         FunctionTool(
             everyinfra_social_data,
-            description="Use when you need structured public data across 184 platforms (1,913 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
+            description="Use when you need structured public data across 184 platforms (1,914 APIs incl. TikTok, YouTube, Instagram, Amazon, LinkedIn, Xiaohongshu, Pinduoduo).",
         ),
         FunctionTool(
             everyinfra_video_transcript,

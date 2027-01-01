@@ -2,7 +2,7 @@
 
 > **Countdown**: Reddit stops honoring unregistered/unapproved public Data API OAuth apps starting **January 12, 2027** (with remaining legacy access terminating in **March 2027**). Reddit's official migration target (**Devvit**) runs inside Reddit's sandbox and cannot execute external Python cron jobs, market monitors, or AI research pipelines.
 >
-> [`praw_dropin.py`](./praw_dropin.py) is a **zero-dependency, stdlib Python 3 read-only compatibility shim** that lets you swap `import praw` -> `import praw_dropin as praw` for public subreddit feeds, searches, posts, and comments via EveryInfra's hosted Reddit API (`184` platforms / `1,913` data APIs + `17` AI search tools, pure USD from `$0.56 / 1K`, **failed synchronous calls are not charged**).
+> [`praw_dropin.py`](./praw_dropin.py) is a **zero-dependency, stdlib Python 3 read-only compatibility shim** that lets you swap `import praw` -> `import praw_dropin as praw` for public subreddit feeds, searches, posts, and comments via EveryInfra's hosted Reddit API (`184` platforms / `1,914` data APIs + `17` AI search tools, pure USD from `$0.56 / 1K`, **failed synchronous calls are not charged**).
 >
 > [Reddit API Docs](https://everyinfra.com/en/reddit-api?ref=d1-praw-dropin-0112) · [API Docs](https://everyinfra.com/en/docs?ref=d1-praw-dropin-0112) · [USD Pricing](https://everyinfra.com/en/pricing?ref=d1-praw-dropin-0112) · [Instant $10 Key (No Signup)](https://everyinfra.com/en/prepaid?ref=d1-praw-dropin-0112) · [Remote MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-praw-dropin-0112)
 
