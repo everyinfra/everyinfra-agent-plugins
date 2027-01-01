@@ -10,6 +10,31 @@
 
 **状态：已准备、已本地校验；未提交、未上架。** 目录里的文件不代表 WorkBuddy 已审核或已发布。
 
+### 30 秒直连上手（免等商店审核 · 双轨立刻可用）
+
+无需等待 WorkBuddy 开放平台商店审核，现在即可通过 **自定义连接器** 30 秒接入万有引擎原厂服务（覆盖 **`184` 个平台 / `1,914` 项数据能力 + `17` 种 AI 搜索**，纯 USD 按次计费 `$0.56/1K` 起，**同步调用失败不收费**，零月费、零 QPS 提速卡）：
+
+1. 在 [EveryInfra 控制台](https://everyinfra.com/docs?ref=d1-wb-custom-0101) 创建 API Key（单 Key 支持设置美元消费上限与 RPM 速率限制）；
+2. 打开 WorkBuddy 客户端，点击左侧 **连接器** → 右上角 **自定义连接器**；
+3. 选择 **手动配置 MCP**，粘贴下方配置并替换 `YOUR_EVERYINFRA_API_KEY` 后保存即可使用：
+
+```json
+{
+  "mcpServers": {
+    "everyinfra": {
+      "type": "streamableHttp",
+      "url": "https://api-cn.everyinfra.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_EVERYINFRA_API_KEY"
+      },
+      "timeout": 100000
+    }
+  }
+}
+```
+
+> 配套中文技能：除连接器自带的 16 套技能外，也可配合 [SkillHub 原厂技能包](../skillhub/README.md) 通过 `skillhub install everyinfra-direct-data --dir ~/.workbuddy/skills/` 装入 WorkBuddy 技能目录。更多说明见 [MCP 接入文档](https://everyinfra.com/mcp-server?ref=d1-wb-custom-0101) 与 [公开价目表](https://everyinfra.com/pricing?ref=d1-wb-custom-0101)。
+
 ### 包含的连接器
 
 | 连接器（source） | 名称 | 开放的工具 | 技能 |
@@ -71,6 +96,27 @@ their own EveryInfra API key in WorkBuddy's form (`auth_mode: token`, stored on 
 only), and calls are billed to their EveryInfra account.
 
 **Status: prepared and validated locally; not submitted and not listed.**
+
+### 30-Second Direct Setup (Custom Connector — Works Immediately)
+
+You do not need to wait for WorkBuddy Open Platform listing review. Open **Connectors → Custom Connector → Configure MCP** in WorkBuddy and paste:
+
+```json
+{
+  "mcpServers": {
+    "everyinfra": {
+      "type": "streamableHttp",
+      "url": "https://api-cn.everyinfra.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_EVERYINFRA_API_KEY"
+      },
+      "timeout": 100000
+    }
+  }
+}
+```
+
+One API key unlocks **`184` platforms / `1,914` data capabilities + `17` AI search tools**, pay-as-you-go in USD from `$0.56/1K` calls where **failed synchronous calls are not charged**, with `$0/mo` minimum and no QPS boost fees ([Docs](https://everyinfra.com/en/docs?ref=d1-wb-custom-en-0101) · [Pricing](https://everyinfra.com/en/pricing?ref=d1-wb-custom-en-0101) · [Remote MCP](https://everyinfra.com/en/mcp-server?ref=d1-wb-custom-en-0101)).
 
 - `everyinfra` is the main connector: capability discovery, data calls and web search, with four
   workflow skills and twelve platform skills.

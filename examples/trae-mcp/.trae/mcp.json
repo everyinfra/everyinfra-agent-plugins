@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "everyinfra": {
+      "type": "http",
+      "url": "https://api-cn.everyinfra.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EVERYINFRA_API_KEY}"
+      }
+    }
+  }
+}
