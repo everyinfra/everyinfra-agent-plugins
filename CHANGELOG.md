@@ -5,7 +5,7 @@ All notable changes to this project are documented here. Versions follow Semanti
 ## [Unreleased]
 
 - `server.json` now carries the registry entry `com.everyinfra/everyinfra` 1.2.1. The old
-  `io.github.everyinfra/everyinfra` entry is deprecated in the official MCP Registry, and the Glama
+  the legacy personal-namespace MCP Registry entry entry is deprecated in the official MCP Registry, and the Glama
   links in the three READMEs point at the `com.everyinfra` connector.
 - Add the `everyinfra-cli` skill for the `everyinfra` command-line tool (PyPI `everyinfra` 0.3.0). The
   README's SDK section now points to the PyPI and npm packages instead of the v0.2.0 release
@@ -48,7 +48,7 @@ All notable changes to this project are documented here. Versions follow Semanti
   (`everyinfra_chat` or `POST /api/v1/chat/completions`), free for accounts that have topped up.
 - Remove the cleanup reference and cleanup examples from the README, skills, manifests and
   discovery files.
-- Update `server.json` for the official MCP Registry entry `io.github.everyinfra/everyinfra`
+- Update `server.json` for the official MCP Registry entry the legacy personal-namespace MCP Registry entry
   1.1.0; the API key placeholder now uses the `ei_` prefix.
 - Point documentation links to `https://everyinfra.com/en/docs`.
 - Detect `ei_` API keys and other secret-like tokens in the validator, and check public text against

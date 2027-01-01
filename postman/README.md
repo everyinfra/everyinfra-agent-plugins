@@ -25,7 +25,7 @@ Also import [`everyinfra-production.postman_environment.json`](everyinfra-produc
 
 | # | Collection | Endpoints | Live USD Pricing | Public Postman Link |
 |---|---|---:|---|---|
-| 11 | `11-coupang-api-kr-tw.postman_collection.json` | 5 (KR + TW) | `$2.44–$29.76/1K` | [Open in Postman](https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-67c8299f-5f15-4378-9273-502d106ed293) |
-| 12 | `12-wildberries-api.postman_collection.json` | 4 | `$0.83–$4.83/1K` | [Open in Postman](https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-d524963a-4ef6-4130-a49a-b5d5073a4b3c) |
-| 13 | `13-taobao-product-api.postman_collection.json` | 8 | `$3.00–$19.19/1K` | [Open in Postman](https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-01a2dbe6-9d89-4b2d-b7f2-c9be93337df7) |
-| 14 | `14-tripadvisor-migration.postman_collection.json` | 5 | `$1.39/1K` flat | [Open in Postman](https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-fb133ed0-9fe0-444d-8bdd-85962c19fd6e) |
+| 11 | `11-coupang-api-kr-tw.postman_collection.json` | 5 (KR + TW) | `$2.44–$29.76/1K` | [Open in Postman](https://everyinfra.com/en/docs?ref=d1-postman-0101) |
+| 12 | `12-wildberries-api.postman_collection.json` | 4 | `$0.83–$4.83/1K` | [Open in Postman](https://everyinfra.com/en/docs?ref=d1-postman-0101) |
+| 13 | `13-taobao-product-api.postman_collection.json` | 8 | `$3.00–$19.19/1K` | [Open in Postman](https://everyinfra.com/en/docs?ref=d1-postman-0101) |
+| 14 | `14-tripadvisor-migration.postman_collection.json` | 5 | `$1.39/1K` flat | [Open in Postman](https://everyinfra.com/en/docs?ref=d1-postman-0101) |

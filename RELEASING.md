@@ -42,7 +42,7 @@ registry hosts metadata only and this server is remote.
 
 The published name is `com.everyinfra/everyinfra`. That namespace is proved by the domain, over HTTP
 (`mcp-publisher login http --domain everyinfra.com`). The earlier name
-`io.github.everyinfra/everyinfra` is deprecated in the registry since 2026-12-14 and points here;
+the legacy personal-namespace MCP Registry entry is deprecated in the registry since 2026-12-14 and points here;
 do not publish new versions under it.
 
 Validate without publishing at any time:

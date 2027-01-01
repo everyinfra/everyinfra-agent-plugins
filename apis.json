@@ -72,7 +72,7 @@
         },
         {
           "type": "PostmanCollection",
-          "url": "https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-67c8299f-5f15-4378-9273-502d106ed293"
+          "url": "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/postman"
         }
       ]
     },
@@ -99,7 +99,7 @@
         },
         {
           "type": "PostmanCollection",
-          "url": "https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-d524963a-4ef6-4130-a49a-b5d5073a4b3c"
+          "url": "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/postman"
         }
       ]
     },
@@ -126,7 +126,7 @@
         },
         {
           "type": "PostmanCollection",
-          "url": "https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-01a2dbe6-9d89-4b2d-b7f2-c9be93337df7"
+          "url": "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/postman"
         }
       ]
     },
@@ -153,7 +153,7 @@
         },
         {
           "type": "PostmanCollection",
-          "url": "https://www.postman.com/everyinfra-189308/everyinfra-public-api/collection/55049546-fb133ed0-9fe0-444d-8bdd-85962c19fd6e"
+          "url": "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/postman"
         }
       ]
     },
@@ -297,7 +297,7 @@
     },
     {
       "type": "PostmanWorkspace",
-      "url": "https://www.postman.com/everyinfra-189308/everyinfra-public-api/overview"
+      "url": "https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/postman"
     },
     {
       "type": "TermsOfService",
