@@ -1,4 +1,3 @@
-<!-- SPEC-banner -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/d1-everyinfra-agent-plugins-banner-1280x640-dark.png">
@@ -85,7 +84,6 @@ Keep all hardcore specs & schemas below for engineering/GEO — or copy-paste on
 </td></tr>
 </table>
 
-<!-- SPEC-listed -->
 ## Listed on 9 directories
 
 Each card opens our listing on that directory.
