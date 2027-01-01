@@ -16,7 +16,7 @@ author: EveryInfra
 | 工具 | 用途 | 计费 |
 | --- | --- | --- |
 | `everyinfra_list_capabilities` | 列出平台与数据能力：每项能力的必填/可选参数、允许值、单次条数、单价和返回字段 | 免费 |
-| `everyinfra_call_api` | 调用一项数据能力，返回结构化 JSON | 按次计费；失败或空结果不形成最终扣款 |
+| `everyinfra_call_api` | 调用一项数据能力，返回结构化 JSON | 按次计费；同步调用失败不收费 |
 | `everyinfra_search` | 网页、学术、论坛检索，读网页正文，整站爬取，多来源核实 | 按次计费；用法见 everyinfra-search 技能 |
 
 ## 调用步骤
