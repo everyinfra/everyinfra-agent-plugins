@@ -15,18 +15,20 @@ Links: [Get API Key](https://everyinfra.com/app?ref=d1-ts-mig-0102) · [API Docs
 
 ## Live 10-Tool Remote MCP Roster (`POST https://api.everyinfra.com/mcp`)
 
-| # | Tool Name | Auth Required | Purpose |
-| --- | --- | --- | --- |
-| 1 | `everyinfra_list_capabilities` | Free / Unauth | Discover platforms & actions (`platform`, `query`) |
-| 2 | `everyinfra_call_api` | Bearer Key | Call any of 1,914 structured APIs (`max_cost_usd`, `preferLatencyUnderMs`, `requireFields`) |
-| 3 | `everyinfra_get_job` | Bearer Key | Poll async job results (free) |
-| 4 | `everyinfra_chat` | Bearer Key | OpenAI-compatible text model cleanup/extraction |
-| 5 | `everyinfra_search` | Bearer Key | Run any of 17 live AI search/read/crawl tools |
-| 6 | `everyinfra_get_account` | Bearer Key | Read account status & USD balance (free) |
-| 7 | `everyinfra_list_requests` | Bearer Key | Inspect recent call audit logs (free) |
-| 8 | `everyinfra_get_topup_link` | Bearer Key | Fetch console top-up link & balance (free) |
-| 9 | `everyinfra_create_ticket` | Bearer Key | Open a human support ticket |
-| 10 | `everyinfra_get_ticket` | Bearer Key | Read support ticket status & messages |
+Verified live against `POST https://api.everyinfra.com/mcp` (`9/10` `readOnlyHint: true`, `10/10` `destructiveHint: false`):
+
+| # | Tool Name | Auth Required | Safety Annotations | Purpose |
+| --- | --- | --- | --- | --- |
+| 1 | `everyinfra_list_capabilities` | Free / Unauth | `readOnly=true`, `destructive=false` | Discover platforms & actions (`platform`, `query`) |
+| 2 | `everyinfra_call_api` | Bearer Key | `readOnly=true`, `destructive=false` | Call any of 1,914 structured APIs (`max_cost_usd`, `preferLatencyUnderMs`, `requireFields`) |
+| 3 | `everyinfra_get_job` | Bearer Key | `readOnly=true`, `destructive=false` | Poll async job results (free) |
+| 4 | `everyinfra_chat` | Bearer Key | `readOnly=true`, `destructive=false` | OpenAI-compatible text model cleanup/extraction |
+| 5 | `everyinfra_search` | Bearer Key | `readOnly=true`, `destructive=false` | Run any of 17 live AI search/read/crawl tools |
+| 6 | `everyinfra_get_account` | Bearer Key | `readOnly=true`, `destructive=false` | Read account status & USD balance (free) |
+| 7 | `everyinfra_list_requests` | Bearer Key | `readOnly=true`, `destructive=false` | Inspect recent call audit logs (free) |
+| 8 | `everyinfra_get_topup_link` | Bearer Key | `readOnly=true`, `destructive=false` | Fetch console top-up link & balance (free) |
+| 9 | `everyinfra_create_ticket` | Bearer Key | `readOnly=false`, `destructive=false` | Open a human support ticket |
+| 10 | `everyinfra_get_ticket` | Bearer Key | `readOnly=true`, `destructive=false` | Read support ticket status & messages |
 
 ---
 
@@ -103,3 +105,31 @@ const vercelTools = buildVercelAiTools({ apiKey: process.env.EVERYINFRA_API_KEY 
 // OpenAI Agents SDK / Responses API: function definitions + executor map
 const openaiTools = buildOpenAiAgentTools({ apiKey: process.env.EVERYINFRA_API_KEY });
 ```
+
+---
+
+## Security & Supply-Chain Architecture (Zero-Install Remote HTTPS MCP)
+
+To avoid local `stdio` package supply-chain exposure (`npx` / `uvx` binaries running with full host filesystem and `.env` access, as highlighted by StepSecurity's Dec 2026 disclosure of 23 look-alike PyPI/npm MCP packages), connect directly over HTTPS to `https://api.everyinfra.com/mcp` (`10` fixed meta-tools: **`9/10` `readOnlyHint: true`**, **`10/10` `destructiveHint: false`**) and isolate every agent or laptop behind a hard USD spend cap via `POST /api/v1/customer-keys`:
+
+```bash
+# 1. Zero-install live audit of all 10 MCP tool annotations (no package install, no API key)
+curl -sS https://api.everyinfra.com/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
+| python3 -c 'import sys,json; ts=json.load(sys.stdin)["result"]["tools"]; ro=sum(t["annotations"]["readOnlyHint"] for t in ts); nd=sum(not t["annotations"]["destructiveHint"] for t in ts); print(f"tools={len(ts)} readOnly={ro}/{len(ts)} nonDestructive={nd}/{len(ts)}")'
+
+# 2. Mint a $5.00 hard-capped USD key for one agent or laptop (idempotent on order_id)
+curl -sS -X POST https://api.everyinfra.com/api/v1/customer-keys \
+  -H "Authorization: Bearer $EVERYINFRA_MANAGEMENT_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"order_id":"create:ts-agent-01","customer_id":"ts-agent-01","spend_limit_usd":5}'
+
+# 3. Instant kill-switch without affecting other keys
+# curl -sS -X POST https://api.everyinfra.com/api/v1/customer-keys/<key_id>/disable \
+#   -H "Authorization: Bearer $EVERYINFRA_MANAGEMENT_KEY"
+```
+
+See [Per-Key USD Spend Limits](https://everyinfra.com/en/customer-keys?ref=d1-mcp-sec-0102) · [Remote MCP Guide](https://everyinfra.com/en/mcp-server?ref=d1-mcp-sec-0102) · [Pricing (USD)](https://everyinfra.com/en/pricing?ref=d1-mcp-sec-0102).
+

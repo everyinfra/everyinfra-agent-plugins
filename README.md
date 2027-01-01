@@ -202,6 +202,44 @@ Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via
 
 Plugin install for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code: see [Plugin install by host](#plugin-install-by-host).
 
+## Security & Supply-Chain Architecture
+
+Following the December 2026 StepSecurity supply-chain disclosure (`HN#51146525`, 23 look-alike PyPI/npm packages impersonating MCP servers to target local developer secrets), teams evaluating MCP data tools should separate **privilege boundary** from **open-source authorship**: legitimate open-source MCP maintainers are not the issue—running unverified local `stdio` binaries (`npx` / `uvx`) with full host permissions simply to fetch public web or social data is unnecessary attack surface.
+
+EveryInfra's hosted Remote MCP is designed for **zero-install, least-privilege data access** across **184 platforms / 1,914 structured APIs + 17 live AI search tools** (pure pay-as-you-go USD; **Failed synchronous calls are not charged**; operated by **EveryInfra LLC**):
+
+| Security Control | EveryInfra Hosted Remote HTTPS MCP | Why It Matters |
+| --- | --- | --- |
+| **Zero Local Package Install** | Pure Streamable HTTP (`https://api.everyinfra.com/mcp` · China Mainland Direct `https://api-cn.everyinfra.com/mcp`) | Zero `npx` / `uvx` binary execution on developer laptops; remote endpoint cannot read `.env`, `~/.ssh`, local files, or clipboard |
+| **10 Fixed Meta-Tools & Safety Annotations** | **`9/10` `readOnlyHint: true`** · **`10/10` `destructiveHint: false`** (only `everyinfra_create_ticket` sets `readOnlyHint: false`) | Predictable, auditable tool surface (`~15 KB` unauthenticated `tools/list`) with zero destructive host or account operations |
+| **Per-Key Hard USD Spend Caps** | `POST /api/v1/customer-keys` (`order_id`, `customer_id`, `spend_limit_usd`) + instant `POST /api/v1/customer-keys/{key_id}/disable` | Isolate every developer laptop, CI job, or agent to a hard USD ceiling (e.g. `$5.00`) without exposing your main balance |
+| **Per-Call Budget Guard** | Top-level `max_cost_usd` on `everyinfra_call_api` & `POST /api/v1/social` | Rejects runaway pagination or expensive queries before execution (`HTTP 422 max_cost_exceeded`) |
+
+### Verify Live Tool Annotations With Zero Install
+
+Inspect all 10 live meta-tools and their `readOnlyHint` / `destructiveHint` flags directly over HTTPS without installing any package or passing an API key:
+
+```bash
+curl -sS https://api.everyinfra.com/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
+| python3 -c 'import sys,json; ts=json.load(sys.stdin)["result"]["tools"]; ro=sum(t["annotations"]["readOnlyHint"] for t in ts); nd=sum(not t["annotations"]["destructiveHint"] for t in ts); print(f"tools={len(ts)} readOnly={ro}/{len(ts)} nonDestructive={nd}/{len(ts)}")'
+```
+
+### Mint a Hard-Capped USD Key for Any Agent or Laptop
+
+Keep `$EVERYINFRA_MANAGEMENT_KEY` strictly on your backend (it cannot call data endpoints) and issue a `$5.00` hard-capped key per developer or agent:
+
+```bash
+curl -sS -X POST https://api.everyinfra.com/api/v1/customer-keys \
+  -H "Authorization: Bearer $EVERYINFRA_MANAGEMENT_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"order_id":"create:agent-dev01","customer_id":"dev-laptop-01","spend_limit_usd":5}'
+```
+
+Learn more: [Remote MCP Security & Setup](https://everyinfra.com/en/mcp-server?ref=d1-mcp-sec-0102) · [Per-Key USD Spend Limits](https://everyinfra.com/en/customer-keys?ref=d1-mcp-sec-0102) · [Instant $10 Prepaid USD Key](https://everyinfra.com/en/prepaid?ref=d1-mcp-sec-0102) · [OpenAPI Spec](https://api.everyinfra.com/openapi.json)
+
 ## Community
 
 [<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram: Everyinfra bot](https://t.me/everyinfra_bot) · [Issues](https://github.com/everyinfra/everyinfra-agent-plugins/issues) · [Pricing](https://everyinfra.com/en/pricing?ref=d1-plugin-price-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=community_pricing)
