@@ -1,0 +1,13 @@
+{
+  "name": "@everyinfra/ts-agent-migration-mcp-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency TypeScript/Node.js starter for EveryInfra Remote MCP (10 live tools), Vercel AI SDK, OpenAI Agents SDK, and SerpApi / TwitterAPI.io 410 / Xiaohongshu migrations.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/migration.test.mjs"
+  }
+}

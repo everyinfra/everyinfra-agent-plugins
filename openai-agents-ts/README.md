@@ -1,6 +1,6 @@
 # `@everyinfra/openai-tools` — Official OpenAI Responses API & Agents JS/TS Toolkit
 
-Zero-dependency TypeScript / Node.js toolkit connecting **OpenAI Responses API**, **Chat Completions**, and **OpenAI Agents JS/TS SDK** to **EveryInfra** — **156 platforms / 1,595 structured APIs**, **17 live search tools**, **TwitterAPI.io HTTP 410 drop-in X endpoints**, **clean web Markdown reader/crawler**, and **9-platform vertical video transcripts**.
+Zero-dependency TypeScript / Node.js toolkit connecting **OpenAI Responses API**, **Chat Completions**, and **OpenAI Agents JS/TS SDK** to **EveryInfra** — **184 platforms / 1,914 structured APIs**, **17 live search tools**, **TwitterAPI.io HTTP 410 drop-in X endpoints**, **clean web Markdown reader/crawler**, and **9-platform vertical video transcripts**. Failed synchronous calls are not charged.
 
 - Pay-as-you-go USD from **$0.56 / 1K calls** (per-key USD spend caps & RPM limits).
 - Automatic `Idempotency-Key`, 429/502/503/504 exponential backoff, and async `job_id` polling.

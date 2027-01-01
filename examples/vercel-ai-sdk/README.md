@@ -2,7 +2,7 @@
 
 Connect **Vercel AI SDK** (`generateText` / `streamText` + `experimental_createMCPClient`) directly to **EveryInfra Hosted Remote MCP** (`https://api.everyinfra.com/mcp`) for structured public web data across **184 platforms (1,914 APIs, 11 categories)** and **17 standalone web search / read / map / crawl tools** under one Bearer API key.
 
-- **Remote MCP Endpoint (Streamable HTTP)**: `https://api.everyinfra.com/mcp` (`10` unified tools, `~3.5K` est. tokens; Official MCP Registry `com.everyinfra/everyinfra@1.2.8`)
+- **Remote MCP Endpoint (Streamable HTTP)**: `https://api.everyinfra.com/mcp` (`10` unified tools, `~3.5K` est. tokens; Official MCP Registry `com.everyinfra/everyinfra@1.2.18`)
 - **Free Live Compact Catalog (No Key)**: `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`
 - **Agent Auth Guide**: [https://everyinfra.com/auth.md](https://everyinfra.com/auth.md)
 - **Get API Key**: [Console](https://everyinfra.com/app?ref=d1-vercel-mcp-b1&ui_locales=en) · [Instant $10 Prepaid Key](https://everyinfra.com/en/prepaid?ref=d1-vercel-mcp-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-vercel-mcp-b1)
