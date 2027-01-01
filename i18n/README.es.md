@@ -1,12 +1,12 @@
 [![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
 
-<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Datos públicos de 184 plataformas (1,913 APIs), transcripciones de vídeo y 17 herramientas de búsqueda para agentes de IA" src="../assets/banner-es.jpg" width="100%"></p>
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Datos públicos de 184 plataformas (1,914 APIs), transcripciones de vídeo y 17 herramientas de búsqueda para agentes de IA" src="../assets/banner-es.jpg" width="100%"></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/hero-es-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/hero-es-light.svg">
-    <img alt="Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1,913 APIs de datos en 184 plataformas." src="../assets/hero-es-light.svg" width="100%">
+    <img alt="Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1,914 APIs de datos en 184 plataformas." src="../assets/hero-es-light.svg" width="100%">
   </picture>
 </p>
 
@@ -26,7 +26,7 @@
 
 # Servidor MCP y plugin para agentes de EveryInfra
 
-Una clave de API y un endpoint MCP para datos públicos de la web: **1,913 APIs de datos en 184 plataformas**, transcripciones nativas de vídeo en 9 plataformas ($0.56/1K subtítulos nativos; $2.50/1K min ASR) y 17 herramientas de búsqueda web. Desde $0.56 por 1.000 llamadas.
+Una clave de API y un endpoint MCP para datos públicos de la web: **1,914 APIs de datos en 184 plataformas**, transcripciones nativas de vídeo en 9 plataformas ($0.56/1K subtítulos nativos; $2.50/1K min ASR) y 17 herramientas de búsqueda web. Desde $0.56 por 1.000 llamadas.
 
 <table>
 <tr><th width="50%">Sin EveryInfra</th><th width="50%">Con EveryInfra</th></tr>
