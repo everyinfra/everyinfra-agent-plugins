@@ -2,13 +2,13 @@ identity:
   name: web_crawler
   author: everyinfra
   label:
-    en_US: Web Markdown Reader & Crawler ($0.69/1K)
-    zh_Hans: 网页 Markdown 抓取与整站爬取（$0.69/1K）
+    en_US: Web Page Reader, Crawler & Screenshot
+    zh_Hans: 网页 Markdown 抓取、整站爬取与截图
 description:
   human:
-    en_US: "Extract clean Markdown from any URL (read), list site URLs (map), or crawl multiple docs pages (crawl) at $0.69/1K — drop-in replacement for Firecrawl v1 HTTP 410."
-    zh_Hans: "将任意网页提取为干净 Markdown（read）、获取整站链接树（map）或按自然语言条件多页爬取（crawl），$0.69/1K 零本地浏览器。"
-  llm: "Use when you need clean Markdown from a webpage URL (read), a site URL list (map), or a multi-page docs crawl (crawl) at $0.69/1K without a headless browser."
+    en_US: "Extract clean Markdown from any URL (read), list site URLs (map), crawl multiple pages (crawl), or capture a live browser screenshot via web_reader/screenshot (screenshot) — no local headless browser required. Failed synchronous calls are not charged."
+    zh_Hans: "将任意公开网页提取为干净 Markdown（read）、获取整站链接树（map）、按自然语言条件多页爬取（crawl）或调用 web_reader/screenshot 截取网页快照（screenshot），零本地浏览器，同步调用失败不收费。"
+  llm: "Use when you need clean Markdown from a webpage URL (read), a site URL list (map), a multi-page docs crawl (crawl), or a live webpage screenshot (screenshot) via EveryInfra without a local browser."
 parameters:
   - name: url
     type: string
@@ -17,9 +17,9 @@ parameters:
       en_US: Target URL
       zh_Hans: 目标网址
     human_description:
-      en_US: "Target webpage or site root URL."
-      zh_Hans: "目标网页或站点根地址。"
-    llm_description: "Full webpage or site root URL to read, map, or crawl."
+      en_US: "Target public webpage or site root URL."
+      zh_Hans: "目标公开网页或站点根地址。"
+    llm_description: "Full public webpage or site root URL to read, map, crawl, or screenshot."
     form: llm
   - name: mode
     type: select
@@ -29,23 +29,27 @@ parameters:
       en_US: Extraction Mode
       zh_Hans: 提取模式
     human_description:
-      en_US: "Choose read (single-page Markdown), map (site URL list), or crawl (multi-page filtered crawl)."
-      zh_Hans: "选择 read（单页 Markdown）、map（整站 URL 列表）或 crawl（多页筛选爬取）。"
-    llm_description: "Extraction mode: read, map, or crawl."
+      en_US: "Choose read (single-page Markdown), map (site URL list), crawl (multi-page filtered crawl), or screenshot (web_reader/screenshot image capture)."
+      zh_Hans: "选择 read（单页 Markdown）、map（整站 URL 列表）、crawl（多页筛选爬取）或 screenshot（web_reader/screenshot 网页截图）。"
+    llm_description: "Extraction mode: read, map, crawl, or screenshot."
     form: llm
     options:
       - value: read
         label:
-          en_US: Read Page as Markdown
+          en_US: Read Page as Markdown (read)
           zh_Hans: 单页转 Markdown (read)
       - value: map
         label:
-          en_US: Map Site URLs
+          en_US: Map Site URLs (map)
           zh_Hans: 整站链接地图 (map)
       - value: crawl
         label:
-          en_US: Crawl Multiple Pages
+          en_US: Crawl Multiple Pages (crawl)
           zh_Hans: 多页整站爬取 (crawl)
+      - value: screenshot
+        label:
+          en_US: Capture Webpage Screenshot (web_reader/screenshot)
+          zh_Hans: 网页实时截图 (web_reader/screenshot)
   - name: num
     type: number
     required: false

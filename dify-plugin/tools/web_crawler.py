@@ -9,7 +9,7 @@ from dify_plugin.entities.tool import ToolInvokeMessage
 
 from tools._client import request_everyinfra
 
-ALLOWED_MODES = {"read", "map", "crawl"}
+ALLOWED_MODES = {"read", "map", "crawl", "screenshot"}
 
 
 class WebCrawlerTool(Tool):
@@ -22,20 +22,34 @@ class WebCrawlerTool(Tool):
         if mode not in ALLOWED_MODES:
             raise ValueError(f"Unsupported web_crawler mode: {mode}")
 
-        params: dict[str, Any] = {"url": target_url}
-        raw_num = tool_parameters.get("num")
-        if raw_num is not None and str(raw_num).strip() and mode in {"map", "crawl"}:
-            params["num"] = int(float(raw_num))
-        instructions = str(tool_parameters.get("instructions", "") or "").strip()
-        if instructions and mode == "crawl":
-            params["instructions"] = instructions
+        if mode == "screenshot":
+            result = request_everyinfra(
+                api_key=api_key,
+                method="POST",
+                path="/api/v1/social",
+                body={
+                    "platform": "web_reader",
+                    "action": "screenshot",
+                    "params": {"url": target_url},
+                },
+                auto_poll=True,
+            )
+        else:
+            params: dict[str, Any] = {"url": target_url}
+            raw_num = tool_parameters.get("num")
+            if raw_num is not None and str(raw_num).strip() and mode in {"map", "crawl"}:
+                params["num"] = int(float(raw_num))
+            instructions = str(tool_parameters.get("instructions", "") or "").strip()
+            if instructions and mode == "crawl":
+                params["instructions"] = instructions
 
-        result = request_everyinfra(
-            api_key=api_key,
-            method="POST",
-            path="/api/v1/search",
-            body={"tool": mode, "params": params},
-            auto_poll=True,
-        )
+            result = request_everyinfra(
+                api_key=api_key,
+                method="POST",
+                path="/api/v1/search",
+                body={"tool": mode, "params": params},
+                auto_poll=True,
+            )
+
         yield self.create_json_message(result)
         yield self.create_text_message(json.dumps(result, ensure_ascii=False))

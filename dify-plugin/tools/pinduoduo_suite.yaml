@@ -6,8 +6,8 @@ identity:
     zh_Hans: 拼多多实时数据套件
 description:
   human:
-    en_US: "Run Pinduoduo sync APIs without cookies: product search ($5.56/1K), buyer reviews ($16.67/1K), 10B subsidy check ($6.00/1K), shop info/products ($6.00/1K), and trending searches ($3.00/1K)."
-    zh_Hans: "免 Cookie 调用拼多多实时同步接口：商品搜索（$5.56/1K）、买家评价（$16.67/1K）、百亿补贴核验（$6.00/1K）、店铺与在售商品（$6.00/1K）及热搜词（$3.00/1K）。"
+    en_US: "Run Pinduoduo sync APIs without cookies: product search ($5.56/1K), buyer reviews ($16.67/1K), 10B subsidy check ($6.00/1K), shop info ($6.00/1K), shop products ($5.56/1K), and trending searches ($3.00/1K)."
+    zh_Hans: "免 Cookie 调用拼多多实时同步接口：商品搜索（$5.56/1K）、买家评价（$16.67/1K）、百亿补贴核验（$6.00/1K）、店铺信息（$6.00/1K）、在售商品（$5.56/1K）及热搜词（$3.00/1K）。"
   llm: "Use when you need structured Pinduoduo (拼多多) e-commerce data without cookies: search, reviews, subsidy_check, shop_info, shop_products, or trending_searches."
 parameters:
   - name: scenario
@@ -41,8 +41,8 @@ parameters:
           zh_Hans: 店铺信息 ($6.00/1K)
       - value: shop_products
         label:
-          en_US: Shop Products ($6.00/1K)
-          zh_Hans: 店铺商品列表 ($6.00/1K)
+          en_US: Shop Products ($5.56/1K)
+          zh_Hans: 店铺商品列表 ($5.56/1K)
       - value: trending_searches
         label:
           en_US: Trending Searches ($3.00/1K)

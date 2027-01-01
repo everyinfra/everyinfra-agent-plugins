@@ -3,11 +3,11 @@ identity:
   author: everyinfra
   label:
     en_US: Xiaohongshu (RedNote) 6-Scenario Suite
-    zh_Hans: 小红书 6 大高频场景套件（21 项同步接口）
+    zh_Hans: 小红书 6 大高频场景套件（23 项同步接口）
 description:
   human:
-    en_US: "Run Xiaohongshu (RedNote) sync APIs without cookies or login: note search ($5.56/1K), comments_batch export ($5.56/1K), Pugongying pgy_content_square ($16.00/1K), brand/creator discovery, product selection & reviews."
-    zh_Hans: "免 Cookie 免登录调用小红书 21 项同步接口：笔记搜索（$5.56/千次）、comments_batch 批量评论导出、蒲公英 pgy_content_square 达人筛选（$16.00/千次）、品牌达人搜索与商品选品。"
+    en_US: "Run Xiaohongshu (RedNote) sync APIs (23 endpoints) without cookies or login: note search ($5.56/1K), comments_batch export ($5.56/1K), Pugongying pgy_content_square ($16.00/1K), brand/creator discovery, product selection & reviews."
+    zh_Hans: "免 Cookie 免登录调用小红书 23 项同步接口：笔记搜索（$5.56/千次）、comments_batch 批量评论导出、蒲公英 pgy_content_square 达人筛选（$16.00/千次）、品牌达人搜索与商品选品。"
   llm: "Query Xiaohongshu (RedNote) notes, batch comments (comments_batch), Pugongying creators (pgy_content_square), creators/brands (search_users), marketplace products (product_search), or product reviews."
 parameters:
   - name: scenario
