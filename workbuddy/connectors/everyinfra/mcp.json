@@ -10,8 +10,9 @@
       "disabledTools": [
         "everyinfra_get_job",
         "everyinfra_chat",
-        "everyinfra_list_captcha_types",
-        "everyinfra_solve_captcha",
+        "everyinfra_get_account",
+        "everyinfra_list_requests",
+        "everyinfra_get_topup_link",
         "everyinfra_account",
         "everyinfra_usage",
         "everyinfra_requests",

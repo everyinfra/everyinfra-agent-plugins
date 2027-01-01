@@ -52,7 +52,7 @@ test("attaches Bearer Authorization when EVERYINFRA_API_KEY is set", async () =>
   assert.equal(authHeader, "Bearer ei_test_mcp");
 });
 
-test("returns JSON-RPC error object on upstream HTTP error", async () => {
+test("returns JSON-RPC error object on remote MCP HTTP error", async () => {
   const bridge = new McpStdioBridge({
     fetchImpl: async () => new Response("rate limited", { status: 429 }),
   });

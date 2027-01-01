@@ -75,7 +75,7 @@ export class McpStdioBridge {
             id: message.id,
             error: {
               code: -32000,
-              message: `Upstream MCP HTTP ${res.status}: ${text.slice(0, 300)}`,
+              message: `Remote MCP HTTP ${res.status}: ${text.slice(0, 300)}`,
             },
           },
         ];
