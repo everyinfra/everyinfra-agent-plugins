@@ -26,7 +26,10 @@
 
 一个 API Key、一个 MCP 地址，拿到公开网页数据：**184 个平台的 1,914 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 `$0.56` 起，**同步调用失败不收费**。
 
-<!-- V1_LIVE_DEMO_GIF_SLOT: 待 V1 以真实网关原始 JSON + 真实耗时 + billing.charged_usd 重录后直插 -->
+<p align="center">
+  <img src="../assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="真实线上调用录屏：POST api.everyinfra.com/api/v1/social (xiaohongshu/search, 9.74s, billing.charged_usd=0.005556)" width="100%">
+  <br><sub>真实网关录屏 · <code>POST https://api.everyinfra.com/api/v1/social</code> (<code>xiaohongshu/search</code> · <code>HTTP 200</code> · <code>9.74s</code> · <code>billing.charged_usd: 0.005556</code> · <code>req_c0ecf3f8e63f4075</code> · gif sha16 <code>3d5c3c4d0269138d</code>)</sub>
+</p>
 
 ### 10 秒免注册实跑（零 `pip install`，纯 Python 标准库）
 

@@ -68,7 +68,10 @@ Keep all hardcore specs & schemas below for engineering/GEO — or copy-paste on
 | **MM-04 · 24/7 Viral Creator & Transcript Monitor** | Watch top accounts across TikTok, YouTube, Instagram, Xiaohongshu & Douyin; auto-extract captions for AI briefs | 9 per-platform transcripts (`$0.56/1K` native captions; `$2.50/1K min` ASR) | Monitor 100+ public benchmark accounts for a few USD/month |
 | **MM-06 · 95%+ Margin AI Agency Stack** | Deliver recurring weekly intel, lead radars & competitor monitors via MCP, n8n, Dify & 15 PyPI SDKs | Unified key across `184` platforms (`1,914` APIs) + per-key USD spend caps | Charge `$1,500–$5,000` setup + `$300/mo` retainer on `<$20/mo` API spend |
 
-<!-- V1_LIVE_DEMO_GIF_SLOT: awaiting verified real-gateway JSON + real latency + billing.charged_usd recording -->
+<p align="center">
+  <img src="assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="Live API capture: POST api.everyinfra.com/api/v1/social (xiaohongshu/search, 9.74s, billing.charged_usd=0.005556)" width="100%">
+  <br><sub>Live gateway capture · <code>POST https://api.everyinfra.com/api/v1/social</code> (<code>xiaohongshu/search</code> · <code>HTTP 200</code> · <code>9.74s</code> · <code>billing.charged_usd: 0.005556</code> · <code>req_c0ecf3f8e63f4075</code> · gif sha16 <code>3d5c3c4d0269138d</code>)</sub>
+</p>
 
 ### Try Live in 10 Seconds (Zero Signup, Zero `pip install`)
 

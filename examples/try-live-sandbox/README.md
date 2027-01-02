@@ -1,6 +1,9 @@
 # 1-Click Zero-Signup Live Sandbox Runner (`examples/try-live-sandbox`)
 
-<!-- V1_LIVE_DEMO_GIF_SLOT: awaiting verified real-gateway JSON + real latency + billing.charged_usd recording -->
+<p align="center">
+  <img src="../../assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="Live API capture: POST api.everyinfra.com/api/v1/social (xiaohongshu/search, 9.74s, billing.charged_usd=0.005556)" width="100%">
+  <br><sub>Live gateway capture · <code>POST https://api.everyinfra.com/api/v1/social</code> (<code>xiaohongshu/search</code> · <code>HTTP 200</code> · <code>9.74s</code> · <code>billing.charged_usd: 0.005556</code> · <code>req_c0ecf3f8e63f4075</code> · gif sha16 <code>3d5c3c4d0269138d</code>)</sub>
+</p>
 
 Run a real structured EveryInfra API request in under 10 seconds using **Python 3 standard library only** (zero `pip install`, zero signup):
 
