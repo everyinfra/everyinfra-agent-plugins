@@ -26,9 +26,7 @@
 
 一个 API Key、一个 MCP 地址，拿到公开网页数据：**184 个平台的 1,914 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 `$0.56` 起，**同步调用失败不收费**。
 
-<p align="center">
-  <img src="../assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="EveryInfra MCP 10 秒免 Cookie 实跑小红书结构化 JSON 演示" width="100%">
-</p>
+<!-- V1_LIVE_DEMO_GIF_SLOT: 待 V1 以真实网关原始 JSON + 真实耗时 + billing.charged_usd 重录后直插 -->
 
 ### 10 秒免注册实跑（零 `pip install`，纯 Python 标准库）
 

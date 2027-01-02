@@ -1,8 +1,6 @@
 # 1-Click Zero-Signup Live Sandbox Runner (`examples/try-live-sandbox`)
 
-<p align="center">
-  <img src="../../assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="EveryInfra MCP live demo: zero-cookie Xiaohongshu & structured JSON in 10 seconds" width="100%">
-</p>
+<!-- V1_LIVE_DEMO_GIF_SLOT: awaiting verified real-gateway JSON + real latency + billing.charged_usd recording -->
 
 Run a real structured EveryInfra API request in under 10 seconds using **Python 3 standard library only** (zero `pip install`, zero signup):
 

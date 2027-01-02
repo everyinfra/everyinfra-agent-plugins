@@ -68,9 +68,7 @@ Keep all hardcore specs & schemas below for engineering/GEO — or copy-paste on
 | **MM-04 · 24/7 Viral Creator & Transcript Monitor** | Watch top accounts across TikTok, YouTube, Instagram, Xiaohongshu & Douyin; auto-extract captions for AI briefs | 9 per-platform transcripts (`$0.56/1K` native captions; `$2.50/1K min` ASR) | Monitor 100+ public benchmark accounts for a few USD/month |
 | **MM-06 · 95%+ Margin AI Agency Stack** | Deliver recurring weekly intel, lead radars & competitor monitors via MCP, n8n, Dify & 15 PyPI SDKs | Unified key across `184` platforms (`1,914` APIs) + per-key USD spend caps | Charge `$1,500–$5,000` setup + `$300/mo` retainer on `<$20/mo` API spend |
 
-<p align="center">
-  <img src="assets/d1_xiaohongshu_mcp_readme_demo.gif" alt="EveryInfra MCP live demo: zero-cookie Xiaohongshu & structured JSON in 10 seconds" width="100%">
-</p>
+<!-- V1_LIVE_DEMO_GIF_SLOT: awaiting verified real-gateway JSON + real latency + billing.charged_usd recording -->
 
 ### Try Live in 10 Seconds (Zero Signup, Zero `pip install`)
 
