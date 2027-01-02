@@ -516,6 +516,20 @@ before using paid or state-changing operations. Contributions are welcome throug
 [CONTRIBUTING.md](CONTRIBUTING.md); include the affected host, manifest or skill, evidence for
 changed API behavior, and the validation command you ran.
 
+## Free Open Datasets (Hugging Face)
+
+Want to inspect real public-web schemas or prototype pipelines before calling live APIs? Download 70+ free Parquet/CSV snapshots from our official [EveryInfra Hugging Face Hub](https://huggingface.co/everyinfra?ref=d1-gh-datasets):
+
+| Dataset (`everyinfra/*`) | Scale | Use Case |
+|---|---:|---|
+| [`retail-grocery-price-dataset`](https://huggingface.co/datasets/everyinfra/retail-grocery-price-dataset) | 157.4M rows | Retail pricing, inflation tracking & tabular forecasting |
+| [`amazon-1-4m-products-pricing-dataset`](https://huggingface.co/datasets/everyinfra/amazon-1-4m-products-pricing-dataset) | 1.42M rows | E-commerce taxonomy, pricing intelligence & product matching |
+| [`reddit-ai-discussions-dataset`](https://huggingface.co/datasets/everyinfra/reddit-ai-discussions-dataset) | 2.30M rows | Developer sentiment, LLM evaluation & community research |
+| [`linkedin-ai-data-jobs-skills-2026`](https://huggingface.co/datasets/everyinfra/linkedin-ai-data-jobs-skills-2026) | 36.6K rows | AI talent market, hiring & extracted skill signals |
+| [`xiaohongshu-notes-comments-sample-2026`](https://huggingface.co/datasets/everyinfra/xiaohongshu-notes-comments-sample-2026) | 5,819 rows | Consumer brand sentiment & social-commerce NLP |
+
+Need fresh production records beyond static snapshots? Switch to live [EveryInfra Data APIs](https://everyinfra.com/en/market?ref=d1-gh-datasets) (180+ platforms / 1,900+ APIs + 17 AI search tools, pay-as-you-go USD from `$0.56/1K`, failed synchronous calls are not charged) or grab an instant no-signup key at [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d1-gh-datasets).
+
 <!-- company-info -->
 ## Company
 

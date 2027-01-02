@@ -10,7 +10,7 @@
     {
       "name": "everyinfra",
       "source": "plugins/everyinfra",
-      "description": "Structured public data across 156 platforms (1,595 APIs), platform-native video transcripts, 17 web search tools, AI, email, and proxy workflows through EveryInfra",
+      "description": "Structured public data across 180+ platforms (1,900+ APIs), platform-native video transcripts, 17 AI search tools, and OpenAI-compatible AI via EveryInfra. Pay-as-you-go USD; failed synchronous calls are not charged.",
       "category": "Developer Tools",
       "tags": [
         "api",
