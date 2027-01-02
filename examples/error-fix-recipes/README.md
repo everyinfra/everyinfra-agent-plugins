@@ -1,4 +1,4 @@
-# Top-10 Production Error-Fix & Migration Recipes (`Python` + `Node.js`)
+# Top-12 Production Error-Fix & Migration Recipes (`Python` + `Node.js`)
 
 Single-file, zero-dependency emergency drop-in scripts for the 10 most common scraping blocks (`461`, `429`, `54001`, `402`, `410`). Every script supports `--dry-run` (offline inspection) and live execution with an EveryInfra API key (pure USD pay-as-you-go from `$0.56 / 1,000` calls; **failed synchronous calls are not charged**).
 
@@ -16,6 +16,8 @@ Single-file, zero-dependency emergency drop-in scripts for the 10 most common sc
 | 08 | Reddit `429` / OAuth 停服替换 | [`08_reddit_429_oauth_shutdown_fix.py`](08_reddit_429_oauth_shutdown_fix.py) | [`08_reddit_429_oauth_shutdown_fix.mjs`](08_reddit_429_oauth_shutdown_fix.mjs) | [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d4-fix-reddit-429-b1) |
 | 09 | Google CSE `410` 停服平替 | [`09_google_cse_410_sunset_fix.py`](09_google_cse_410_sunset_fix.py) | [`09_google_cse_410_sunset_fix.mjs`](09_google_cse_410_sunset_fix.mjs) | [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d4-fix-serp-cse-b1) |
 | 10 | 网页正文/Markdown `429` 提取 | [`10_web_markdown_429_extract_fix.py`](10_web_markdown_429_extract_fix.py) | [`10_web_markdown_429_extract_fix.mjs`](10_web_markdown_429_extract_fix.mjs) | [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d4-fix-web-429-b1) |
+| 11 | SERP / AI Overview / Maps 涨门槛平替（16 项 AI 搜索 `$0.694/1K`、`crosscheck $2.778/1K`，`$10` 起充无 `$5,000` 锁存） | [`apiserpent_switch.py`](apiserpent_switch.py) | [`apiserpent_switch.mjs`](apiserpent_switch.mjs) | [`/en/search/web`](https://everyinfra.com/en/search/web?ref=d4-dh-apiserpent-b1) · [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d4-dh-apiserpent-b1) |
+| 12 | Instagram / TikTok / Shopee 故障应急切流（IG/TikTok `$0.556/1K`，无单次底费）+ 小红书/抖音纯 USD 平价直连（XHS `$5.556/1K` / 抖音视频 `$0.556/1K`） | [`ig_tiktok_shopee_switch.py`](ig_tiktok_shopee_switch.py) · [`xhs_douyin_flat_usd.py`](xhs_douyin_flat_usd.py) | — | [`/en/instagram-api/pricing`](https://everyinfra.com/en/instagram-api/pricing?ref=d4-dh-ig-tiktok-b1) · [`/xiaohongshu-api/pricing`](https://everyinfra.com/xiaohongshu-api/pricing?ref=d4-dh-okdata-xhs-b1) |
 
 ## Quick Usage
 
