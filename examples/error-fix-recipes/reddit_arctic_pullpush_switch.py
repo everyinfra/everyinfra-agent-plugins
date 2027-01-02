@@ -4,6 +4,7 @@ No Reddit OAuth app review, no headless browser, 26 synchronous endpoints.
 Live USD rates: subreddit_posts / post_detail / user_posts / posts_batch $0.556/1K,
 search / comments / profile $0.792/1K. $10 min USD top-up, no monthly subscription.
 Failed synchronous calls are not charged.
+Pricing: https://everyinfra.com/en/reddit-api/pricing?ref=d4-rd-outage-b1
 Docs: https://everyinfra.com/en/reddit-api?ref=d4-rd-outage-b1
 Prepaid: https://everyinfra.com/en/prepaid?ref=d4-rd-outage-b1
 """
@@ -52,7 +53,7 @@ def main() -> int:
                     "dry_run": True,
                     "url": SOCIAL_URL,
                     "payload": payload,
-                    "docs_url": "https://everyinfra.com/en/reddit-api?ref=d4-rd-outage-b1",
+                    "pricing_url": "https://everyinfra.com/en/reddit-api/pricing?ref=d4-rd-outage-b1", "docs_url": "https://everyinfra.com/en/reddit-api?ref=d4-rd-outage-b1",
                 },
                 ensure_ascii=False,
             )

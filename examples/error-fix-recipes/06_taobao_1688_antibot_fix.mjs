@@ -9,7 +9,7 @@
  * Quick Links:
  *   Instant Prepaid Key (no signup required): https://everyinfra.com/en/prepaid?ref=d4-fix-taobao-1688-b1
  *   Transparent USD Pricing:                  https://everyinfra.com/en/pricing?ref=d4-fix-taobao-1688-b1
- *   Platform Docs: https://everyinfra.com/en/alibaba1688-api?ref=d4-fix-taobao-1688-b1
+ *   Platform Docs: https://everyinfra.com/en/alibaba1688-api/pricing?ref=d4-fix-taobao-1688-b1
  */
 
 export const ENDPOINT = "https://api.everyinfra.com/api/v1/social";
