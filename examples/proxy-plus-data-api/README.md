@@ -15,7 +15,7 @@ Docs: [Use with IPFoxy proxies](https://everyinfra.com/en/docs#with-proxy) · [�
 | `mock_proxy.py` | A local HTTP proxy that checks Basic auth and tunnels `CONNECT`. Use it to test the example without a proxy account. |
 | `measure_page_weight.mjs` | Measures the bytes on the wire for a page in headless Chrome, so you can estimate proxy traffic per page. |
 | `requirements.txt` | `requests==2.34.2` |
-| `data/amazon-page-weight-2026-10-24.csv` | Raw measurements: 40 Amazon product page requests, 3 search page requests and 8 headless Chrome loads (2026-10-24, 18:30–18:41 SGT, Singapore broadband, no proxy). |
+| `data/amazon-page-weight-2026-10-24.csv` | Raw measurements: 40 Amazon product page requests, 3 search page requests and 8 headless Chrome loads (2026-10-24, 18:30–18:41 UTC+8, Singapore broadband, no proxy). |
 | `data/make_figs.py` | Rebuilds the three blog charts from the CSV and the IPFoxy list prices (light and dark, en / zh / es). |
 
 ## Run
@@ -40,7 +40,7 @@ HTTPS_PROXY="http://demo:s3cret@127.0.0.1:18089" \
 python3 proxy_plus_data_api.py
 ```
 
-What we saw on 2026-10-24 (Singapore time):
+What we saw on 2026-10-24 (UTC+8):
 
 - Correct password: the mock logged `CONNECT ipinfo.io:443 | auth ok`. The EveryInfra call returned the product and was charged $0.001389. The mock did not log the EveryInfra request, although `HTTPS_PROXY` pointed to the mock.
 - Wrong password: the mock returned `407`, `requests` raised `ProxyError`, and the script stopped before the EveryInfra call. Nothing was charged.
