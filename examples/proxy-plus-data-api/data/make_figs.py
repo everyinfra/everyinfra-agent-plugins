@@ -20,7 +20,7 @@ def svg(w, h, label, body, c):
     return f'<svg role="img" aria-label="{html.escape(label)}" width="{w}" height="{h}" viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg"><rect width="{w}" height="{h}" fill="{c["bg"]}"/>{body}</svg>\n'
 L = {
  "zh": dict(
-   f1t="同一个 Amazon 商品页，三种抓法各下载多少字节", f1s="中位数，单位 MB（1 MB = 10⁶ 字节）；细线是最小值到最大值。2026-10-24 新加坡宽带直连实测",
+   f1t="同一个 Amazon 商品页，三种抓法各下载多少字节", f1s="中位数，单位 MB（1 MB = 10⁶ 字节）；细线是最小值到最大值。2026-10-24 直连实测",
    m1="只取 HTML（curl，gzip）", m2="无头 Chrome，屏蔽图片和字体", m3="无头 Chrome，整页加载", api="EveryInfra 商品详情 JSON（不走代理）",
    n=lambda n: f"n={n}",
    f2t="每 1000 个商品页的代理流量费，和数据接口对比", f2s="按 IPFoxy 动态住宅官网每 GB 标价（2026-10-24 读取），假设每页都一次成功",
@@ -28,7 +28,7 @@ L = {
    f3t="只取 HTML 时，成功率要多高才比数据接口省钱", f3s="代理流量费 ÷ 成功率 = 接口每千次 $1.39 时的成功率；超过 100% 表示这一档怎么都不省",
    never="做不到", ),
  "en": dict(
-   f1t="Bytes per Amazon product page, by fetch method", f1s="Median in MB (1 MB = 10⁶ bytes); thin line = min to max. Measured 2026-10-24 in Singapore, no proxy",
+   f1t="Bytes per Amazon product page, by fetch method", f1s="Median in MB (1 MB = 10⁶ bytes); thin line = min to max. Measured 2026-10-24, direct connection, no proxy",
    m1="HTML only (curl, gzip)", m2="Headless Chrome, images and fonts blocked", m3="Headless Chrome, full page load", api="EveryInfra product JSON (no proxy)",
    n=lambda n: f"n={n}",
    f2t="Proxy traffic cost per 1,000 product pages vs. the data API", f2s="IPFoxy rotating residential list price per GB (read 2026-10-24); assumes every page succeeds on the first try",
@@ -36,7 +36,7 @@ L = {
    f3t="HTML only: success rate needed to beat the data API", f3s="Traffic cost ÷ success rate = $1.39 per 1,000 calls. Above 100% means this plan never wins",
    never="never", ),
  "es": dict(
-   f1t="Bytes por página de producto de Amazon, según el método", f1s="Mediana en MB (1 MB = 10⁶ bytes); línea fina: mín. a máx. Medido el 2026-10-24 en Singapur, sin proxy",
+   f1t="Bytes por página de producto de Amazon, según el método", f1s="Mediana en MB (1 MB = 10⁶ bytes); línea fina: mín. a máx. Medido el 2026-10-24 en conexión directa, sin proxy",
    m1="Solo HTML (curl, gzip)", m2="Chrome headless, sin imágenes ni fuentes", m3="Chrome headless, carga completa", api="JSON de producto de EveryInfra (sin proxy)",
    n=lambda n: f"n={n}",
    f2t="Costo de tráfico proxy por 1.000 páginas frente a la API de datos", f2s="Precio de lista por GB del proxy residencial rotativo de IPFoxy (consultado el 2026-10-24); supone éxito al primer intento",
