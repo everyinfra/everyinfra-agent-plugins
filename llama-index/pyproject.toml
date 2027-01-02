@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-tools-everyinfra"
+version = "0.1.9"
+description = "Official LlamaIndex ToolSpec for EveryInfra: 184 platforms (1,914 Data & SEO/GEO APIs), web_crawl Firecrawl v1 HTTP 410 drop-in ($0.69/1K), Xiaohongshu & Pinduoduo sync suites, 9 video transcripts, and 17 AI search tools. Failed synchronous calls are not charged."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "EveryInfra", email = "hello@everyinfra.com" }]
+keywords = [
+    "llama-index",
+    "llamaindex",
+    "everyinfra",
+    "web-scraping",
+    "scraper-api",
+    "xiaohongshu",
+    "pinduoduo",
+    "rednote",
+    "tiktok",
+    "youtube",
+    "video-transcript",
+    "web-search",
+    "ai-agents",
+    "rag",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "llama-index-core>=0.11.0",
+]
+
+[project.urls]
+Documentation = "https://everyinfra.com/en/docs?ref=d1-r1-sdk-b1"
+Homepage = "https://everyinfra.com/en/docs?ref=d1-r1-sdk-b1"
+"Xiaohongshu API" = "https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1"
+"Pinduoduo API" = "https://everyinfra.com/en/pinduoduo-api?ref=d1-pdd-wf-b1"
+Pricing = "https://everyinfra.com/en/pricing?ref=d1-r1-sdk-b1"
+Console = "https://everyinfra.com/app?ref=d1-r1-sdk-b1"
+Repository = "https://github.com/everyinfra/everyinfra-agent-plugins"
+
+[tool.hatch.build.targets.wheel]
+packages = ["llama_index"]

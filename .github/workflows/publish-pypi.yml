@@ -1,0 +1,107 @@
+name: Publish EveryInfra Python Package to PyPI
+
+on:
+  workflow_dispatch:
+    inputs:
+      package_dir:
+        description: "Package directory inside everyinfra-agent-plugins"
+        required: true
+        type: choice
+        default: "langchain"
+        options:
+          - langchain
+          - crewai
+          - llama-index
+          - openai-agents
+          - autogen
+          - haystack-integration
+          - pydantic-ai
+          - agno-toolkit
+          - semantic-kernel
+          - google-adk
+          - smolagents
+          - dspy
+          - strands-agents
+      dry_run:
+        description: "Build and audit artifacts without uploading to PyPI"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    name: Build, audit & publish via PyPI OIDC Trusted Publishing
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: pypi
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Build wheel and sdist
+        env:
+          PKG_DIR: ${{ inputs.package_dir }}
+        run: |
+          test -f "${PKG_DIR}/pyproject.toml"
+          rm -rf dist
+          uv build --directory "${PKG_DIR}" --out-dir "${GITHUB_WORKSPACE}/dist"
+          rm -f dist/.gitignore
+          ls -lh dist/
+
+      - name: Audit built wheel and sdist hygiene gate
+        run: |
+          python3 - <<'EOF'
+          import glob, re, tarfile, zipfile
+
+          whls = sorted(glob.glob("dist/*.whl"))
+          sdists = sorted(glob.glob("dist/*.tar.gz"))
+          assert len(whls) == 1 and len(sdists) == 1, f"Expected 1 wheel + 1 sdist, got {whls} {sdists}"
+
+          BAD = re.compile(
+              r"/Users/|C:\\Users\\|/private/tmp/|@gmail\.com|/mcp/all|\bSGT\b|captcha",
+              re.I,
+          )
+          hits = []
+          with zipfile.ZipFile(whls[0]) as zf:
+              for name in zf.namelist():
+                  if name.endswith("/"):
+                      continue
+                  data = zf.read(name)
+                  if b"\x00" in data[:1024]:
+                      continue
+                  found = BAD.findall(data.decode("utf-8", errors="ignore"))
+                  if found:
+                      hits.append((whls[0], name, found[:5]))
+          with tarfile.open(sdists[0]) as tf:
+              for m in tf.getmembers():
+                  if not m.isfile():
+                      continue
+                  data = tf.extractfile(m).read()
+                  if b"\x00" in data[:1024]:
+                      continue
+                  found = BAD.findall(data.decode("utf-8", errors="ignore"))
+                  if found:
+                      hits.append((sdists[0], m.name, found[:5]))
+          assert not hits, f"Pre-publish hygiene gate failed: {hits}"
+          print(f"ARTIFACT_HYGIENE_OK: wheel={whls[0]} sdist={sdists[0]} hits=0")
+          EOF
+
+      - name: Publish to PyPI via OIDC Trusted Publishing
+        if: ${{ inputs.dry_run != true }}
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: dist
+          attestations: true
+
+      - name: Dry-run artifact checksums
+        if: ${{ inputs.dry_run == true }}
+        run: |
+          sha256sum dist/*.whl dist/*.tar.gz
+          echo "DRY_RUN_COMPLETE: built and audited ${{ inputs.package_dir }} cleanly."

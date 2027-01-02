@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-everyinfra"
+version = "0.1.10"
+description = "Official LangChain & LangGraph integration for EveryInfra: 184 platforms (1,914 Data & SEO/GEO APIs), EveryInfraWebLoader (Firecrawl v1 HTTP 410 drop-in read/map/crawl at $0.69/1K), 9 platform-native video transcripts, and 17 AI search tools. Failed synchronous calls are not charged."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "EveryInfra", email = "hello@everyinfra.com" }]
+keywords = [
+    "langchain",
+    "langgraph",
+    "everyinfra",
+    "web-scraping",
+    "scraper-api",
+    "web-search",
+    "video-transcript",
+    "ai-agents",
+    "rag",
+    "tiktok",
+    "youtube",
+    "xiaohongshu",
+    "pinduoduo",
+    "douyin",
+    "amazon",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "langchain-core>=0.3.0",
+    "pydantic>=2.0.0",
+]
+
+[project.urls]
+Documentation = "https://everyinfra.com/en/docs?ref=d1-r1-sdk-b1"
+Homepage = "https://everyinfra.com/en/docs?ref=d1-r1-sdk-b1"
+Pricing = "https://everyinfra.com/en/pricing?ref=d1-r1-sdk-b1"
+Console = "https://everyinfra.com/app?ref=d1-r1-sdk-b1"
+Repository = "https://github.com/everyinfra/everyinfra-agent-plugins"
+"Xiaohongshu API" = "https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1"
+"Pinduoduo API" = "https://everyinfra.com/en/pinduoduo-api?ref=d1-pdd-wf-b1"
+
+[tool.hatch.build.targets.wheel]
+packages = ["langchain_everyinfra"]
