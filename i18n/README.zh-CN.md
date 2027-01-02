@@ -46,7 +46,7 @@ python3 examples/try-live-sandbox/try_everyinfra.py --demo douyin --query "人�
 | **小红书笔记 / 评论 / 达人 & 远程 MCP** | 每千次 `$5.56` 起，免 Cookie、免登录防风控 | [**小红书透明报价 →**](https://everyinfra.com/xiaohongshu-api/pricing?ref=d1-clone-prepaid-b1) · [**小红书 MCP →**](https://everyinfra.com/mcp-server/xiaohongshu?ref=d1-clone-prepaid-b1) |
 | **抖音视频 / 评论 / 字幕转写** | 原生字幕每千次 `$0.56` 起（长视频 ASR `$2.50/千分钟`） | [**抖音透明报价 →**](https://everyinfra.com/douyin-api/pricing?ref=d1-clone-prepaid-b1) |
 | **淘宝 / 1688 / 京东 / 微信公众号 / 全 184 平台** | 按次纯 USD 从 `$0.56 / 千次` 起 | [**查看全站透明价目表 →**](https://everyinfra.com/pricing?ref=d1-clone-prepaid-b1) |
-| **Top-10 反爬/报错急救单文件脚本（`461`/`429`/`54001`/`410`）** | 20 份零依赖 Python + Node.js 即抄即跑 | [**查看 10 套急救脚本 →**](../examples/error-fix-recipes/README.md) |
+| **Top-14 反爬/报错/宕机急救单文件脚本（`461`/`429`/`54001`/`410`/Amazon/微博/知乎）** | 26 份零依赖 Python + Node.js 即抄即跑 | [**查看 14 套急救脚本 →**](../examples/error-fix-recipes/README.md) |
 
 <table>
 <tr><th width="50%">没有 EveryInfra</th><th width="50%">用了 EveryInfra</th></tr>

@@ -88,7 +88,7 @@ python3 examples/try-live-sandbox/try_everyinfra.py --demo xiaohongshu --query "
 | **Xiaohongshu / RedNote Data & MCP** | `$5.56 / 1K` calls, no cookies or account bans | [**Xiaohongshu Pricing →**](https://everyinfra.com/en/xiaohongshu-api/pricing?ref=d1-clone-prepaid-b1) · [**Xiaohongshu MCP →**](https://everyinfra.com/en/mcp-server/xiaohongshu?ref=d1-clone-prepaid-b1) |
 | **Douyin Video / Comments / Transcripts** | From `$0.56 / 1K` calls (`$2.50 / 1K min` long ASR) | [**Douyin Pricing →**](https://everyinfra.com/en/douyin-api/pricing?ref=d1-clone-prepaid-b1) |
 | **All 184 Platforms / 1,914 APIs + 17 Search** | Pay-as-you-go USD from `$0.56 / 1K`, per-key spend caps | [**Full Pricing Table →**](https://everyinfra.com/en/pricing?ref=d1-clone-prepaid-b1) |
-| **Top-10 Block-Fix Scripts (`461`/`429`/`54001`/`410`)** | 20 single-file Python + Node.js drop-ins (zero deps) | [**Browse 10 Error-Fix Recipes →**](examples/error-fix-recipes/README.md) |
+| **Top-14 Block & Outage-Fix Scripts (`461`/`429`/`54001`/`410`/Amazon/Capterra/Weibo/Zhihu)** | 26 single-file Python + Node.js drop-ins (zero deps) | [**Browse 14 Error-Fix Recipes →**](examples/error-fix-recipes/README.md) |
 
 <table>
 <tr><th width="50%">Without EveryInfra</th><th width="50%">With EveryInfra</th></tr>
