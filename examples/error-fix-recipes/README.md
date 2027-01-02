@@ -1,6 +1,6 @@
-# Top-12 Production Error-Fix & Migration Recipes (`Python` + `Node.js`)
+# Top-14 Production Error-Fix & Migration Recipes (`Python` + `Node.js`)
 
-Single-file, zero-dependency emergency drop-in scripts for the 10 most common scraping blocks (`461`, `429`, `54001`, `402`, `410`). Every script supports `--dry-run` (offline inspection) and live execution with an EveryInfra API key (pure USD pay-as-you-go from `$0.56 / 1,000` calls; **failed synchronous calls are not charged**).
+Single-file, zero-dependency emergency drop-in scripts for the 14 most common scraping blocks, parser breaking changes, and latency spikes (`461`, `429`, `54001`, `402`, `410`, regional Amazon/Capterra breaking changes, Weibo/Zhihu degradation). Every script supports `--dry-run` (offline inspection) and live execution with an EveryInfra API key (pure USD pay-as-you-go from `$0.56 / 1,000` calls; **failed synchronous calls are not charged**).
 
 > **Instant `$10` Key (No Signup)**: [中文免注册预付直达](https://everyinfra.com/prepaid?ref=d1-clone-prepaid-b1) · [English Prepaid](https://everyinfra.com/en/prepaid?ref=d1-clone-prepaid-b1)
 
@@ -18,6 +18,8 @@ Single-file, zero-dependency emergency drop-in scripts for the 10 most common sc
 | 10 | 网页正文/Markdown `429` 提取 | [`10_web_markdown_429_extract_fix.py`](10_web_markdown_429_extract_fix.py) | [`10_web_markdown_429_extract_fix.mjs`](10_web_markdown_429_extract_fix.mjs) | [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d4-fix-web-429-b1) |
 | 11 | SERP / AI Overview / Maps 涨门槛平替（16 项 AI 搜索 `$0.694/1K`、`crosscheck $2.778/1K`，`$10` 起充无 `$5,000` 锁存） | [`apiserpent_switch.py`](apiserpent_switch.py) | [`apiserpent_switch.mjs`](apiserpent_switch.mjs) | [`/en/search/web`](https://everyinfra.com/en/search/web?ref=d4-dh-apiserpent-b1) · [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d4-dh-apiserpent-b1) |
 | 12 | Instagram / TikTok / Shopee 故障应急切流（IG/TikTok `$0.556/1K`，无单次底费）+ 小红书/抖音纯 USD 平价直连（XHS `$5.556/1K` / 抖音视频 `$0.556/1K`） | [`ig_tiktok_shopee_switch.py`](ig_tiktok_shopee_switch.py) · [`xhs_douyin_flat_usd.py`](xhs_douyin_flat_usd.py) | — | [`/en/instagram-api/pricing`](https://everyinfra.com/en/instagram-api/pricing?ref=d4-dh-ig-tiktok-b1) · [`/xiaohongshu-api/pricing`](https://everyinfra.com/xiaohongshu-api/pricing?ref=d4-dh-okdata-xhs-b1) |
+| 13 | Amazon 多区 (`AE/JP/ES/IT`) & Capterra 改版解析失效急救（Amazon 搜索 `$2.24/1K`、评论/详情/榜单与 Capterra 评论/分类 `$1.39/1K`） | [`amazon_capterra_breaking_fix.py`](amazon_capterra_breaking_fix.py) | [`amazon_capterra_breaking_fix.mjs`](amazon_capterra_breaking_fix.mjs) | [`/en/amazon-api`](https://everyinfra.com/en/amazon-api?ref=d1-rad-amzcap-b1) · [`/en/capterra-api`](https://everyinfra.com/en/capterra-api?ref=d1-rad-amzcap-b1) · [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d1-rad-amzcap-b1) |
+| 14 | 微博 (`65` 项) & 知乎 (`33` 项) 反爬降级/高延迟无 Cookie 直连（热榜/评论/主页 `$0.56/1K`、搜索 `$0.79–$0.81/1K`） | [`weibo_zhihu_degraded_fix.py`](weibo_zhihu_degraded_fix.py) | [`weibo_zhihu_degraded_fix.mjs`](weibo_zhihu_degraded_fix.mjs) | [`/weibo-api/pricing`](https://everyinfra.com/weibo-api/pricing?ref=d1-rad-wbzh-b1) · [`/zhihu-api/pricing`](https://everyinfra.com/zhihu-api/pricing?ref=d1-rad-wbzh-b1) · [`/prepaid`](https://everyinfra.com/prepaid?ref=d1-rad-wbzh-b1) |
 
 ## Quick Usage
 
