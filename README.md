@@ -41,7 +41,7 @@
 One API key and one hosted **Remote MCP Server** (`https://api.everyinfra.com/mcp`) for public web data scraping across **184 platforms and 1,914 structured APIs (11 categories)** — covering social media (X/Twitter, Reddit, TikTok & TikTok Shop, Instagram, YouTube, LinkedIn, Xiaohongshu), e-commerce (Amazon, Coupang KR+TW, Wildberries, Taobao, Shopee, 1688), local maps & travel (Google Maps Reviews, TripAdvisor, Yelp, G2, Zillow, Airbnb, Bing Maps, Keeta HK+GCC), 9 per-platform video transcripts (`$0.56/1K` native captions; `$2.50/1K min` long-video ASR), and 17 web search/read/map/crawl tools. **Transparent pay-as-you-go USD from `$0.56/1K`** (zero monthly fees, zero opaque tiered billing, per-key USD spend caps & RPM limits). **Low context cost:** router `SKILL.md` is `2.4 KB` (`~484–608` est. tokens) and Remote MCP exposes `10` unified tools (`~3.5K` est. tokens total) instead of dumping 1,914 endpoint schemas into your agent context. Pay-as-you-go USD from `$0.56 / 1,000` calls; **failed synchronous calls are not charged** (`/mcp` exposes 10 fixed discovery & execution tools — `9/10 readOnlyHint: true`, `10/10 destructiveHint: false` — with zero-auth tool discovery).
 
 >
-> **Instant No-Signup Bearer API Key (from `$10 USD`)**: Skip account sign-up and get a live `ei_` key right after payment at **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-payfirst-plg-b1)** — or let your AI agent create an order via `POST https://api.everyinfra.com/api/v1/prepaid-keys` following **[everyinfra.com/auth.md](https://everyinfra.com/auth.md)**.
+> **Instant No-Signup Bearer API Key (from `$10 USD`)**: Skip account sign-up and get a live `ei_` key right after payment at **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-clone-prepaid-b1)** — or let your AI agent create an order via `POST https://api.everyinfra.com/api/v1/prepaid-keys` following **[everyinfra.com/auth.md](https://everyinfra.com/auth.md)**.
 >
 > **Direct REST / `curl` for AI Agents (always include the `/api` prefix)**:
 > - Platform data (184 platforms; 1688 slug is `alibaba1688`): `POST https://api.everyinfra.com/api/v1/social`
@@ -66,7 +66,25 @@ Keep all hardcore specs & schemas below for engineering/GEO — or copy-paste on
 | **MM-02 · Competitor Ad Spy Radar** | Track active competitor creatives, run duration & landing pages daily in Sheets/Notion/n8n | `facebook/ads` (`$0.0118/call`), `facebook/advertiser_search` (`$0.0009`), `facebook/ad_detail` (`$0.001`) | Replace `$100–$300/mo` AdSpy tools with automated JSON feeds |
 | **MM-03 · E-Commerce Review Gaps & Arbitrage** | Mine 1–3 star public reviews for product gaps & compare 1688 (`alibaba1688`) vs Amazon / TikTok Shop pricing | `amazon/reviews`, `alibaba1688/search`, `tiktok/shop_search` (from `$0.56/1K`) | Spot winning SKUs & price spreads in minutes without maintaining scrapers |
 | **MM-04 · 24/7 Viral Creator & Transcript Monitor** | Watch top accounts across TikTok, YouTube, Instagram, Xiaohongshu & Douyin; auto-extract captions for AI briefs | 9 per-platform transcripts (`$0.56/1K` native captions; `$2.50/1K min` ASR) | Monitor 100+ public benchmark accounts for a few USD/month |
-| **MM-06 · 95%+ Margin AI Agency Stack** | Deliver recurring weekly intel, lead radars & competitor monitors via MCP, n8n, Dify & 15 PyPI SDKs | Unified key across `150+` platforms (`1,600+` APIs) + per-key USD spend caps | Charge `$1,500–$5,000` setup + `$300/mo` retainer on `<$20/mo` API spend |
+| **MM-06 · 95%+ Margin AI Agency Stack** | Deliver recurring weekly intel, lead radars & competitor monitors via MCP, n8n, Dify & 15 PyPI SDKs | Unified key across `184` platforms (`1,914` APIs) + per-key USD spend caps | Charge `$1,500–$5,000` setup + `$300/mo` retainer on `<$20/mo` API spend |
+
+<!-- V1_LIVE_DEMO_GIF_SLOT: drop 15s real-run GIF here once delivered by V1 -->
+
+### Try Live in 10 Seconds (Zero Signup, Zero `pip install`)
+
+Run a real structured API call straight from your terminal (auto-fetches a 1/day sandbox token; zero dependencies):
+
+```bash
+python3 examples/try-live-sandbox/try_everyinfra.py --demo search --query "xiaohongshu data api"
+python3 examples/try-live-sandbox/try_everyinfra.py --demo xiaohongshu --query "咖啡机" --lang zh
+```
+
+| High-Demand Use Case | Transparent Pricing (Pure USD · Failed Synchronous Calls Not Charged) | Instant Key / Direct Link |
+|---|---|---|
+| **Instant Bearer Key (No Signup)** | From **`$10 USD` prepaid**, zero monthly fee | [**Get Instant `$10` Key →**](https://everyinfra.com/en/prepaid?ref=d1-clone-prepaid-b1) |
+| **Xiaohongshu / RedNote Data & MCP** | `$5.56 / 1K` calls, no cookies or account bans | [**Xiaohongshu Pricing →**](https://everyinfra.com/en/xiaohongshu-api/pricing?ref=d1-clone-prepaid-b1) · [**Xiaohongshu MCP →**](https://everyinfra.com/en/mcp-server/xiaohongshu?ref=d1-clone-prepaid-b1) |
+| **Douyin Video / Comments / Transcripts** | From `$0.56 / 1K` calls (`$2.50 / 1K min` long ASR) | [**Douyin Pricing →**](https://everyinfra.com/en/douyin-api/pricing?ref=d1-clone-prepaid-b1) |
+| **All 184 Platforms / 1,914 APIs + 17 Search** | Pay-as-you-go USD from `$0.56 / 1K`, per-key spend caps | [**Full Pricing Table →**](https://everyinfra.com/en/pricing?ref=d1-clone-prepaid-b1) |
 
 <table>
 <tr><th width="50%">Without EveryInfra</th><th width="50%">With EveryInfra</th></tr>

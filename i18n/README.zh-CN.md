@@ -1,5 +1,3 @@
-[![n8n Official Verified Node Partner](https://img.shields.io/badge/n8n-Verified%20Node%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f)
-
 <p align="center"><img alt="EveryInfra MCP Server & Agent Plugin：一个 API Key，让 AI 智能体拿到 184 平台 1,914 项公开网页数据、9 平台垂直视频转写与 17 项搜索工具" src="../assets/banner-zh.jpg" width="100%"></p>
 
 <p align="center">
@@ -26,7 +24,25 @@
 
 # EveryInfra MCP Server 与 Agent 插件
 
-一个 API Key、一个 MCP 地址，拿到公开网页数据：**184 个平台的 1,914 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 $0.56 起，失败不计费。
+一个 API Key、一个 MCP 地址，拿到公开网页数据：**184 个平台的 1,914 个数据接口**、9 大视频平台按平台垂直字幕/转写（原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟）与 17 个网页搜索工具。每千次调用 `$0.56` 起，**同步调用失败不收费**。
+
+<!-- V1_LIVE_DEMO_GIF_SLOT: V1 交付 15 秒实跑演示 GIF 后直插此处 -->
+
+### 10 秒免注册实跑（零 `pip install`，纯 Python 标准库）
+
+无需平台账号和 Cookie，也不用先注册账号——克隆后一行命令直接跑通真实 JSON 数据：
+
+```bash
+python3 examples/try-live-sandbox/try_everyinfra.py --demo xiaohongshu --query "咖啡机" --lang zh
+python3 examples/try-live-sandbox/try_everyinfra.py --demo douyin --query "人工智能" --lang zh
+```
+
+| 高频刚需场景 | 纯 USD 按次计费（同步调用失败不收费） | 最快开通 / 透明报价直达 |
+|---|---|---|
+| **免注册 `$10` 即刻拿 Key（推荐）** | 付完秒出 `ei_` Key，零月费、可设单键 USD 封顶 | [**免注册 `$10` 立刻拿 Key →**](https://everyinfra.com/prepaid?ref=d1-clone-prepaid-b1) |
+| **小红书笔记 / 评论 / 达人 & 远程 MCP** | 每千次 `$5.56` 起，免 Cookie、免登录防风控 | [**小红书透明报价 →**](https://everyinfra.com/xiaohongshu-api/pricing?ref=d1-clone-prepaid-b1) · [**小红书 MCP →**](https://everyinfra.com/mcp-server/xiaohongshu?ref=d1-clone-prepaid-b1) |
+| **抖音视频 / 评论 / 字幕转写** | 原生字幕每千次 `$0.56` 起（长视频 ASR `$2.50/千分钟`） | [**抖音透明报价 →**](https://everyinfra.com/douyin-api/pricing?ref=d1-clone-prepaid-b1) |
+| **淘宝 / 1688 / 京东 / 微信公众号 / 全 184 平台** | 按次纯 USD 从 `$0.56 / 千次` 起 | [**查看全站透明价目表 →**](https://everyinfra.com/pricing?ref=d1-clone-prepaid-b1) |
 
 <table>
 <tr><th width="50%">没有 EveryInfra</th><th width="50%">用了 EveryInfra</th></tr>
@@ -74,7 +90,7 @@
 
 ## 三步上手
 
-**1. 拿一个 API Key**：在 [everyinfra.com](https://everyinfra.com/zh/docs?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart) 注册即可。只列出工具不需要 Key。
+**1. 拿一个 API Key**：直接到 [免注册 `$10` 预付页](https://everyinfra.com/prepaid?ref=d1-clone-prepaid-b1) 秒拿 `ei_` Key，或在 [快速开始文档](https://everyinfra.com/docs?ref=d1-clone-prepaid-b1#quickstart) 注册。只列出 MCP 工具不需要 Key。
 
 **2. 接到你的 Agent。**
 
