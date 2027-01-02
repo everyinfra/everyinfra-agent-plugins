@@ -114,7 +114,7 @@ def run_catalog() -> int:
         print(f"Catalog check failed (HTTP {code}): {json.dumps(data, ensure_ascii=False)[:300]}")
         return 1
     plats = data.get("platforms") or []
-    sample = [p.get("platform") or p.get("id") for p in plats[:8] if isinstance(p, dict)]
+    sample = [p if isinstance(p, str) else (p.get("slug") or p.get("name") or p.get("platform") or p.get("id")) for p in plats[:8]]
     print(json.dumps({
         "status": "ok",
         "http": code,
