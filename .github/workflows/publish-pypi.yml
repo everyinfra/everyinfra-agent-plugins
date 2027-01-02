@@ -65,7 +65,7 @@ jobs:
           assert len(whls) == 1 and len(sdists) == 1, f"Expected 1 wheel + 1 sdist, got {whls} {sdists}"
 
           BAD = re.compile(
-              r"/Users/|C:\\Users\\|/private/tmp/|@gmail\.com|/mcp/all|\bSGT\b|captcha",
+              r"/Users/|C:\\Users\\|/private/tmp/|@gmail\.com|/mcp/all|\b[S]GT\b|captcha",
               re.I,
           )
           hits = []

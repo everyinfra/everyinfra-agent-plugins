@@ -1,4 +1,4 @@
-round,page_type,target,method,at_sgt,http_status,real_page,transfer_bytes,requests,note
+round,page_type,target,method,at_utc8,http_status,real_page,transfer_bytes,requests,note
 1,search_page,air-fryer,html_only_curl_no_cookies,2026-10-24 18:31:00,503,no,3212,1,robot check page (HTTP 503)
 1,product_page,B0GVVJZDQV,html_only_curl_no_cookies,2026-10-24 18:31:04,200,no,4206,1,"interstitial ""continue shopping"" page"
 1,product_page,B0CL12QNNK,html_only_curl_no_cookies,2026-10-24 18:31:09,200,no,4206,1,"interstitial ""continue shopping"" page"
