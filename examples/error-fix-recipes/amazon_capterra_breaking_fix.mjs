@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Drop-in Node.js fix for Amazon regional (AE/JP/ES/IT/US) & Capterra parser/anti-bot breaking changes.
+// Drop-in Node.js fix for Amazon regional (JP/ES/IT/US) & Capterra parser/anti-bot breaking changes.
 // Live USD rates: Amazon search $2.24/1K, Amazon reviews/profile/bestsellers $1.39/1K,
 // Capterra reviews/category $1.39/1K. Failed synchronous calls are not charged.
 // Amazon API: https://everyinfra.com/en/amazon-api?ref=d1-rad-amzcap-b1
@@ -17,6 +17,15 @@ const domain = getArg("--domain", "amazon.co.jp");
 const target = getArg("--target", "");
 const SOCIAL_URL = "https://api.everyinfra.com/api/v1/social";
 const PREPAID_URL = "https://everyinfra.com/en/prepaid?ref=d1-rad-amzcap-b1";
+const REVIEW_DOMAINS = new Set([
+  "amazon.com", "amazon.co.uk", "amazon.de", "amazon.fr", "amazon.it",
+  "amazon.es", "amazon.ca", "amazon.com.au", "amazon.in", "amazon.co.jp", "amazon.sg",
+]);
+
+if (mode === "amazon_reviews" && !REVIEW_DOMAINS.has(domain)) {
+  console.error(`amazon.reviews supports 11 stores only: ${[...REVIEW_DOMAINS].join(", ")} (got ${domain})`);
+  process.exit(2);
+}
 
 const routes = {
   amazon_search: {

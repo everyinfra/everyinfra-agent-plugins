@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Drop-in HTTP fix for Amazon regional (AE/JP/ES/IT/US) & Capterra parser/anti-bot breaking changes.
+"""Drop-in HTTP fix for Amazon regional (JP/ES/IT/US) & Capterra parser/anti-bot breaking changes.
 Live USD rates: Amazon search $2.24/1K, Amazon reviews/profile/bestsellers $1.39/1K,
 Capterra reviews/category $1.39/1K. Pure USD pay-as-you-go ($10 min top-up).
 Failed synchronous calls are not charged.
@@ -11,6 +11,10 @@ import argparse, json, os, sys, urllib.request
 
 SOCIAL_URL = "https://api.everyinfra.com/api/v1/social"
 REF_URL = "https://everyinfra.com/en/prepaid?ref=d1-rad-amzcap-b1"
+REVIEW_DOMAINS = (
+    "amazon.com", "amazon.co.uk", "amazon.de", "amazon.fr", "amazon.it",
+    "amazon.es", "amazon.ca", "amazon.com.au", "amazon.in", "amazon.co.jp", "amazon.sg",
+)
 
 
 def post_json(url: str, payload: dict, api_key: str) -> dict:
@@ -36,6 +40,8 @@ def build_request(mode: str, target: str, domain: str) -> tuple[str, dict, str]:
             "https://everyinfra.com/en/amazon-api?ref=d1-rad-amzcap-b1",
         )
     if mode == "amazon_reviews":
+        if domain not in REVIEW_DOMAINS:
+            raise ValueError(f"amazon.reviews supports 11 stores only: {', '.join(REVIEW_DOMAINS)} (got {domain})")
         return (
             SOCIAL_URL,
             {"platform": "amazon", "action": "reviews", "params": {"url": target or f"https://www.{domain}/dp/B0BSHF7WHW", "domain": domain}},
@@ -69,14 +75,14 @@ def build_request(mode: str, target: str, domain: str) -> tuple[str, dict, str]:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Amazon regional & Capterra breaking-change drop-in script")
+    ap = argparse.ArgumentParser(description="Amazon regional (JP/ES/IT/US) & Capterra breaking-change drop-in script")
     ap.add_argument(
         "--mode",
         default="amazon_search",
         choices=["amazon_search", "amazon_reviews", "amazon_profile", "amazon_bestsellers", "capterra_reviews", "capterra_category"],
     )
     ap.add_argument("--target", default="", help="Keyword, product URL, company slug, or category slug")
-    ap.add_argument("--domain", default="amazon.co.jp", help="Amazon regional domain (e.g. amazon.ae, amazon.co.jp, amazon.es, amazon.it, amazon.com)")
+    ap.add_argument("--domain", default="amazon.co.jp", help="Amazon store domain (supported across search & reviews: amazon.co.jp, amazon.es, amazon.it, amazon.com, amazon.co.uk, amazon.de, amazon.fr, amazon.ca, amazon.com.au, amazon.in, amazon.sg)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
